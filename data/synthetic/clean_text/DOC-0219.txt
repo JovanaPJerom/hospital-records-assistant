@@ -1,0 +1,33 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PRESCRIPTION
+Patient Name:
+Malhotra, Wyatt
+UHID:
+HMS-00035
+Age / Sex:
+80 Y / Male
+Date of Birth:
+08/02/1946
+Phone:
+7248086131
+Date:
+11/04/2026
+Diagnosis: Hyperlipidemia
+No.
+Medicine
+Dose
+Frequency
+Duration
+1
+Atorvastatin
+10 mg
+once daily at night
+30 days
+Advice
+- Low fat diet
+- Regular exercise
+- Repeat lipid profile in 3 months
+Next review: 10/06/2026
+Dr. Daksh Bakshi (Reg. No. KMC-39256)

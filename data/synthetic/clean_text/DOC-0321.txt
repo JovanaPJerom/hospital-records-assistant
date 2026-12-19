@@ -1,0 +1,39 @@
+Lakeshore Clinic
+7 Demo Street, Sampletown | Tel: 0000-222222
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient Name:
+Mrs. Upadhriti Rastogi
+UHID:
+HMS-00051
+Age / Sex:
+59 Y / Female
+Date of Birth:
+16-Jun-1966
+Phone:
++91 6940244550
+Date:
+24-Feb-2026
+Department: Nephrology
+Consulting Doctor: Dr. Alexander Chander
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+126/82
+79
+98.3
+97
+48.3
+Presenting complaints
+Patient complains of reduced urine output.
+Diagnosis
+Chronic Kidney Disease Stage 3 (ICD-10: N18.30)
+Advice
+- Restrict salt and protein intake
+- Avoid NSAID pain-killers
+- Monitor urine output
+Follow-up
+Review on 25-Apr-2026 or earlier if symptoms worsen.
+Dr. Alexander Chander (Reg. No. KMC-46421)

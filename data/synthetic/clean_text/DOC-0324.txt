@@ -1,0 +1,39 @@
+Lakeshore Clinic
+7 Demo Street, Sampletown | Tel: 0000-222222
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient Name:
+Mrs. Upadhriti Rastogi
+UHID:
+HMS-00051
+Age / Sex:
+59 Y / Female
+Date of Birth:
+16-Jun-1966
+Phone:
+6940244550
+Date:
+14-Apr-2026
+Department: General Medicine
+Consulting Doctor: Dr. Laksh Konda
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+114/83
+76
+98.7
+96
+53.2
+Presenting complaints
+Patient complains of frequent urination, increased thirst, blurring of vision.
+Diagnosis
+Type 2 Diabetes Mellitus (ICD-10: E11.9)
+Advice
+- Low sugar, high fibre diet
+- Walk 30 minutes daily
+- Monitor blood sugar at home
+Follow-up
+Review on 28-Apr-2026 or earlier if symptoms worsen.
+Dr. Laksh Konda (Reg. No. KMC-87397)

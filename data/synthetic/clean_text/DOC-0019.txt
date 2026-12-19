@@ -1,0 +1,39 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient Name:
+Abdul Contractor
+UHID:
+HMS-00005
+Age / Sex:
+61 Y / Male
+Date of Birth:
+17/07/1963
+Phone:
++91 9578713315
+Date:
+15/07/2025
+Department: General Medicine
+Consulting Doctor: Dr. Daksh Bakshi
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+126/76
+78
+98.8
+98
+66.3
+Presenting complaints
+Patient complains of burning micturition.
+Diagnosis
+Urinary Tract Infection (ICD-10: N39.0)
+Advice
+- Drink 3 litres of water daily
+- Maintain genital hygiene
+- Return if fever develops
+Follow-up
+Review on 29/08/2025 or earlier if symptoms worsen.
+Dr. Daksh Bakshi (Reg. No. KMC-39256)

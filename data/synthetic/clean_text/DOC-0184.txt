@@ -1,0 +1,39 @@
+MERIDIAN CARE HOSPITAL - OPD ANNEX
+12 Example Road, Sampletown 000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient
+Name:
+Geetika Contractor
+Age / Sex:
+45 Y / Female
+Date of
+Birth:
+06.05.1980
+Phone:
+8964990913
+Date:
+07.08.2025
+Department: General Medicine
+Consulting Doctor: Dr. Laksh Konda
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+122/84
+76
+98.5
+97
+72.6
+Presenting complaints
+Patient complains of abdominal pain.
+Diagnosis
+Typhoid Fever (ICD-10: A01.00)
+Advice
+- Drink boiled water
+- Soft easily digestible diet
+- Rest
+Follow-up
+Review on 21.09.2025 or earlier if symptoms worsen.
+Dr. Laksh Konda (Reg. No. KMC-87397)

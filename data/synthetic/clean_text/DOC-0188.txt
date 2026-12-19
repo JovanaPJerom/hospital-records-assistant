@@ -1,0 +1,31 @@
+Apex Diagnostics Laboratory
+Unit 4, Sample Plaza, Sampletown | Tel: 0000-111111
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient Name:
+Prisha Walia
+Age / Sex:
+34 Y / Female
+Phone:
+7447134936
+Date:
+20-Jun-2025
+Referred by: Dr. Jasmit Dewan
+Sample collected: 20-Jun-2025 Report date: 20-Jun-2025
+Test
+Result
+Unit
+Reference Range
+Flag
+WBC Count
+15,012
+/uL
+4000 - 11000
+H
+CRP
+60
+mg/L
+0 - 6
+H
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

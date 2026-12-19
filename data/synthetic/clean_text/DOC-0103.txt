@@ -1,0 +1,33 @@
+Apex Diagnostics Laboratory
+Unit 4, Sample Plaza, Sampletown | Tel: 0000-111111
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient Name:
+Kritika Loke
+UHID:
+HMS-00018
+Age / Sex:
+49 Y / Female
+Date of Birth:
+29-May-1977
+Date:
+07-Jun-2026
+Referred by: Dr. Jasmit Dewan
+Sample collected: 07-Jun-2026 Report date: 07-Jun-2026
+Test
+Result
+Unit
+Reference Range
+Flag
+WBC Count
+15,171
+/uL
+4000 - 11000
+H
+CRP
+64
+mg/L
+0 - 6
+H
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

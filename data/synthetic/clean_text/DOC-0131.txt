@@ -1,0 +1,35 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient Name:
+Vaishnavi Kala
+Age / Sex:
+41 Y / Female
+Date of Birth:
+03/07/1984
+Date:
+14/01/2026
+Department: General Medicine
+Consulting Doctor: Dr. Daksh Bakshi
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+125/80
+66
+98.7
+95
+75.6
+Presenting complaints
+Patient complains of no specific complaints.
+Diagnosis
+Hyperlipidemia (ICD-10: E78.5)
+Advice
+- Low fat diet
+- Regular exercise
+- Repeat lipid profile in 3 months
+Follow-up
+Review on 13/02/2026 or earlier if symptoms worsen.
+Dr. Daksh Bakshi (Reg. No. KMC-39256)

@@ -1,0 +1,32 @@
+CITYPATH LABS
+Block C, Model Complex, Sampletown | Tel: 0000-333333
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient
+Name:
+Ikbal Sawhney
+Age / Sex:
+65 Y / Male
+Phone:
+6277997995
+Date:
+16.12.2025
+Referred by: Dr. Laksh Konda
+Sample collected: 16.12.2025 Report date: 16.12.2025
+Test
+Result
+Unit
+Reference Range
+Flag
+Urine Pus Cells
+36
+/hpf
+0 - 5
+H
+Urine Culture
+E. coli >100000
+CFU/mL
+No growth
+ABNORMAL
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

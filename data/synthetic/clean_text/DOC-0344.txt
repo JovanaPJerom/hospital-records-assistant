@@ -1,0 +1,35 @@
+Lakeshore Clinic
+7 Demo Street, Sampletown | Tel: 0000-222222
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PRESCRIPTION
+Patient Name:
+Rayaan Prabhu
+Age / Sex:
+42 Y / Male
+Date of Birth:
+27-Nov-1983
+Phone:
+9071596966
+Date:
+21-Feb-2026
+Diagnosis: Iron Deficiency Anemia
+No.
+Medicine
+Dose
+Frequency
+Duration
+1
+Ferrous Ascorbate
+100 mg
+once daily after lunch
+60 days
+2
+Folic Acid
+5 mg
+once daily
+60 days
+Advice
+- Iron-rich diet: leafy vegetables, jaggery, dates
+- Avoid tea with meals
+Next review: 23-Mar-2026
+Dr. Daksh Bakshi (Reg. No. KMC-39256)

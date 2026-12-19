@@ -1,0 +1,25 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PATIENT REGISTRATION FORM
+UHID
+HMS-00046
+Full name
+RANBIR SHAH
+Date of birth
+07/07/1958
+Age / Sex
+67 Y / Male
+Mobile number
+7293183933
+Address
+63/60, Solanki Path, Kharagpur-702895
+Blood group
+B+
+Known allergies
+None known
+Emergency contact
+Oeshi Shah (Spouse) - 6422842102
+Date of registration
+21/02/2026
+Patient signature: ______________________ Registered by: Front Office

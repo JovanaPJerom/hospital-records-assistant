@@ -1,0 +1,36 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PRESCRIPTION
+Patient Name:
+Neelima Nigam
+Age / Sex:
+18 Y / Female
+Date of Birth:
+22/08/2006
+Phone:
++91 9900343244
+Date:
+14/02/2025
+Diagnosis: Gastritis
+No.
+Medicine
+Dose
+Frequency
+Duration
+1
+Pantoprazole
+40 mg
+once daily before breakfast
+14 days
+2
+Domperidone
+10 mg
+twice daily before meals
+7 days
+Advice
+- Avoid spicy food
+- Small frequent meals
+- Avoid pain-killers on empty stomach
+Next review: 16/03/2025
+Dr. Daksh Bakshi (Reg. No. KMC-39256)

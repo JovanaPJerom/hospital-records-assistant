@@ -1,0 +1,30 @@
+Lakeshore Clinic
+7 Demo Street, Sampletown | Tel: 0000-222222
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PRESCRIPTION
+Patient Name:
+Warjas Kibe
+Age / Sex:
+20 Y / Male
+Date of Birth:
+27-Mar-2005
+Phone:
++91 6219136193
+Date:
+12-Jan-2026
+Diagnosis: Hypothyroidism
+No.
+Medicine
+Dose
+Frequency
+Duration
+1
+Levothyroxine
+75 mcg
+once daily on empty stomach
+30 days
+Advice
+- Take tablet 30 minutes before breakfast
+- Repeat thyroid profile in 6 weeks
+Next review: 26-Feb-2026
+Dr. Laksh Konda (Reg. No. KMC-87397)

@@ -1,0 +1,38 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PRESCRIPTION
+Patient Name:
+Ranbir Shah
+UHID:
+HMS-00046
+Age / Sex:
+67 Y / Male
+Date of Birth:
+07/07/1958
+Phone:
++91 7293183933
+Date:
+21/02/2026
+Diagnosis: Urinary Tract Infection
+No.
+Medicine
+Dose
+Frequency
+Duration
+1
+Nitrofurantoin
+100 mg
+twice daily after food
+5 days
+2
+Potassium Citrate Syrup
+10 mL
+three times daily in water
+5 days
+Advice
+- Drink 3 litres of water daily
+- Maintain genital hygiene
+- Return if fever develops
+Next review: 07/04/2026
+Dr. Daksh Bakshi (Reg. No. KMC-39256)

@@ -1,0 +1,30 @@
+Apex Diagnostics Laboratory
+Unit 4, Sample Plaza, Sampletown | Tel: 0000-111111
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient Name:
+Warhi Shroff
+UHID:
+HMS-00032
+Age / Sex:
+24 Y / Female
+Date of Birth:
+18-Apr-2001
+Phone:
++91 8648877190
+Date:
+14-May-2025
+Referred by: Dr. Ikbal Kaul
+Sample collected: 14-May-2025 Report date: 14-May-2025
+Test
+Result
+Unit
+Reference Range
+Flag
+ESR
+41
+mm/hr
+0 - 20
+H
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

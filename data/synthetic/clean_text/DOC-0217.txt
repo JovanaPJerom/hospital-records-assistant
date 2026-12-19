@@ -1,0 +1,42 @@
+Apex Diagnostics Laboratory
+Unit 4, Sample Plaza, Sampletown | Tel: 0000-111111
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient Name:
+Wyatt Malhotra
+Age / Sex:
+79 Y / Male
+Date of Birth:
+08-Feb-1946
+Phone:
+7248086131
+Date:
+17-Jan-2026
+Referred by: Dr. Laksh Konda
+Sample collected: 17-Jan-2026 Report date: 17-Jan-2026
+Test
+Result
+Unit
+Reference Range
+Flag
+Total Cholesterol
+213
+mg/dL
+< 200
+H
+LDL Cholesterol
+143
+mg/dL
+< 100
+H
+HDL Cholesterol
+40
+mg/dL
+40 - 80
+Triglycerides
+251
+mg/dL
+< 150
+H
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

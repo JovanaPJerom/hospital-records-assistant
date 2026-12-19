@@ -1,0 +1,33 @@
+MERIDIAN CARE HOSPITAL - OPD ANNEX
+12 Example Road, Sampletown 000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PRESCRIPTION
+Patient
+Name:
+Orinder Lalla
+Age / Sex:
+60 Y / Male
+Date of
+Birth:
+09.07.1965
+Phone:
+6305641395
+Date:
+24.08.2025
+Diagnosis: Hypothyroidism
+No.
+Medicine
+Dose
+Frequency
+Duration
+1
+Levothyroxine
+50 mcg
+once daily on empty
+stomach
+30 days
+Advice
+- Take tablet 30 minutes before breakfast
+- Repeat thyroid profile in 6 weeks
+Next review: 23.10.2025
+Dr. Daksh Bakshi (Reg. No. KMC-39256)

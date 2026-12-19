@@ -1,0 +1,35 @@
+CITYPATH LABS
+Block C, Model Complex, Sampletown | Tel: 0000-333333
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient
+Name:
+Januja Sura
+UHID:
+HMS-00027
+Age / Sex:
+47 Y / Female
+Date of
+Birth:
+11.03.1978
+Date:
+13.03.2025
+Referred by: Dr. Daksh Bakshi
+Sample collected: 13.03.2025 Report date: 13.03.2025
+Test
+Result
+Unit
+Reference Range
+Flag
+Serum Creatinine
+2.77
+mg/dL
+0.6 - 1.2
+H
+Serum Potassium
+5.3
+mmol/L
+3.5 - 5.1
+H
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

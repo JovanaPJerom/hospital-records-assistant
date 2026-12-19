@@ -1,0 +1,39 @@
+MERIDIAN CARE HOSPITAL - OPD ANNEX
+12 Example Road, Sampletown 000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PRESCRIPTION
+Patient
+Name:
+Ikbal Sawhney
+Age / Sex:
+65 Y / Male
+Date of
+Birth:
+23.01.1960
+Phone:
+6277997995
+Date:
+16.12.2025
+Diagnosis: Urinary Tract Infection
+No.
+Medicine
+Dose
+Frequency
+Duration
+1
+Nitrofurantoin
+100 mg
+twice daily after food
+5 days
+2
+Potassium Citrate Syrup
+10 mL
+three times daily in
+water
+5 days
+Advice
+- Drink 3 litres of water daily
+- Maintain genital hygiene
+- Return if fever develops
+Next review: 16.03.2026
+Dr. Laksh Konda (Reg. No. KMC-87397)

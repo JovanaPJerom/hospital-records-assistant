@@ -1,0 +1,35 @@
+Apex Diagnostics Laboratory
+Unit 4, Sample Plaza, Sampletown | Tel: 0000-111111
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient Name:
+Bakhshi Keer
+UHID:
+HMS-00048
+Age / Sex:
+47 Y / Male
+Date of Birth:
+28-May-1978
+Phone:
+9177115921
+Date:
+13-Oct-2025
+Referred by: Dr. Charan Chahal
+Sample collected: 13-Oct-2025 Report date: 13-Oct-2025
+Test
+Result
+Unit
+Reference Range
+Flag
+Serum Calcium
+7.5
+mg/dL
+8.6 - 10.2
+L
+Vitamin D (25-OH)
+10
+ng/mL
+30 - 100
+L
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

@@ -1,0 +1,38 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient Name:
+Theodore Dash
+UHID:
+HMS-00040
+Age / Sex:
+48 Y / Male
+Date of Birth:
+24/02/1977
+Phone:
++91 7374740748
+Date:
+26/12/2025
+Department: General Medicine
+Consulting Doctor: Dr. Daksh Bakshi
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+126/84
+70
+98.1
+94
+87.5
+Presenting complaints
+Patient complains of hair fall.
+Diagnosis
+Iron Deficiency Anemia (ICD-10: D50.9)
+Advice
+- Iron-rich diet: leafy vegetables, jaggery, dates
+- Avoid tea with meals
+Follow-up
+Review on 26/03/2026 or earlier if symptoms worsen.
+Dr. Daksh Bakshi (Reg. No. KMC-39256)

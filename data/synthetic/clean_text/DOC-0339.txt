@@ -1,0 +1,25 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PATIENT REGISTRATION FORM
+UHID
+To be assigned
+Full name
+Rayaan Prabhu
+Date of birth
+27/11/1983
+Age / Sex
+41 Y / Male
+Mobile number
+9071596966
+Address
+H.No. 985, Kant, Madhyamgram-612004
+Blood group
+B+
+Known allergies
+Latex
+Emergency contact
+Darika Prabhu (Spouse) - 6529751613
+Date of registration
+05/11/2025
+Patient signature: ______________________ Registered by: Front Office

@@ -1,0 +1,128 @@
+[
+  {
+    "username": "dr.daksh.bakshi",
+    "employee_id": "EMP-001",
+    "role": "clinical",
+    "password": "Demo@1234",
+    "note": "synthetic demo credential"
+  },
+  {
+    "username": "dr.laksh.konda",
+    "employee_id": "EMP-002",
+    "role": "clinical",
+    "password": "Demo@1234",
+    "note": "synthetic demo credential"
+  },
+  {
+    "username": "dr.jasmit.dewan",
+    "employee_id": "EMP-003",
+    "role": "clinical",
+    "password": "Demo@1234",
+    "note": "synthetic demo credential"
+  },
+  {
+    "username": "dr.charan.chahal",
+    "employee_id": "EMP-004",
+    "role": "clinical",
+    "password": "Demo@1234",
+    "note": "synthetic demo credential"
+  },
+  {
+    "username": "dr.udyati.balay",
+    "employee_id": "EMP-005",
+    "role": "clinical",
+    "password": "Demo@1234",
+    "note": "synthetic demo credential"
+  },
+  {
+    "username": "dr.alexander.chander",
+    "employee_id": "EMP-006",
+    "role": "clinical",
+    "password": "Demo@1234",
+    "note": "synthetic demo credential"
+  },
+  {
+    "username": "dr.ikbal.kaul",
+    "employee_id": "EMP-007",
+    "role": "clinical",
+    "password": "Demo@1234",
+    "note": "synthetic demo credential"
+  },
+  {
+    "username": "yashawini.bala",
+    "employee_id": "EMP-008",
+    "role": "clinical",
+    "password": "Demo@1234",
+    "note": "synthetic demo credential"
+  },
+  {
+    "username": "ira.saini",
+    "employee_id": "EMP-009",
+    "role": "clinical",
+    "password": "Demo@1234",
+    "note": "synthetic demo credential"
+  },
+  {
+    "username": "imaran.sen",
+    "employee_id": "EMP-010",
+    "role": "clinical",
+    "password": "Demo@1234",
+    "note": "synthetic demo credential"
+  },
+  {
+    "username": "maya.ahuja",
+    "employee_id": "EMP-011",
+    "role": "clinical",
+    "password": "Demo@1234",
+    "note": "synthetic demo credential"
+  },
+  {
+    "username": "fariq.sami",
+    "employee_id": "EMP-012",
+    "role": "clinical",
+    "password": "Demo@1234",
+    "note": "synthetic demo credential"
+  },
+  {
+    "username": "onkar.mall",
+    "employee_id": "EMP-013",
+    "role": "clinical",
+    "password": "Demo@1234",
+    "note": "synthetic demo credential"
+  },
+  {
+    "username": "garima.kale",
+    "employee_id": "EMP-014",
+    "role": "clinical",
+    "password": "Demo@1234",
+    "note": "synthetic demo credential"
+  },
+  {
+    "username": "pahal.chaudry",
+    "employee_id": "EMP-015",
+    "role": "receptionist",
+    "password": "Demo@1234",
+    "note": "synthetic demo credential"
+  },
+  {
+    "username": "chakradhar.rai",
+    "employee_id": "EMP-016",
+    "role": "hr",
+    "password": "Demo@1234",
+    "note": "synthetic demo credential"
+  },
+  {
+    "username": "chasmum.parmer",
+    "employee_id": "EMP-017",
+    "role": "hr",
+    "password": "Demo@1234",
+    "note": "synthetic demo credential"
+  },
+  {
+    "username": "admin",
+    "employee_id": null,
+    "role": "admin",
+    "password": "Admin@1234",
+    "note": "synthetic demo credential"
+  }
+]

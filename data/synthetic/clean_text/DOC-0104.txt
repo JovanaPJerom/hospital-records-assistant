@@ -1,0 +1,37 @@
+Lakeshore Clinic
+7 Demo Street, Sampletown | Tel: 0000-222222
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+DISCHARGE SUMMARY
+Patient Name:
+Maya Panchal
+UHID:
+HMS-00019
+Age / Sex:
+70 Y / Female
+Phone:
++91 9277434873
+Date:
+05-May-2025
+Date of admission
+Date of discharge
+Department
+Treating doctor
+03-May-2025
+05-May-2025
+Orthopaedics
+Dr. Charan Chahal
+Final diagnosis
+Fracture of distal radius (ICD-10: S52.50)
+Presentation
+Admitted with wrist pain and swelling after a fall. On admission BP 124/83 mmHg, temperature 98.4 F, SpO2 94%.
+Hospital course
+Closed reduction done under anaesthesia and below-elbow cast applied. Post-procedure X-ray showed satisfactory alignment.
+Medications on discharge
+1. Paracetamol 650 mg - three times daily for 5 days
+2. Calcium with Vitamin D3 500 mg / 250 IU - once daily for 30 days
+Advice and follow-up
+- Keep arm elevated
+- Cast care instructions given
+- Follow-up with X-ray in 2 weeks
+Review in OPD on 17-May-2025.
+Dr. Charan Chahal (Reg. No. KMC-81426)

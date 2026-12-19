@@ -1,0 +1,33 @@
+CITYPATH LABS
+Block C, Model Complex, Sampletown | Tel: 0000-333333
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient
+Name:
+Naksh Bhandari
+UHID:
+HMS-00012
+Age / Sex:
+38 Y / Male
+Phone:
++91 8278680112
+Date:
+09.07.2026
+Referred by: Dr. Daksh Bakshi
+Sample collected: 09.07.2026 Report date: 09.07.2026
+Test
+Result
+Unit
+Reference Range
+Flag
+Serum Creatinine
+2.1
+mg/dL
+0.6 - 1.2
+H
+Serum Potassium
+4.9
+mmol/L
+3.5 - 5.1
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

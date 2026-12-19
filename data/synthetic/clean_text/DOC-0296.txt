@@ -1,0 +1,35 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient Name:
+Bakhshi Keer
+Age / Sex:
+47 Y / Male
+Date of Birth:
+28/05/1978
+Date:
+29/03/2026
+Department: Neurology
+Consulting Doctor: Dr. Ikbal Kaul
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+125/84
+78
+98.6
+99
+69.8
+Presenting complaints
+Patient complains of sensitivity to light.
+Diagnosis
+Migraine without aura (ICD-10: G43.009)
+Advice
+- Maintain regular sleep
+- Keep a headache diary
+- Avoid known triggers
+Follow-up
+Review on 28/05/2026 or earlier if symptoms worsen.
+Dr. Ikbal Kaul (Reg. No. KMC-22156)

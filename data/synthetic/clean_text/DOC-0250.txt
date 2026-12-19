@@ -1,0 +1,38 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient Name:
+Theodore Dash
+UHID:
+HMS-00040
+Age / Sex:
+49 Y / Male
+Date of Birth:
+24/02/1977
+Phone:
++91 7374740748
+Date:
+05/03/2026
+Department: General Medicine
+Consulting Doctor: Dr. Laksh Konda
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+114/74
+85
+98.5
+96
+74.4
+Presenting complaints
+Patient complains of easy fatigability.
+Diagnosis
+Iron Deficiency Anemia (ICD-10: D50.9)
+Advice
+- Iron-rich diet: leafy vegetables, jaggery, dates
+- Avoid tea with meals
+Follow-up
+Review on 19/03/2026 or earlier if symptoms worsen.
+Dr. Laksh Konda (Reg. No. KMC-87397)

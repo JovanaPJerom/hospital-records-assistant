@@ -1,0 +1,34 @@
+CITYPATH LABS
+Block C, Model Complex, Sampletown | Tel: 0000-333333
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient
+Name:
+Aadhya Nath
+Age / Sex:
+37 Y / Female
+Phone:
+8823662994
+Date:
+03.09.2025
+Referred by: Dr. Udyati Balay
+Sample collected: 03.09.2025 Report date: 03.09.2025
+Test
+Result
+Unit
+Reference Range
+Flag
+Total Testosterone
+(Female)
+93
+ng/dL
+15 - 70
+H
+Fasting Blood
+Glucose
+189
+mg/dL
+70 - 99
+H
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

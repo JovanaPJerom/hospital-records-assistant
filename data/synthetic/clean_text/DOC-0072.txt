@@ -1,0 +1,39 @@
+MERIDIAN CARE HOSPITAL - OPD ANNEX
+12 Example Road, Sampletown 000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PRESCRIPTION
+Patient
+Name:
+Mr. Naksh Bhandari
+Age / Sex:
+38 Y / Male
+Date of
+Birth:
+12.10.1987
+Phone:
++91 8278680112
+Date:
+09.07.2026
+Diagnosis: Essential Hypertension
+No.
+Medicine
+Dose
+Frequency
+Duration
+1
+Amlodipine
+10 mg
+once daily in the
+morning
+30 days
+2
+Telmisartan
+80 mg
+once daily
+30 days
+Advice
+- Reduce salt intake
+- Check blood pressure daily
+- Avoid smoking and alcohol
+Next review: 23.07.2026
+Dr. Daksh Bakshi (Reg. No. KMC-39256)

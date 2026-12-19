@@ -1,0 +1,37 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient Name:
+Neelima Nigam
+Age / Sex:
+18 Y / Female
+Date of Birth:
+22/08/2006
+Phone:
+9900343244
+Date:
+14/02/2025
+Department: General Medicine
+Consulting Doctor: Dr. Daksh Bakshi
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+114/81
+78
+98.4
+96
+49.0
+Presenting complaints
+Patient complains of bloating, acidity.
+Diagnosis
+Gastritis (ICD-10: K29.70)
+Advice
+- Avoid spicy food
+- Small frequent meals
+- Avoid pain-killers on empty stomach
+Follow-up
+Review on 16/03/2025 or earlier if symptoms worsen.
+Dr. Daksh Bakshi (Reg. No. KMC-39256)

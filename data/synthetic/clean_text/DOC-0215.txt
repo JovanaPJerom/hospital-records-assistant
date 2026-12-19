@@ -1,0 +1,38 @@
+MERIDIAN CARE HOSPITAL - OPD ANNEX
+12 Example Road, Sampletown 000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient
+Name:
+Wyatt Malhotra
+UHID:
+HMS-00035
+Age / Sex:
+79 Y / Male
+Phone:
++91 7248086131
+Date:
+17.01.2026
+Department: General Medicine
+Consulting Doctor: Dr. Laksh Konda
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+117/79
+71
+98.1
+96
+60.7
+Presenting complaints
+Patient complains of routine check-up.
+Diagnosis
+Hyperlipidemia (ICD-10: E78.5)
+Advice
+- Low fat diet
+- Regular exercise
+- Repeat lipid profile in 3 months
+Follow-up
+Review on 18.03.2026 or earlier if symptoms worsen.
+Dr. Laksh Konda (Reg. No. KMC-87397)

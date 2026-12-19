@@ -1,0 +1,37 @@
+MERIDIAN CARE HOSPITAL - OPD ANNEX
+12 Example Road, Sampletown 000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PRESCRIPTION
+Patient
+Name:
+Viraj Mani
+Age / Sex:
+55 Y / Male
+Phone:
+8165604945
+Date:
+07.04.2026
+Diagnosis: Gastritis
+No.
+Medicine
+Dose
+Frequency
+Duration
+1
+Pantoprazole
+40 mg
+once daily before
+breakfast
+14 days
+2
+Domperidone
+10 mg
+twice daily before
+meals
+7 days
+Advice
+- Avoid spicy food
+- Small frequent meals
+- Avoid pain-killers on empty stomach
+Next review: 06.06.2026
+Dr. Laksh Konda (Reg. No. KMC-87397)

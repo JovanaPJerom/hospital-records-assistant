@@ -1,0 +1,38 @@
+Lakeshore Clinic
+7 Demo Street, Sampletown | Tel: 0000-222222
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient Name:
+Oni Shukla
+UHID:
+HMS-00026
+Age / Sex:
+34 Y / Female
+Date of Birth:
+14-Feb-1991
+Phone:
+8808313678
+Date:
+14-Nov-2025
+Department: Gynaecology
+Consulting Doctor: Dr. Udyati Balay
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+112/79
+82
+98.5
+99
+42.5
+Presenting complaints
+Patient complains of weight gain, acne, irregular periods.
+Diagnosis
+Polycystic Ovary Syndrome (ICD-10: E28.2)
+Advice
+- Weight reduction through diet and exercise
+- Track menstrual cycles
+Follow-up
+Review on 29-Dec-2025 or earlier if symptoms worsen.
+Dr. Udyati Balay (Reg. No. KMC-10851)

@@ -1,0 +1,43 @@
+Lakeshore Clinic
+7 Demo Street, Sampletown | Tel: 0000-222222
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PRESCRIPTION
+Patient Name:
+Chandresh Sarraf
+UHID:
+HMS-00047
+Age / Sex:
+38 Y / Male
+Date of Birth:
+18-Aug-1986
+Phone:
++91 8024026811
+Date:
+16-Jun-2025
+Diagnosis: Bronchial Asthma
+No.
+Medicine
+Dose
+Frequency
+Duration
+1
+Budesonide-Formoterol inhaler
+320/9 mcg
+2 puffs twice daily
+30 days
+2
+Montelukast
+10 mg
+once daily at bedtime
+30 days
+3
+Salbutamol inhaler
+100 mcg
+2 puffs when required
+as needed
+Advice
+- Avoid dust and smoke
+- Rinse mouth after inhaler use
+- Carry rescue inhaler
+Next review: 30-Jun-2025
+Dr. Jasmit Dewan (Reg. No. KMC-40495)

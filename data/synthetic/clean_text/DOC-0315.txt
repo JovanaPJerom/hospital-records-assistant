@@ -1,0 +1,33 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient Name:
+Upadhriti Rastogi
+Sex:
+Female
+Date:
+12/12/2025
+Department: Nephrology
+Consulting Doctor: Dr. Alexander Chander
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+122/83
+84
+98.9
+94
+50.4
+Presenting complaints
+Patient complains of reduced urine output, swelling of feet, fatigue.
+Diagnosis
+Chronic Kidney Disease Stage 3 (ICD-10: N18.30)
+Advice
+- Restrict salt and protein intake
+- Avoid NSAID pain-killers
+- Monitor urine output
+Follow-up
+Review on 10/02/2026 or earlier if symptoms worsen.
+Dr. Alexander Chander (Reg. No. KMC-46421)

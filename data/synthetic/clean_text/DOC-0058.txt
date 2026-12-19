@@ -1,0 +1,35 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PRESCRIPTION
+Patient Name:
+Hredhaan Rattan
+UHID:
+HMS-00011
+Age / Sex:
+59 Y / Male
+Date of Birth:
+14/03/1966
+Date:
+30/01/2026
+Diagnosis: Iron Deficiency Anemia
+No.
+Medicine
+Dose
+Frequency
+Duration
+1
+Ferrous Ascorbate
+100 mg
+once daily after lunch
+60 days
+2
+Folic Acid
+5 mg
+once daily
+60 days
+Advice
+- Iron-rich diet: leafy vegetables, jaggery, dates
+- Avoid tea with meals
+Next review: 30/04/2026
+Dr. Laksh Konda (Reg. No. KMC-87397)

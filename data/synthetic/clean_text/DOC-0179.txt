@@ -1,0 +1,31 @@
+Apex Diagnostics Laboratory
+Unit 4, Sample Plaza, Sampletown | Tel: 0000-111111
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient Name:
+Zacharia, Adya
+Age / Sex:
+28 Y / Female
+Date of Birth:
+18-Nov-1997
+Phone:
+8711671902
+Date:
+18-Jan-2026
+Referred by: Dr. Charan Chahal
+Sample collected: 18-Jan-2026 Report date: 18-Jan-2026
+Test
+Result
+Unit
+Reference Range
+Flag
+Serum Calcium
+9.0
+mg/dL
+8.6 - 10.2
+Vitamin D (25-OH)
+59
+ng/mL
+30 - 100
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

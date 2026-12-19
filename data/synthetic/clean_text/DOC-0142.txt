@@ -1,0 +1,43 @@
+MERIDIAN CARE HOSPITAL - OPD ANNEX
+12 Example Road, Sampletown 000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+DISCHARGE SUMMARY
+Patient
+Name:
+Darsh Shan
+UHID:
+HMS-00024
+Age / Sex:
+23 Y / Male
+Date of
+Birth:
+22.12.2001
+Phone:
+8919058651
+Date:
+09.12.2025
+Date of admission
+Date of discharge
+Department
+Treating doctor
+05.12.2025
+09.12.2025
+General Medicine
+Dr. Laksh Konda
+Final diagnosis
+Dengue Fever (ICD-10: A90)
+Presentation
+Admitted with body ache, rash. On admission BP 114/78 mmHg, temperature 102.7 F, SpO2
+94%.
+Hospital course
+Monitored with daily platelet counts. Managed with IV fluids and symptomatic care.
+Platelets recovered and fever free for 48 hours at discharge.
+Medications on discharge
+1. Paracetamol 650 mg - every 6 hours if fever for 5 days
+2. Oral Rehydration Salts 1 sachet - in 1 litre water, sip frequently for 5 days
+Advice and follow-up
+- Plenty of oral fluids
+- Avoid NSAIDs and aspirin
+- Return if bleeding or severe abdominal pain
+Review in OPD on 19.01.2026.
+Dr. Laksh Konda (Reg. No. KMC-87397)

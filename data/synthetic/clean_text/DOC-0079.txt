@@ -1,0 +1,36 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient Name:
+Bina Yogi
+Age / Sex:
+36 Y / Female
+Date of Birth:
+22/08/1989
+Phone:
+7036541458
+Date:
+09/09/2025
+Department: Gynaecology
+Consulting Doctor: Dr. Udyati Balay
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+128/78
+85
+98.7
+99
+52.6
+Presenting complaints
+Patient complains of weight gain, irregular periods, acne.
+Diagnosis
+Polycystic Ovary Syndrome (ICD-10: E28.2)
+Advice
+- Weight reduction through diet and exercise
+- Track menstrual cycles
+Follow-up
+Review on 08/12/2025 or earlier if symptoms worsen.
+Dr. Udyati Balay (Reg. No. KMC-10851)

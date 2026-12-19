@@ -1,0 +1,31 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PRESCRIPTION
+Patient Name:
+Vaishnavi Kala
+UHID:
+HMS-00022
+Age / Sex:
+41 Y / Female
+Date of Birth:
+03/07/1984
+Date:
+14/01/2026
+Diagnosis: Hyperlipidemia
+No.
+Medicine
+Dose
+Frequency
+Duration
+1
+Atorvastatin
+20 mg
+once daily at night
+30 days
+Advice
+- Low fat diet
+- Regular exercise
+- Repeat lipid profile in 3 months
+Next review: 13/02/2026
+Dr. Daksh Bakshi (Reg. No. KMC-39256)

@@ -1,0 +1,36 @@
+Lakeshore Clinic
+7 Demo Street, Sampletown | Tel: 0000-222222
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient Name:
+Rayaan Prabhu
+Age / Sex:
+42 Y / Male
+Date of Birth:
+27-Nov-1983
+Phone:
+9071596966
+Date:
+21-Feb-2026
+Department: General Medicine
+Consulting Doctor: Dr. Daksh Bakshi
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+118/73
+87
+97.9
+97
+51.4
+Presenting complaints
+Patient complains of pallor.
+Diagnosis
+Iron Deficiency Anemia (ICD-10: D50.9)
+Advice
+- Iron-rich diet: leafy vegetables, jaggery, dates
+- Avoid tea with meals
+Follow-up
+Review on 23-Mar-2026 or earlier if symptoms worsen.
+Dr. Daksh Bakshi (Reg. No. KMC-39256)

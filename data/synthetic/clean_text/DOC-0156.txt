@@ -1,0 +1,31 @@
+Apex Diagnostics Laboratory
+Unit 4, Sample Plaza, Sampletown | Tel: 0000-111111
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient Name:
+Oni Shukla
+Age / Sex:
+34 Y / Female
+Phone:
++91 8808313678
+Date:
+31-Jul-2025
+Referred by: Dr. Udyati Balay
+Sample collected: 31-Jul-2025 Report date: 31-Jul-2025
+Test
+Result
+Unit
+Reference Range
+Flag
+Total Testosterone (Female)
+100
+ng/dL
+15 - 70
+H
+Fasting Blood Glucose
+206
+mg/dL
+70 - 99
+H
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

@@ -1,0 +1,35 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient Name:
+Xiti DAlia
+Age / Sex:
+54 Y / Female
+Date of Birth:
+30/05/1971
+Date:
+10/03/2026
+Department: General Medicine
+Consulting Doctor: Dr. Laksh Konda
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+156/97
+87
+98.7
+94
+74.6
+Presenting complaints
+Patient complains of dizziness, palpitations.
+Diagnosis
+Essential Hypertension (ICD-10: I10)
+Advice
+- Reduce salt intake
+- Check blood pressure daily
+- Avoid smoking and alcohol
+Follow-up
+Review on 09/04/2026 or earlier if symptoms worsen.
+Dr. Laksh Konda (Reg. No. KMC-87397)

@@ -1,0 +1,32 @@
+Apex Diagnostics Laboratory
+Unit 4, Sample Plaza, Sampletown | Tel: 0000-111111
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient Name:
+S. Gupta
+Age / Sex:
+60 Y / Female
+Date of Birth:
+05-Oct-1964
+Phone:
+7166587603
+Date:
+18-Jul-2025
+Referred by: Dr. Daksh Bakshi
+Sample collected: 18-Jul-2025 Report date: 18-Jul-2025
+Test
+Result
+Unit
+Reference Range
+Flag
+Hemoglobin
+9.9
+g/dL
+12 - 15.5
+L
+Ferritin
+57
+ng/mL
+20 - 250
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

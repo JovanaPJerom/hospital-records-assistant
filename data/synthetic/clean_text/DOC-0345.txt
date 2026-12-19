@@ -1,0 +1,35 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient Name:
+Rayaan Prabhu
+Age / Sex:
+42 Y / Male
+Date of Birth:
+27/11/1983
+Date:
+04/03/2026
+Department: General Medicine
+Consulting Doctor: Dr. Daksh Bakshi
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+114/77
+74
+98.5
+98
+72.3
+Presenting complaints
+Patient complains of increased frequency of urine, burning micturition.
+Diagnosis
+Urinary Tract Infection (ICD-10: N39.0)
+Advice
+- Drink 3 litres of water daily
+- Maintain genital hygiene
+- Return if fever develops
+Follow-up
+Review on 03/05/2026 or earlier if symptoms worsen.
+Dr. Daksh Bakshi (Reg. No. KMC-39256)

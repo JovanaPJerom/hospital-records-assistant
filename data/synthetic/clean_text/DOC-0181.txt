@@ -1,0 +1,37 @@
+CITYPATH LABS
+Block C, Model Complex, Sampletown | Tel: 0000-333333
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient
+Name:
+Adya Zacharia
+UHID:
+HMS-00029
+Age / Sex:
+28 Y / Female
+Date of
+Birth:
+18.11.1997
+Phone:
++91 8711671902
+Date:
+18.06.2026
+Referred by: Dr. Laksh Konda
+Sample collected: 18.06.2026 Report date: 18.06.2026
+Test
+Result
+Unit
+Reference Range
+Flag
+Widal Test
+Reactive (TO
+1:160)
+Non-reactive
+ABNORMAL
+WBC Count
+14,123
+/uL
+4000 - 11000
+H
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

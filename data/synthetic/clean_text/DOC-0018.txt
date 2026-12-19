@@ -1,0 +1,35 @@
+Apex Diagnostics Laboratory
+Unit 4, Sample Plaza, Sampletown | Tel: 0000-111111
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient Name:
+Upadhriti Rastogi
+UHID:
+HMS-00004
+Age / Sex:
+48 Y / Female
+Date of Birth:
+10-Dec-1977
+Phone:
++91 6543039117
+Date:
+08-Sep-2026
+Referred by: Dr. Jasmit Dewan
+Sample collected: 08-Sep-2026 Report date: 08-Sep-2026
+Test
+Result
+Unit
+Reference Range
+Flag
+WBC Count
+18,833
+/uL
+4000 - 11000
+H
+CRP
+87
+mg/L
+0 - 6
+H
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

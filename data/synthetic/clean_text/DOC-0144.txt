@@ -1,0 +1,38 @@
+MERIDIAN CARE HOSPITAL - OPD ANNEX
+12 Example Road, Sampletown 000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient
+Name:
+Mahika Sarraf
+UHID:
+HMS-00025
+Age / Sex:
+55 Y / Female
+Date of
+Birth:
+21.03.1969
+Date:
+21.02.2025
+Department: General Medicine
+Consulting Doctor: Dr. Laksh Konda
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+118/82
+81
+98.0
+95
+80.0
+Presenting complaints
+Patient complains of pallor.
+Diagnosis
+Iron Deficiency Anemia (ICD-10: D50.9)
+Advice
+- Iron-rich diet: leafy vegetables, jaggery, dates
+- Avoid tea with meals
+Follow-up
+Review on 22.05.2025 or earlier if symptoms worsen.
+Dr. Laksh Konda (Reg. No. KMC-87397)

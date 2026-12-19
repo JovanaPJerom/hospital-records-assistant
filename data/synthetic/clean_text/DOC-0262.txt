@@ -1,0 +1,30 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PRESCRIPTION
+Patient Name:
+Faris Narayan
+Age / Sex:
+36 Y / Male
+Date of Birth:
+05/05/1989
+Phone:
+6952145623
+Date:
+28/11/2025
+Diagnosis: Hypothyroidism
+No.
+Medicine
+Dose
+Frequency
+Duration
+1
+Levothyroxine
+50 mcg
+once daily on empty stomach
+30 days
+Advice
+- Take tablet 30 minutes before breakfast
+- Repeat thyroid profile in 6 weeks
+Next review: 28/12/2025
+Dr. Laksh Konda (Reg. No. KMC-87397)

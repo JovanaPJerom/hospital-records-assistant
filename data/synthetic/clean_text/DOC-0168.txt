@@ -1,0 +1,32 @@
+Apex Diagnostics Laboratory
+Unit 4, Sample Plaza, Sampletown | Tel: 0000-111111
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient Name:
+Januja Sura
+Age / Sex:
+47 Y / Female
+Date of Birth:
+11-Mar-1978
+Phone:
++91 8685574443
+Date:
+06-Jun-2025
+Referred by: Dr. Daksh Bakshi
+Sample collected: 06-Jun-2025 Report date: 06-Jun-2025
+Test
+Result
+Unit
+Reference Range
+Flag
+Serum Creatinine
+2.15
+mg/dL
+0.6 - 1.2
+H
+Serum Potassium
+5.1
+mmol/L
+3.5 - 5.1
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

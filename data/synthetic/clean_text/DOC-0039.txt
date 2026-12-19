@@ -1,0 +1,41 @@
+Apex Diagnostics Laboratory
+Unit 4, Sample Plaza, Sampletown | Tel: 0000-111111
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient Name:
+Pallavi Bail
+Age / Sex:
+74 Y / Female
+Date of Birth:
+26-Nov-1951
+Phone:
+7606474687
+Date:
+26-Apr-2026
+Referred by: Dr. Laksh Konda
+Sample collected: 26-Apr-2026 Report date: 26-Apr-2026
+Test
+Result
+Unit
+Reference Range
+Flag
+Total Cholesterol
+194
+mg/dL
+< 200
+LDL Cholesterol
+133
+mg/dL
+< 100
+H
+HDL Cholesterol
+46
+mg/dL
+40 - 80
+Triglycerides
+232
+mg/dL
+< 150
+H
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

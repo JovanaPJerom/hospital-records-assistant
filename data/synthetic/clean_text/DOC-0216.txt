@@ -1,0 +1,31 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PRESCRIPTION
+Patient Name:
+WYATT MALHOTRA
+Age / Sex:
+79 Y / Male
+Date of Birth:
+08/02/1946
+Phone:
++91 7248086131
+Date:
+17/01/2026
+Diagnosis: Hyperlipidemia
+No.
+Medicine
+Dose
+Frequency
+Duration
+1
+Atorvastatin
+20 mg
+once daily at night
+30 days
+Advice
+- Low fat diet
+- Regular exercise
+- Repeat lipid profile in 3 months
+Next review: 18/03/2026
+Dr. Laksh Konda (Reg. No. KMC-87397)

@@ -1,0 +1,37 @@
+Lakeshore Clinic
+7 Demo Street, Sampletown | Tel: 0000-222222
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient Name:
+Ikbal Sawhney
+Age / Sex:
+65 Y / Male
+Date of Birth:
+23-Jan-1960
+Phone:
++91 6277997995
+Date:
+16-Dec-2025
+Department: General Medicine
+Consulting Doctor: Dr. Laksh Konda
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+127/80
+81
+98.3
+98
+90.3
+Presenting complaints
+Patient complains of burning micturition, lower abdominal discomfort, increased frequency of urine.
+Diagnosis
+Urinary Tract Infection (ICD-10: N39.0)
+Advice
+- Drink 3 litres of water daily
+- Maintain genital hygiene
+- Return if fever develops
+Follow-up
+Review on 16-Mar-2026 or earlier if symptoms worsen.
+Dr. Laksh Konda (Reg. No. KMC-87397)

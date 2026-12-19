@@ -1,0 +1,33 @@
+Apex Diagnostics Laboratory
+Unit 4, Sample Plaza, Sampletown | Tel: 0000-111111
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient Name:
+Faris Narayan
+UHID:
+HMS-00042
+Age / Sex:
+36 Y / Male
+Phone:
++91 6952145623
+Date:
+21-Mar-2026
+Referred by: Dr. Daksh Bakshi
+Sample collected: 21-Mar-2026 Report date: 21-Mar-2026
+Test
+Result
+Unit
+Reference Range
+Flag
+TSH
+11.2
+mIU/L
+0.4 - 4
+H
+Free T4
+0.77
+ng/dL
+0.8 - 1.8
+L
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

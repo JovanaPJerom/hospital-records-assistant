@@ -1,0 +1,30 @@
+Apex Diagnostics Laboratory
+Unit 4, Sample Plaza, Sampletown | Tel: 0000-111111
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient Name:
+Saksham Merchant
+UHID:
+HMS-00021
+Age / Sex:
+48 Y / Male
+Date of Birth:
+29-Aug-1977
+Phone:
+8670656272
+Date:
+09-Apr-2026
+Referred by: Dr. Ikbal Kaul
+Sample collected: 09-Apr-2026 Report date: 09-Apr-2026
+Test
+Result
+Unit
+Reference Range
+Flag
+ESR
+33
+mm/hr
+0 - 20
+H
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

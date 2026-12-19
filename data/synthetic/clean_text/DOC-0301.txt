@@ -1,0 +1,46 @@
+CITYPATH LABS
+Block C, Model Complex, Sampletown | Tel: 0000-333333
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient
+Name:
+Mr. Elijah Konda
+UHID:
+HMS-00049
+Age / Sex:
+45 Y / Male
+Date of
+Birth:
+01.05.1981
+Phone:
+7657661565
+Date:
+12.05.2026
+Referred by: Dr. Daksh Bakshi
+Sample collected: 12.05.2026 Report date: 12.05.2026
+Test
+Result
+Unit
+Reference Range
+Flag
+Total Cholesterol
+224
+mg/dL
+< 200
+H
+LDL Cholesterol
+158
+mg/dL
+< 100
+H
+HDL Cholesterol
+40
+mg/dL
+40 - 80
+Triglycerides
+262
+mg/dL
+< 150
+H
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

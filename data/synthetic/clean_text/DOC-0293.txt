@@ -1,0 +1,38 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PRESCRIPTION
+Patient Name:
+Bakhshi Keer
+UHID:
+HMS-00048
+Age / Sex:
+47 Y / Male
+Date of Birth:
+28/05/1978
+Phone:
++91 9177115921
+Date:
+23/10/2025
+Diagnosis: Fracture of distal radius
+No.
+Medicine
+Dose
+Frequency
+Duration
+1
+Paracetamol
+650 mg
+three times daily
+5 days
+2
+Calcium with Vitamin D3
+500 mg / 250 IU
+once daily
+30 days
+Advice
+- Keep arm elevated
+- Cast care instructions given
+- Follow-up with X-ray in 2 weeks
+Next review: 21/01/2026
+Dr. Charan Chahal (Reg. No. KMC-81426)

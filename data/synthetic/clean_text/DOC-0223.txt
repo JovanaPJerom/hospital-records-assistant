@@ -1,0 +1,41 @@
+MERIDIAN CARE HOSPITAL - OPD ANNEX
+12 Example Road, Sampletown 000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient
+Name:
+Yatan Chauhan
+UHID:
+HMS-00036
+Age / Sex:
+41 Y / Male
+Date of
+Birth:
+11.09.1984
+Phone:
++91 7146584044
+Date:
+28.11.2025
+Department: Nephrology
+Consulting Doctor: Dr. Alexander Chander
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+119/75
+74
+98.8
+96
+49.4
+Presenting complaints
+Patient complains of fatigue.
+Diagnosis
+Chronic Kidney Disease Stage 3 (ICD-10: N18.30)
+Advice
+- Restrict salt and protein intake
+- Avoid NSAID pain-killers
+- Monitor urine output
+Follow-up
+Review on 12.12.2025 or earlier if symptoms worsen.
+Dr. Alexander Chander (Reg. No. KMC-46421)

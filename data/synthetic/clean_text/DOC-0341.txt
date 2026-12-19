@@ -1,0 +1,37 @@
+MERIDIAN CARE HOSPITAL - OPD ANNEX
+12 Example Road, Sampletown 000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PRESCRIPTION
+Patient
+Name:
+Rayaan Prabhu
+Age / Sex:
+41 Y / Male
+Date of
+Birth:
+27.11.1983
+Phone:
+9071596966
+Date:
+05.11.2025
+Diagnosis: Iron Deficiency Anemia
+No.
+Medicine
+Dose
+Frequency
+Duration
+1
+Ferrous Ascorbate
+100 mg
+once daily after lunch
+60 days
+2
+Folic Acid
+5 mg
+once daily
+60 days
+Advice
+- Iron-rich diet: leafy vegetables, jaggery, dates
+- Avoid tea with meals
+Next review: 04.01.2026
+Dr. Laksh Konda (Reg. No. KMC-87397)

@@ -1,0 +1,35 @@
+Lakeshore Clinic
+7 Demo Street, Sampletown | Tel: 0000-222222
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient Name:
+Xiti DAlia
+Age / Sex:
+55 Y / Female
+Date of Birth:
+30-May-1971
+Date:
+15-Jun-2026
+Department: General Medicine
+Consulting Doctor: Dr. Daksh Bakshi
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+145/91
+80
+98.5
+95
+45.4
+Presenting complaints
+Patient complains of dizziness, palpitations.
+Diagnosis
+Essential Hypertension (ICD-10: I10)
+Advice
+- Reduce salt intake
+- Check blood pressure daily
+- Avoid smoking and alcohol
+Follow-up
+Review on 14-Aug-2026 or earlier if symptoms worsen.
+Dr. Daksh Bakshi (Reg. No. KMC-39256)

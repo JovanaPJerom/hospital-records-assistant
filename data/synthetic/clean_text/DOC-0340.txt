@@ -1,0 +1,38 @@
+MERIDIAN CARE HOSPITAL - OPD ANNEX
+12 Example Road, Sampletown 000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient
+Name:
+Rayaan Prabhu
+Age / Sex:
+41 Y / Male
+Date of
+Birth:
+27.11.1983
+Phone:
+9071596966
+Date:
+05.11.2025
+Department: General Medicine
+Consulting Doctor: Dr. Laksh Konda
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+128/83
+70
+98.5
+94
+91.2
+Presenting complaints
+Patient complains of weakness, easy fatigability.
+Diagnosis
+Iron Deficiency Anemia (ICD-10: D50.9)
+Advice
+- Iron-rich diet: leafy vegetables, jaggery, dates
+- Avoid tea with meals
+Follow-up
+Review on 04.01.2026 or earlier if symptoms worsen.
+Dr. Laksh Konda (Reg. No. KMC-87397)

@@ -1,0 +1,37 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient Name:
+Januja Sura
+Age / Sex:
+47 Y / Female
+Date of Birth:
+11/03/1978
+Phone:
+8685574443
+Date:
+13/03/2025
+Department: General Medicine
+Consulting Doctor: Dr. Daksh Bakshi
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+150/93
+67
+98.3
+99
+63.0
+Presenting complaints
+Patient complains of headache, palpitations, dizziness.
+Diagnosis
+Essential Hypertension (ICD-10: I10)
+Advice
+- Reduce salt intake
+- Check blood pressure daily
+- Avoid smoking and alcohol
+Follow-up
+Review on 27/03/2025 or earlier if symptoms worsen.
+Dr. Daksh Bakshi (Reg. No. KMC-39256)

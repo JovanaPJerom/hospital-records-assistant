@@ -1,0 +1,35 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient Name:
+Elijah Konda
+Age / Sex:
+45 Y / Male
+Date of Birth:
+01/05/1981
+Date:
+12/05/2026
+Department: General Medicine
+Consulting Doctor: Dr. Daksh Bakshi
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+118/81
+86
+98.8
+98
+71.1
+Presenting complaints
+Patient complains of no specific complaints, routine check-up.
+Diagnosis
+Hyperlipidemia (ICD-10: E78.5)
+Advice
+- Low fat diet
+- Regular exercise
+- Repeat lipid profile in 3 months
+Follow-up
+Review on 26/05/2026 or earlier if symptoms worsen.
+Dr. Daksh Bakshi (Reg. No. KMC-39256)

@@ -1,0 +1,29 @@
+CITYPATH LABS
+Block C, Model Complex, Sampletown | Tel: 0000-333333
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient
+Name:
+Theodore Dash
+Age / Sex:
+49 Y / Male
+Date:
+05.03.2026
+Referred by: Dr. Laksh Konda
+Sample collected: 05.03.2026 Report date: 05.03.2026
+Test
+Result
+Unit
+Reference Range
+Flag
+Hemoglobin
+8.5
+g/dL
+13.5 - 17.5
+L
+Ferritin
+27
+ng/mL
+20 - 250
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

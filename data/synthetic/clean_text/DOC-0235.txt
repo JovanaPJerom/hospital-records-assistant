@@ -1,0 +1,36 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PRESCRIPTION
+Patient Name:
+Bhanumati Chaudhary
+Age / Sex:
+16 Y / Female
+Date of Birth:
+29/09/2008
+Phone:
+9217459615
+Date:
+10/09/2025
+Diagnosis: Gastritis
+No.
+Medicine
+Dose
+Frequency
+Duration
+1
+Pantoprazole
+40 mg
+once daily before breakfast
+14 days
+2
+Domperidone
+10 mg
+twice daily before meals
+7 days
+Advice
+- Avoid spicy food
+- Small frequent meals
+- Avoid pain-killers on empty stomach
+Next review: 09/12/2025
+Dr. Laksh Konda (Reg. No. KMC-87397)

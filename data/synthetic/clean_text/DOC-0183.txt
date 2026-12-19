@@ -1,0 +1,34 @@
+CITYPATH LABS
+Block C, Model Complex, Sampletown | Tel: 0000-333333
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient
+Name:
+Geetika Contractor
+UHID:
+HMS-00030
+Age / Sex:
+45 Y / Female
+Phone:
++91 8964990913
+Date:
+24.07.2025
+Referred by: Dr. Laksh Konda
+Sample collected: 24.07.2025 Report date: 24.07.2025
+Test
+Result
+Unit
+Reference Range
+Flag
+Widal Test
+Reactive (TO
+1:320)
+Non-reactive
+ABNORMAL
+WBC Count
+16,933
+/uL
+4000 - 11000
+H
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

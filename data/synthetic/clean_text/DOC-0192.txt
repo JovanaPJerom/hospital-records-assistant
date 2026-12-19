@@ -1,0 +1,35 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PRESCRIPTION
+Patient Name:
+Warhi Shroff
+Age / Sex:
+24 Y / Female
+Date of Birth:
+18/04/2001
+Date:
+14/05/2025
+Diagnosis: Migraine without aura
+No.
+Medicine
+Dose
+Frequency
+Duration
+1
+Sumatriptan
+50 mg
+at onset of headache, may
+repeat once
+as needed
+2
+Propranolol
+40 mg
+twice daily
+30 days
+Advice
+- Maintain regular sleep
+- Keep a headache diary
+- Avoid known triggers
+Next review: 12/08/2025
+Dr. Ikbal Kaul (Reg. No. KMC-22156)

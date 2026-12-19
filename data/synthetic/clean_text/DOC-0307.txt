@@ -1,0 +1,44 @@
+Apex Diagnostics Laboratory
+Unit 4, Sample Plaza, Sampletown | Tel: 0000-111111
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient Name:
+Viraj Mani
+UHID:
+HMS-00050
+Age / Sex:
+54 Y / Male
+Phone:
+8165604945
+Date:
+30-Oct-2025
+Referred by: Dr. Alexander Chander
+Sample collected: 30-Oct-2025 Report date: 30-Oct-2025
+Test
+Result
+Unit
+Reference Range
+Flag
+Serum Creatinine
+2.78
+mg/dL
+0.6 - 1.2
+H
+eGFR
+53
+mL/min/1.73m
+2
+90 - 120
+L
+Blood Urea
+89
+mg/dL
+15 - 40
+H
+Hemoglobin
+10.0
+g/dL
+13.5 - 17.5
+L
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

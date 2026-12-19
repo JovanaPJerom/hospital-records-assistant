@@ -1,0 +1,25 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PATIENT REGISTRATION FORM
+UHID
+To be assigned
+Full name
+Xiti DAlia
+Date of birth
+30/05/1971
+Age / Sex
+53 Y / Female
+Mobile number
+6645352181
+Address
+75, Saini Circle, Vijayanagaram-796405
+Blood group
+B+
+Known allergies
+Sulfa drugs
+Emergency contact
+Chanakya DAlia (Spouse) - 8523124329
+Date of registration
+18/04/2025
+Patient signature: ______________________ Registered by: Front Office

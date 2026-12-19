@@ -1,0 +1,39 @@
+Lakeshore Clinic
+7 Demo Street, Sampletown | Tel: 0000-222222
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient Name:
+Viraj Mani
+UHID:
+HMS-00050
+Age / Sex:
+54 Y / Male
+Date of Birth:
+09-Mar-1971
+Phone:
++91 8165604945
+Date:
+03-Jan-2026
+Department: General Medicine
+Consulting Doctor: Dr. Laksh Konda
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+121/73
+73
+98.4
+98
+52.0
+Presenting complaints
+Patient complains of burning pain in upper abdomen, acidity, bloating.
+Diagnosis
+Gastritis (ICD-10: K29.70)
+Advice
+- Avoid spicy food
+- Small frequent meals
+- Avoid pain-killers on empty stomach
+Follow-up
+Review on 02-Feb-2026 or earlier if symptoms worsen.
+Dr. Laksh Konda (Reg. No. KMC-87397)

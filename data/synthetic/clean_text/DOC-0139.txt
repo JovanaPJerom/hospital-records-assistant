@@ -1,0 +1,39 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient Name:
+Darsh Shan
+UHID:
+HMS-00024
+Age / Sex:
+23 Y / Male
+Date of Birth:
+22/12/2001
+Phone:
+8919058651
+Date:
+10/08/2025
+Department: General Medicine
+Consulting Doctor: Dr. Laksh Konda
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+121/84
+67
+98.6
+98
+83.5
+Presenting complaints
+Patient complains of bloating, burning pain in upper abdomen, acidity.
+Diagnosis
+Gastritis (ICD-10: K29.70)
+Advice
+- Avoid spicy food
+- Small frequent meals
+- Avoid pain-killers on empty stomach
+Follow-up
+Review on 09/10/2025 or earlier if symptoms worsen.
+Dr. Laksh Konda (Reg. No. KMC-87397)

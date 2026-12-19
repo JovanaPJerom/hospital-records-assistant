@@ -1,0 +1,41 @@
+MERIDIAN CARE HOSPITAL - OPD ANNEX
+12 Example Road, Sampletown 000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient
+Name:
+Megha Setty
+UHID:
+HMS-00039
+Age / Sex:
+78 Y / Female
+Date of
+Birth:
+07.11.1946
+Phone:
++91 6724005045
+Date:
+27.06.2025
+Department: General Medicine
+Consulting Doctor: Dr. Daksh Bakshi
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+119/79
+88
+98.6
+96
+42.4
+Presenting complaints
+Patient complains of acidity.
+Diagnosis
+Gastritis (ICD-10: K29.70)
+Advice
+- Avoid spicy food
+- Small frequent meals
+- Avoid pain-killers on empty stomach
+Follow-up
+Review on 11.07.2025 or earlier if symptoms worsen.
+Dr. Daksh Bakshi (Reg. No. KMC-39256)

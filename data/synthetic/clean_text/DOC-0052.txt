@@ -1,0 +1,37 @@
+Lakeshore Clinic
+7 Demo Street, Sampletown | Tel: 0000-222222
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient Name:
+Mrs. Ikshita Yadav
+Age / Sex:
+41 Y / Female
+Date of Birth:
+12-Oct-1983
+Phone:
++91 8751079911
+Date:
+16-May-2025
+Department: General Medicine
+Consulting Doctor: Dr. Laksh Konda
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+122/81
+83
+98.2
+96
+44.5
+Presenting complaints
+Patient complains of acidity.
+Diagnosis
+Gastritis (ICD-10: K29.70)
+Advice
+- Avoid spicy food
+- Small frequent meals
+- Avoid pain-killers on empty stomach
+Follow-up
+Review on 30-Jun-2025 or earlier if symptoms worsen.
+Dr. Laksh Konda (Reg. No. KMC-87397)

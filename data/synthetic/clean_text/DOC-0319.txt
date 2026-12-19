@@ -1,0 +1,38 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PRESCRIPTION
+Patient Name:
+Upadhriti Rastogi
+UHID:
+HMS-00051
+Age / Sex:
+59 Y / Female
+Date of Birth:
+16/06/1966
+Phone:
++91 6940244550
+Date:
+30/12/2025
+Diagnosis: Type 2 Diabetes Mellitus
+No.
+Medicine
+Dose
+Frequency
+Duration
+1
+Metformin
+500 mg
+twice daily after meals
+30 days
+2
+Glimepiride
+1 mg
+once daily before breakfast
+30 days
+Advice
+- Low sugar, high fibre diet
+- Walk 30 minutes daily
+- Monitor blood sugar at home
+Next review: 13/01/2026
+Dr. Daksh Bakshi (Reg. No. KMC-39256)

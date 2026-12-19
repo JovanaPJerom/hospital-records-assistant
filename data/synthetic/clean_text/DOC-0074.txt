@@ -1,0 +1,36 @@
+Lakeshore Clinic
+7 Demo Street, Sampletown | Tel: 0000-222222
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient Name:
+Banjeet Saini
+UHID:
+HMS-00013
+Age / Sex:
+40 Y / Male
+Phone:
+9923226025
+Date:
+19-Apr-2026
+Department: General Medicine
+Consulting Doctor: Dr. Laksh Konda
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+127/79
+81
+98.4
+94
+86.7
+Presenting complaints
+Patient complains of cold intolerance, tiredness, constipation.
+Diagnosis
+Hypothyroidism (ICD-10: E03.9)
+Advice
+- Take tablet 30 minutes before breakfast
+- Repeat thyroid profile in 6 weeks
+Follow-up
+Review on 03-May-2026 or earlier if symptoms worsen.
+Dr. Laksh Konda (Reg. No. KMC-87397)

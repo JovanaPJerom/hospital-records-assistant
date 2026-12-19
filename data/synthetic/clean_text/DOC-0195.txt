@@ -1,0 +1,41 @@
+MERIDIAN CARE HOSPITAL - OPD ANNEX
+12 Example Road, Sampletown 000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PRESCRIPTION
+Patient
+Name:
+Warhi Shroff
+UHID:
+HMS-00032
+Age / Sex:
+25 Y / Female
+Date of
+Birth:
+18.04.2001
+Phone:
++91 8648877190
+Date:
+30.09.2026
+Diagnosis: Urinary Tract Infection
+No.
+Medicine
+Dose
+Frequency
+Duration
+1
+Nitrofurantoin
+100 mg
+twice daily after food
+5 days
+2
+Potassium Citrate Syrup
+10 mL
+three times daily in
+water
+5 days
+Advice
+- Drink 3 litres of water daily
+- Maintain genital hygiene
+- Return if fever develops
+Next review: 29.11.2026
+Dr. Daksh Bakshi (Reg. No. KMC-39256)

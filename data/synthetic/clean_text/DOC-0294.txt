@@ -1,0 +1,39 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient Name:
+Bakhshi Keer
+UHID:
+HMS-00048
+Age / Sex:
+47 Y / Male
+Date of Birth:
+28/05/1978
+Phone:
++91 9177115921
+Date:
+06/12/2025
+Department: Neurology
+Consulting Doctor: Dr. Ikbal Kaul
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+114/74
+70
+98.8
+94
+67.5
+Presenting complaints
+Patient complains of one-sided throbbing headache.
+Diagnosis
+Migraine without aura (ICD-10: G43.009)
+Advice
+- Maintain regular sleep
+- Keep a headache diary
+- Avoid known triggers
+Follow-up
+Review on 20/01/2026 or earlier if symptoms worsen.
+Dr. Ikbal Kaul (Reg. No. KMC-22156)

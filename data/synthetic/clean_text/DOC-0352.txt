@@ -1,0 +1,36 @@
+Lakeshore Clinic
+7 Demo Street, Sampletown | Tel: 0000-222222
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PRESCRIPTION
+Patient Name:
+Xiti DAlia
+Age / Sex:
+54 Y / Female
+Date of Birth:
+30-May-1971
+Phone:
+6645352181
+Date:
+24-Jul-2025
+Diagnosis: Type 2 Diabetes Mellitus
+No.
+Medicine
+Dose
+Frequency
+Duration
+1
+Metformin
+500 mg
+twice daily after meals
+30 days
+2
+Glimepiride
+1 mg
+once daily before breakfast
+30 days
+Advice
+- Low sugar, high fibre diet
+- Walk 30 minutes daily
+- Monitor blood sugar at home
+Next review: 07-Aug-2025
+Dr. Laksh Konda (Reg. No. KMC-87397)

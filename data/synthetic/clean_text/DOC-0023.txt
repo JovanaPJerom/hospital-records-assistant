@@ -1,0 +1,31 @@
+CITYPATH LABS
+Block C, Model Complex, Sampletown | Tel: 0000-333333
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient
+Name:
+Faraj Prakash
+UHID:
+HMS-00006
+Age / Sex:
+34 Y / Male
+Date of
+Birth:
+08.01.1991
+Date:
+11.08.2025
+Referred by: Dr. Jasmit Dewan
+Sample collected: 11.08.2025 Report date: 11.08.2025
+Test
+Result
+Unit
+Reference Range
+Flag
+Absolute Eosinophil
+Count
+650
+/uL
+40 - 440
+H
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

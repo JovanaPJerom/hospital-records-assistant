@@ -1,0 +1,32 @@
+CITYPATH LABS
+Block C, Model Complex, Sampletown | Tel: 0000-333333
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient
+Name:
+Xiti DAlia
+Age / Sex:
+55 Y / Female
+Phone:
++91 6645352181
+Date:
+15.06.2026
+Referred by: Dr. Daksh Bakshi
+Sample collected: 15.06.2026 Report date: 15.06.2026
+Test
+Result
+Unit
+Reference Range
+Flag
+Serum Creatinine
+2.47
+mg/dL
+0.6 - 1.2
+H
+Serum Potassium
+5.4
+mmol/L
+3.5 - 5.1
+H
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

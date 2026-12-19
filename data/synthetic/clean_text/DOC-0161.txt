@@ -1,0 +1,32 @@
+MERIDIAN CARE HOSPITAL - OPD ANNEX
+12 Example Road, Sampletown 000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PRESCRIPTION
+Patient
+Name:
+Oni Shukla
+Age / Sex:
+34 Y / Female
+Date:
+24.01.2026
+Diagnosis: Polycystic Ovary Syndrome
+No.
+Medicine
+Dose
+Frequency
+Duration
+1
+Metformin
+500 mg
+twice daily after meals
+30 days
+2
+Myo-inositol
+2 g
+one sachet twice daily
+30 days
+Advice
+- Weight reduction through diet and exercise
+- Track menstrual cycles
+Next review: 10.03.2026
+Dr. Udyati Balay (Reg. No. KMC-10851)

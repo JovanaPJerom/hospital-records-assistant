@@ -1,0 +1,40 @@
+MERIDIAN CARE HOSPITAL - OPD ANNEX
+12 Example Road, Sampletown 000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient
+Name:
+Hredhaan Rattan
+UHID:
+HMS-00011
+Age / Sex:
+59 Y / Male
+Date of
+Birth:
+14.03.1966
+Phone:
++91 8124118244
+Date:
+30.01.2026
+Department: General Medicine
+Consulting Doctor: Dr. Laksh Konda
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+126/81
+92
+98.4
+98
+53.6
+Presenting complaints
+Patient complains of weakness, pallor.
+Diagnosis
+Iron Deficiency Anemia (ICD-10: D50.9)
+Advice
+- Iron-rich diet: leafy vegetables, jaggery, dates
+- Avoid tea with meals
+Follow-up
+Review on 30.04.2026 or earlier if symptoms worsen.
+Dr. Laksh Konda (Reg. No. KMC-87397)

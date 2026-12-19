@@ -1,0 +1,33 @@
+Apex Diagnostics Laboratory
+Unit 4, Sample Plaza, Sampletown | Tel: 0000-111111
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient Name:
+Mrs. Bina Yogi
+Age / Sex:
+36 Y / Female
+Date of Birth:
+22-Aug-1989
+Phone:
++91 7036541458
+Date:
+09-Sep-2025
+Referred by: Dr. Udyati Balay
+Sample collected: 09-Sep-2025 Report date: 09-Sep-2025
+Test
+Result
+Unit
+Reference Range
+Flag
+Total Testosterone (Female)
+96
+ng/dL
+15 - 70
+H
+Fasting Blood Glucose
+205
+mg/dL
+70 - 99
+H
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

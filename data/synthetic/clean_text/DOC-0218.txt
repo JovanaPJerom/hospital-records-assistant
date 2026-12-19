@@ -1,0 +1,37 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient Name:
+Mr. Wyatt Malhotra
+Age / Sex:
+80 Y / Male
+Date of Birth:
+08/02/1946
+Phone:
+7248086131
+Date:
+11/04/2026
+Department: General Medicine
+Consulting Doctor: Dr. Daksh Bakshi
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+116/74
+82
+98.7
+99
+90.4
+Presenting complaints
+Patient complains of routine check-up.
+Diagnosis
+Hyperlipidemia (ICD-10: E78.5)
+Advice
+- Low fat diet
+- Regular exercise
+- Repeat lipid profile in 3 months
+Follow-up
+Review on 10/06/2026 or earlier if symptoms worsen.
+Dr. Daksh Bakshi (Reg. No. KMC-39256)

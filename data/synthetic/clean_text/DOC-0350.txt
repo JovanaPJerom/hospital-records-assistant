@@ -1,0 +1,33 @@
+Apex Diagnostics Laboratory
+Unit 4, Sample Plaza, Sampletown | Tel: 0000-111111
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient Name:
+Xiti DAlia
+Age / Sex:
+53 Y / Female
+Date of Birth:
+30-May-1971
+Phone:
+6645352181
+Date:
+18-Apr-2025
+Referred by: Dr. Daksh Bakshi
+Sample collected: 18-Apr-2025 Report date: 18-Apr-2025
+Test
+Result
+Unit
+Reference Range
+Flag
+HbA1c
+8.6
+%
+4 - 5.6
+H
+Fasting Blood Glucose
+208
+mg/dL
+70 - 99
+H
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

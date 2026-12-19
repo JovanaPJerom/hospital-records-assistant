@@ -1,0 +1,28 @@
+Apex Diagnostics Laboratory
+Unit 4, Sample Plaza, Sampletown | Tel: 0000-111111
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient Name:
+Chandresh Sarraf
+Age / Sex:
+38 Y / Male
+Date of Birth:
+18-Aug-1986
+Phone:
++91 8024026811
+Date:
+16-Mar-2025
+Referred by: Dr. Jasmit Dewan
+Sample collected: 16-Mar-2025 Report date: 16-Mar-2025
+Test
+Result
+Unit
+Reference Range
+Flag
+Absolute Eosinophil Count
+753
+/uL
+40 - 440
+H
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

@@ -1,0 +1,36 @@
+Apex Diagnostics Laboratory
+Unit 4, Sample Plaza, Sampletown | Tel: 0000-111111
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient Name:
+Naksh Bhandari
+Age / Sex:
+38 Y / Male
+Date of Birth:
+12-Oct-1987
+Phone:
+8278680112
+Date:
+09-Nov-2025
+Referred by: Dr. Daksh Bakshi
+Sample collected: 09-Nov-2025 Report date: 09-Nov-2025
+Test
+Result
+Unit
+Reference Range
+Flag
+Platelet Count
+127,232
+/uL
+150000 - 410000
+L
+Hematocrit
+50.1
+%
+40 - 52
+NS1 Antigen
+Positive
+Negative
+ABNORMAL
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

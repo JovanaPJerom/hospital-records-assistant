@@ -1,0 +1,32 @@
+Lakeshore Clinic
+7 Demo Street, Sampletown | Tel: 0000-222222
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PRESCRIPTION
+Patient Name:
+Mr. Banjeet Saini
+UHID:
+HMS-00013
+Age / Sex:
+40 Y / Male
+Date of Birth:
+06-Mar-1986
+Phone:
++91 9923226025
+Date:
+03-Jul-2026
+Diagnosis: Hypothyroidism
+No.
+Medicine
+Dose
+Frequency
+Duration
+1
+Levothyroxine
+75 mcg
+once daily on empty stomach
+30 days
+Advice
+- Take tablet 30 minutes before breakfast
+- Repeat thyroid profile in 6 weeks
+Next review: 17-Aug-2026
+Dr. Laksh Konda (Reg. No. KMC-87397)

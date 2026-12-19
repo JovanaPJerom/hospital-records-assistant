@@ -1,0 +1,39 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient Name:
+Mrs. Megha Setty
+UHID:
+HMS-00039
+Age / Sex:
+78 Y / Female
+Date of Birth:
+07/11/1946
+Phone:
++91 6724005045
+Date:
+09/04/2025
+Department: General Medicine
+Consulting Doctor: Dr. Laksh Konda
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+121/82
+86
+98.6
+94
+50.9
+Presenting complaints
+Patient complains of bloating.
+Diagnosis
+Gastritis (ICD-10: K29.70)
+Advice
+- Avoid spicy food
+- Small frequent meals
+- Avoid pain-killers on empty stomach
+Follow-up
+Review on 23/04/2025 or earlier if symptoms worsen.
+Dr. Laksh Konda (Reg. No. KMC-87397)

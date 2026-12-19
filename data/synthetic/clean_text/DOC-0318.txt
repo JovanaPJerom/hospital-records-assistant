@@ -1,0 +1,37 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient Name:
+Mrs. Upadhriti Rastogi
+UHID:
+HMS-00051
+Age / Sex:
+59 Y / Female
+Date of Birth:
+16/06/1966
+Date:
+30/12/2025
+Department: General Medicine
+Consulting Doctor: Dr. Daksh Bakshi
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+114/84
+76
+98.6
+97
+66.3
+Presenting complaints
+Patient complains of frequent urination, fatigue.
+Diagnosis
+Type 2 Diabetes Mellitus (ICD-10: E11.9)
+Advice
+- Low sugar, high fibre diet
+- Walk 30 minutes daily
+- Monitor blood sugar at home
+Follow-up
+Review on 13/01/2026 or earlier if symptoms worsen.
+Dr. Daksh Bakshi (Reg. No. KMC-39256)

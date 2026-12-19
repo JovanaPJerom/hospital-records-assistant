@@ -1,0 +1,25 @@
+MERIDIAN CARE HOSPITAL - OPD ANNEX
+12 Example Road, Sampletown 000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PATIENT REGISTRATION FORM
+UHID
+HMS-00033
+Full name
+Kai Oak
+Date of birth
+29.03.1978
+Age / Sex
+47 Y / Male
+Mobile number
+9429671756
+Address
+31/36, Khosla Chowk, Pallavaram 014363
+Blood group
+B+
+Known allergies
+None known
+Emergency contact
+Meera Oak (Spouse) - 7567468071
+Date of registration
+01.09.2025
+Patient signature: ______________________ Registered by: Front Office

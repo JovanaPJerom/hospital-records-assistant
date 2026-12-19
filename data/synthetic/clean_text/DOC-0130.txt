@@ -1,0 +1,45 @@
+CITYPATH LABS
+Block C, Model Complex, Sampletown | Tel: 0000-333333
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient
+Name:
+Vaishnavi Kala
+Age / Sex:
+41 Y / Female
+Date of
+Birth:
+03.07.1984
+Phone:
+7755646417
+Date:
+18.09.2025
+Referred by: Dr. Daksh Bakshi
+Sample collected: 18.09.2025 Report date: 18.09.2025
+Test
+Result
+Unit
+Reference Range
+Flag
+Total Cholesterol
+276
+mg/dL
+< 200
+H
+LDL Cholesterol
+196
+mg/dL
+< 100
+H
+HDL Cholesterol
+30
+mg/dL
+40 - 80
+L
+Triglycerides
+363
+mg/dL
+< 150
+H
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

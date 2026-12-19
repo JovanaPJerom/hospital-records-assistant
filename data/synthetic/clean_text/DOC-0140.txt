@@ -1,0 +1,36 @@
+Lakeshore Clinic
+7 Demo Street, Sampletown | Tel: 0000-222222
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PRESCRIPTION
+Patient Name:
+Darsh Shan
+UHID:
+HMS-00024
+Age / Sex:
+23 Y / Male
+Date of Birth:
+22-Dec-2001
+Date:
+10-Aug-2025
+Diagnosis: Gastritis
+No.
+Medicine
+Dose
+Frequency
+Duration
+1
+Pantoprazole
+40 mg
+once daily before breakfast
+14 days
+2
+Domperidone
+10 mg
+twice daily before meals
+7 days
+Advice
+- Avoid spicy food
+- Small frequent meals
+- Avoid pain-killers on empty stomach
+Next review: 09-Oct-2025
+Dr. Laksh Konda (Reg. No. KMC-87397)

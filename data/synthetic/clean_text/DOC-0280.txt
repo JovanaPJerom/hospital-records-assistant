@@ -1,0 +1,39 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient Name:
+Shah, Ranbir
+UHID:
+HMS-00046
+Age / Sex:
+67 Y / Male
+Date of Birth:
+07/07/1958
+Phone:
+7293183933
+Date:
+21/02/2026
+Department: General Medicine
+Consulting Doctor: Dr. Daksh Bakshi
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+120/72
+82
+97.9
+97
+58.2
+Presenting complaints
+Patient complains of burning micturition, lower abdominal discomfort.
+Diagnosis
+Urinary Tract Infection (ICD-10: N39.0)
+Advice
+- Drink 3 litres of water daily
+- Maintain genital hygiene
+- Return if fever develops
+Follow-up
+Review on 07/04/2026 or earlier if symptoms worsen.
+Dr. Daksh Bakshi (Reg. No. KMC-39256)

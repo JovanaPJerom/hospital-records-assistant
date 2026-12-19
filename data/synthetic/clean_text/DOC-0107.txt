@@ -1,0 +1,38 @@
+Lakeshore Clinic
+7 Demo Street, Sampletown | Tel: 0000-222222
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PRESCRIPTION
+Patient Name:
+Maya Panchal
+UHID:
+HMS-00019
+Age / Sex:
+70 Y / Female
+Date of Birth:
+20-Mar-1955
+Phone:
+9277434873
+Date:
+24-May-2025
+Diagnosis: Fracture of distal radius
+No.
+Medicine
+Dose
+Frequency
+Duration
+1
+Paracetamol
+650 mg
+three times daily
+5 days
+2
+Calcium with Vitamin D3
+500 mg / 250 IU
+once daily
+30 days
+Advice
+- Keep arm elevated
+- Cast care instructions given
+- Follow-up with X-ray in 2 weeks
+Next review: 08-Jul-2025
+Dr. Charan Chahal (Reg. No. KMC-81426)

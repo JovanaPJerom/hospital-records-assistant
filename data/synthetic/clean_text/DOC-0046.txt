@@ -1,0 +1,38 @@
+Lakeshore Clinic
+7 Demo Street, Sampletown | Tel: 0000-222222
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+DISCHARGE SUMMARY
+Patient Name:
+Mr. Warjas Kibe
+UHID:
+HMS-00009
+Age / Sex:
+21 Y / Male
+Phone:
++91 6219136193
+Date:
+22-Apr-2026
+Date of admission
+Date of discharge
+Department
+Treating doctor
+17-Apr-2026
+22-Apr-2026
+General Medicine
+Dr. Laksh Konda
+Final diagnosis
+Dengue Fever (ICD-10: A90)
+Presentation
+Admitted with rash, body ache, retro-orbital pain. On admission BP 126/83 mmHg, temperature 100.4 F, SpO2 97%.
+Hospital course
+Monitored with daily platelet counts. Managed with IV fluids and symptomatic care. Platelets recovered and fever free for 48
+hours at discharge.
+Medications on discharge
+1. Paracetamol 650 mg - every 6 hours if fever for 5 days
+2. Oral Rehydration Salts 1 sachet - in 1 litre water, sip frequently for 5 days
+Advice and follow-up
+- Plenty of oral fluids
+- Avoid NSAIDs and aspirin
+- Return if bleeding or severe abdominal pain
+Review in OPD on 01-Jun-2026.
+Dr. Laksh Konda (Reg. No. KMC-87397)

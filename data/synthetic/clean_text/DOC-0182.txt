@@ -1,0 +1,43 @@
+MERIDIAN CARE HOSPITAL - OPD ANNEX
+12 Example Road, Sampletown 000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+DISCHARGE SUMMARY
+Patient
+Name:
+Geetika Contractor
+UHID:
+HMS-00030
+Age / Sex:
+45 Y / Female
+Date of
+Birth:
+06.05.1980
+Phone:
++91 8964990913
+Date:
+28.07.2025
+Date of admission
+Date of discharge
+Department
+Treating doctor
+24.07.2025
+28.07.2025
+General Medicine
+Dr. Laksh Konda
+Final diagnosis
+Typhoid Fever (ICD-10: A01.00)
+Presentation
+Admitted with high-grade fever for 6 days. On admission BP 125/75 mmHg, temperature
+101.4 F, SpO2 96%.
+Hospital course
+Treated with IV fluids, antipyretics and antibiotics. Fever settled by day 4.
+Tolerating oral diet at discharge.
+Medications on discharge
+1. Azithromycin 500 mg - once daily for 7 days
+2. Paracetamol 650 mg - every 6 hours if fever for 5 days
+Advice and follow-up
+- Drink boiled water
+- Soft easily digestible diet
+- Rest
+Review in OPD on 07.09.2025.
+Dr. Laksh Konda (Reg. No. KMC-87397)

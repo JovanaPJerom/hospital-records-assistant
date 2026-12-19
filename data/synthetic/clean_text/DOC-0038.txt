@@ -1,0 +1,29 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PRESCRIPTION
+Patient Name:
+Pallavi Bail
+Age / Sex:
+74 Y / Female
+Phone:
++91 7606474687
+Date:
+26/04/2026
+Diagnosis: Hyperlipidemia
+No.
+Medicine
+Dose
+Frequency
+Duration
+1
+Atorvastatin
+20 mg
+once daily at night
+30 days
+Advice
+- Low fat diet
+- Regular exercise
+- Repeat lipid profile in 3 months
+Next review: 10/05/2026
+Dr. Laksh Konda (Reg. No. KMC-87397)

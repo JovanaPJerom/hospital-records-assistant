@@ -1,0 +1,36 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient Name:
+Orinder Lalla
+Age / Sex:
+59 Y / Male
+Date of Birth:
+09/07/1965
+Phone:
+6305641395
+Date:
+13/06/2025
+Department: General Medicine
+Consulting Doctor: Dr. Daksh Bakshi
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+122/72
+78
+98.2
+96
+72.6
+Presenting complaints
+Patient complains of tiredness, cold intolerance.
+Diagnosis
+Hypothyroidism (ICD-10: E03.9)
+Advice
+- Take tablet 30 minutes before breakfast
+- Repeat thyroid profile in 6 weeks
+Follow-up
+Review on 28/07/2025 or earlier if symptoms worsen.
+Dr. Daksh Bakshi (Reg. No. KMC-39256)

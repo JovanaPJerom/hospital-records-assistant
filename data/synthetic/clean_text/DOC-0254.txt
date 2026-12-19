@@ -1,0 +1,37 @@
+CITYPATH LABS
+Block C, Model Complex, Sampletown | Tel: 0000-333333
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient
+Name:
+Ishwar Bail
+UHID:
+HMS-00041
+Age / Sex:
+32 Y / Male
+Date of
+Birth:
+03.06.1993
+Phone:
+8944064090
+Date:
+30.11.2025
+Referred by: Dr. Charan Chahal
+Sample collected: 30.11.2025 Report date: 30.11.2025
+Test
+Result
+Unit
+Reference Range
+Flag
+Serum Calcium
+7.9
+mg/dL
+8.6 - 10.2
+L
+Vitamin D (25-OH)
+17
+ng/mL
+30 - 100
+L
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

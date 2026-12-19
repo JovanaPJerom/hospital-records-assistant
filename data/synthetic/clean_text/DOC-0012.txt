@@ -1,0 +1,35 @@
+Apex Diagnostics Laboratory
+Unit 4, Sample Plaza, Sampletown | Tel: 0000-111111
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient Name:
+Maya Setty
+UHID:
+HMS-00002
+Age / Sex:
+74 Y / Female
+Date of Birth:
+03-Mar-1951
+Phone:
+9532871012
+Date:
+03-Jan-2026
+Referred by: Dr. Charan Chahal
+Sample collected: 03-Jan-2026 Report date: 03-Jan-2026
+Test
+Result
+Unit
+Reference Range
+Flag
+Serum Calcium
+7.8
+mg/dL
+8.6 - 10.2
+L
+Vitamin D (25-OH)
+14
+ng/mL
+30 - 100
+L
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

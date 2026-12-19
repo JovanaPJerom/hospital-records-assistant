@@ -1,0 +1,36 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PRESCRIPTION
+Patient Name:
+Viraj Mani
+Age / Sex:
+54 Y / Male
+Date of Birth:
+09/03/1971
+Phone:
++91 8165604945
+Date:
+04/02/2026
+Diagnosis: Chronic Kidney Disease Stage 3
+No.
+Medicine
+Dose
+Frequency
+Duration
+1
+Sodium Bicarbonate
+500 mg
+twice daily
+30 days
+2
+Furosemide
+20 mg
+once daily in the morning
+30 days
+Advice
+- Restrict salt and protein intake
+- Avoid NSAID pain-killers
+- Monitor urine output
+Next review: 05/05/2026
+Dr. Alexander Chander (Reg. No. KMC-46421)

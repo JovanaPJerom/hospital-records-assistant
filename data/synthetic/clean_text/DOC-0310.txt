@@ -1,0 +1,37 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient Name:
+Viraj Mani
+UHID:
+HMS-00050
+Age / Sex:
+54 Y / Male
+Phone:
+8165604945
+Date:
+04/02/2026
+Department: Nephrology
+Consulting Doctor: Dr. Alexander Chander
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+112/73
+90
+98.5
+94
+88.4
+Presenting complaints
+Patient complains of swelling of feet, reduced urine output, fatigue.
+Diagnosis
+Chronic Kidney Disease Stage 3 (ICD-10: N18.30)
+Advice
+- Restrict salt and protein intake
+- Avoid NSAID pain-killers
+- Monitor urine output
+Follow-up
+Review on 05/05/2026 or earlier if symptoms worsen.
+Dr. Alexander Chander (Reg. No. KMC-46421)

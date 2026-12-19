@@ -1,0 +1,31 @@
+Apex Diagnostics Laboratory
+Unit 4, Sample Plaza, Sampletown | Tel: 0000-111111
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient Name:
+Warhi Shroff
+UHID:
+HMS-00032
+Age / Sex:
+25 Y / Female
+Date:
+18-Oct-2026
+Referred by: Dr. Daksh Bakshi
+Sample collected: 18-Oct-2026 Report date: 18-Oct-2026
+Test
+Result
+Unit
+Reference Range
+Flag
+Urine Pus Cells
+21
+/hpf
+0 - 5
+H
+Urine Culture
+E. coli >100000
+CFU/mL
+No growth
+ABNORMAL
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

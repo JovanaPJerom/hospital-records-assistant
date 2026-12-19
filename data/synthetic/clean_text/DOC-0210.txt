@@ -1,0 +1,34 @@
+MERIDIAN CARE HOSPITAL - OPD ANNEX
+12 Example Road, Sampletown 000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient
+Name:
+Niharika Pillay
+Age / Sex:
+33 Y / Female
+Date:
+17.10.2025
+Department: Neurology
+Consulting Doctor: Dr. Ikbal Kaul
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+115/83
+76
+98.8
+95
+49.1
+Presenting complaints
+Patient complains of sensitivity to light.
+Diagnosis
+Migraine without aura (ICD-10: G43.009)
+Advice
+- Maintain regular sleep
+- Keep a headache diary
+- Avoid known triggers
+Follow-up
+Review on 16.12.2025 or earlier if symptoms worsen.
+Dr. Ikbal Kaul (Reg. No. KMC-22156)

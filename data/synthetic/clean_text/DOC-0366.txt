@@ -1,0 +1,36 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient Name:
+Ikbal Sawhney
+Age / Sex:
+66 Y / Male
+Date of Birth:
+23/01/1960
+Phone:
+6277997995
+Date:
+12/02/2026
+Department: General Medicine
+Consulting Doctor: Dr. Laksh Konda
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+124/71
+72
+98.1
+95
+73.2
+Presenting complaints
+Patient complains of tiredness, weight gain, constipation.
+Diagnosis
+Hypothyroidism (ICD-10: E03.9)
+Advice
+- Take tablet 30 minutes before breakfast
+- Repeat thyroid profile in 6 weeks
+Follow-up
+Review on 14/03/2026 or earlier if symptoms worsen.
+Dr. Laksh Konda (Reg. No. KMC-87397)

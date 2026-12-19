@@ -1,0 +1,34 @@
+Lakeshore Clinic
+7 Demo Street, Sampletown | Tel: 0000-222222
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PRESCRIPTION
+Patient Name:
+Upadhriti Rastogi
+Age / Sex:
+59 Y / Female
+Date of Birth:
+16-Jun-1966
+Date:
+14-Apr-2026
+Diagnosis: Type 2 Diabetes Mellitus
+No.
+Medicine
+Dose
+Frequency
+Duration
+1
+Metformin
+500 mg
+twice daily after meals
+30 days
+2
+Glimepiride
+1 mg
+once daily before breakfast
+30 days
+Advice
+- Low sugar, high fibre diet
+- Walk 30 minutes daily
+- Monitor blood sugar at home
+Next review: 28-Apr-2026
+Dr. Laksh Konda (Reg. No. KMC-87397)

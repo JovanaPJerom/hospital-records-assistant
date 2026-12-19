@@ -1,0 +1,38 @@
+Lakeshore Clinic
+7 Demo Street, Sampletown | Tel: 0000-222222
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+DISCHARGE SUMMARY
+Patient Name:
+Kritika Loke
+Age / Sex:
+49 Y / Female
+Date of Birth:
+29-May-1977
+Phone:
++91 7201632870
+Date:
+14-Jun-2026
+Date of admission
+Date of discharge
+Department
+Treating doctor
+07-Jun-2026
+14-Jun-2026
+Pulmonology
+Dr. Jasmit Dewan
+Final diagnosis
+Community Acquired Pneumonia (ICD-10: J18.9)
+Presentation
+Admitted with chest pain on breathing. On admission BP 116/71 mmHg, temperature 103.0 F, SpO2 92%.
+Hospital course
+Treated with IV antibiotics and oxygen support for 2 days. Chest X-ray showed right lower zone consolidation. Improved
+clinically.
+Medications on discharge
+1. Amoxicillin-Clavulanate 625 mg - twice daily after food for 7 days
+2. Paracetamol 650 mg - every 6 hours if fever for 5 days
+Advice and follow-up
+- Steam inhalation
+- Complete the antibiotic course
+- Repeat chest X-ray after 6 weeks
+Review in OPD on 06-Aug-2026.
+Dr. Jasmit Dewan (Reg. No. KMC-40495)

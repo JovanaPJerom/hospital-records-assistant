@@ -1,0 +1,45 @@
+Apex Diagnostics Laboratory
+Unit 4, Sample Plaza, Sampletown | Tel: 0000-111111
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient Name:
+Kritika Loke
+UHID:
+HMS-00018
+Age / Sex:
+49 Y / Female
+Date of Birth:
+29-May-1977
+Phone:
+7201632870
+Date:
+01-Jun-2026
+Referred by: Dr. Laksh Konda
+Sample collected: 01-Jun-2026 Report date: 01-Jun-2026
+Test
+Result
+Unit
+Reference Range
+Flag
+Total Cholesterol
+242
+mg/dL
+< 200
+H
+LDL Cholesterol
+160
+mg/dL
+< 100
+H
+HDL Cholesterol
+38
+mg/dL
+40 - 80
+L
+Triglycerides
+285
+mg/dL
+< 150
+H
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

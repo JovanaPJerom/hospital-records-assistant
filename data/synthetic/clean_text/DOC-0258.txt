@@ -1,0 +1,37 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient Name:
+Ishwar Bail
+Age / Sex:
+33 Y / Male
+Date of Birth:
+03/06/1993
+Phone:
++91 8944064090
+Date:
+27/07/2026
+Department: General Medicine
+Consulting Doctor: Dr. Laksh Konda
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+136/86
+82
+98.2
+95
+61.6
+Presenting complaints
+Patient complains of dizziness, headache, palpitations.
+Diagnosis
+Essential Hypertension (ICD-10: I10)
+Advice
+- Reduce salt intake
+- Check blood pressure daily
+- Avoid smoking and alcohol
+Follow-up
+Review on 26/08/2026 or earlier if symptoms worsen.
+Dr. Laksh Konda (Reg. No. KMC-87397)

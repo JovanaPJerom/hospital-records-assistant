@@ -1,0 +1,36 @@
+CITYPATH LABS
+Block C, Model Complex, Sampletown | Tel: 0000-333333
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient
+Name:
+Xiti DAlia
+Age / Sex:
+54 Y / Female
+Date of
+Birth:
+30.05.1971
+Phone:
++91 6645352181
+Date:
+24.07.2025
+Referred by: Dr. Laksh Konda
+Sample collected: 24.07.2025 Report date: 24.07.2025
+Test
+Result
+Unit
+Reference Range
+Flag
+HbA1c
+7.2
+%
+4 - 5.6
+H
+Fasting Blood
+Glucose
+159
+mg/dL
+70 - 99
+H
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

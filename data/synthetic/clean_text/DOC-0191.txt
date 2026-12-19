@@ -1,0 +1,36 @@
+MERIDIAN CARE HOSPITAL - OPD ANNEX
+12 Example Road, Sampletown 000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient
+Name:
+Warhi Shroff
+Age / Sex:
+24 Y / Female
+Phone:
+8648877190
+Date:
+14.05.2025
+Department: Neurology
+Consulting Doctor: Dr. Ikbal Kaul
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+128/84
+91
+98.6
+96
+62.7
+Presenting complaints
+Patient complains of sensitivity to light, nausea.
+Diagnosis
+Migraine without aura (ICD-10: G43.009)
+Advice
+- Maintain regular sleep
+- Keep a headache diary
+- Avoid known triggers
+Follow-up
+Review on 12.08.2025 or earlier if symptoms worsen.
+Dr. Ikbal Kaul (Reg. No. KMC-22156)

@@ -1,0 +1,40 @@
+Lakeshore Clinic
+7 Demo Street, Sampletown | Tel: 0000-222222
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+DISCHARGE SUMMARY
+Patient Name:
+Upadhriti Rastogi
+UHID:
+HMS-00004
+Age / Sex:
+48 Y / Female
+Date of Birth:
+10-Dec-1977
+Phone:
++91 6543039117
+Date:
+12-Sep-2026
+Date of admission
+Date of discharge
+Department
+Treating doctor
+08-Sep-2026
+12-Sep-2026
+Pulmonology
+Dr. Jasmit Dewan
+Final diagnosis
+Community Acquired Pneumonia (ICD-10: J18.9)
+Presentation
+Admitted with cough with sputum, chest pain on breathing. On admission BP 116/84 mmHg, temperature 100.9 F, SpO2 93%.
+Hospital course
+Treated with IV antibiotics and oxygen support for 2 days. Chest X-ray showed right lower zone consolidation. Improved
+clinically.
+Medications on discharge
+1. Amoxicillin-Clavulanate 625 mg - twice daily after food for 7 days
+2. Paracetamol 650 mg - every 6 hours if fever for 5 days
+Advice and follow-up
+- Steam inhalation
+- Complete the antibiotic course
+- Repeat chest X-ray after 6 weeks
+Review in OPD on 22-Sep-2026.
+Dr. Jasmit Dewan (Reg. No. KMC-40495)

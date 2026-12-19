@@ -1,0 +1,33 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PRESCRIPTION
+Patient Name:
+Mrs. Aadhya Nath
+Age / Sex:
+37 Y / Female
+Date of Birth:
+24/05/1988
+Date:
+04/07/2025
+Diagnosis: Polycystic Ovary Syndrome
+No.
+Medicine
+Dose
+Frequency
+Duration
+1
+Metformin
+500 mg
+twice daily after meals
+30 days
+2
+Myo-inositol
+2 g
+one sachet twice daily
+30 days
+Advice
+- Weight reduction through diet and exercise
+- Track menstrual cycles
+Next review: 03/08/2025
+Dr. Udyati Balay (Reg. No. KMC-10851)

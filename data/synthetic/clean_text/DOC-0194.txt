@@ -1,0 +1,38 @@
+MERIDIAN CARE HOSPITAL - OPD ANNEX
+12 Example Road, Sampletown 000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient
+Name:
+Warhi Shroff
+UHID:
+HMS-00032
+Age / Sex:
+25 Y / Female
+Phone:
+8648877190
+Date:
+30.09.2026
+Department: General Medicine
+Consulting Doctor: Dr. Daksh Bakshi
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+113/80
+78
+98.9
+96
+67.7
+Presenting complaints
+Patient complains of lower abdominal discomfort.
+Diagnosis
+Urinary Tract Infection (ICD-10: N39.0)
+Advice
+- Drink 3 litres of water daily
+- Maintain genital hygiene
+- Return if fever develops
+Follow-up
+Review on 29.11.2026 or earlier if symptoms worsen.
+Dr. Daksh Bakshi (Reg. No. KMC-39256)

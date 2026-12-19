@@ -1,0 +1,39 @@
+Lakeshore Clinic
+7 Demo Street, Sampletown | Tel: 0000-222222
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient Name:
+Vaishnavi Kala
+UHID:
+HMS-00022
+Age / Sex:
+41 Y / Female
+Date of Birth:
+03-Jul-1984
+Phone:
+7755646417
+Date:
+18-Sep-2025
+Department: General Medicine
+Consulting Doctor: Dr. Daksh Bakshi
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+112/75
+79
+98.4
+98
+69.3
+Presenting complaints
+Patient complains of no specific complaints, routine check-up.
+Diagnosis
+Hyperlipidemia (ICD-10: E78.5)
+Advice
+- Low fat diet
+- Regular exercise
+- Repeat lipid profile in 3 months
+Follow-up
+Review on 17-Nov-2025 or earlier if symptoms worsen.
+Dr. Daksh Bakshi (Reg. No. KMC-39256)

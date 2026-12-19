@@ -1,0 +1,33 @@
+Apex Diagnostics Laboratory
+Unit 4, Sample Plaza, Sampletown | Tel: 0000-111111
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient Name:
+Naksh Bhandari
+Age / Sex:
+38 Y / Male
+Date of Birth:
+12-Oct-1987
+Phone:
++91 8278680112
+Date:
+05-May-2026
+Referred by: Dr. Daksh Bakshi
+Sample collected: 05-May-2026 Report date: 05-May-2026
+Test
+Result
+Unit
+Reference Range
+Flag
+Serum Creatinine
+2.58
+mg/dL
+0.6 - 1.2
+H
+Serum Potassium
+5.4
+mmol/L
+3.5 - 5.1
+H
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

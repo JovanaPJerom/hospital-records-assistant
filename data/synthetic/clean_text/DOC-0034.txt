@@ -1,0 +1,33 @@
+Apex Diagnostics Laboratory
+Unit 4, Sample Plaza, Sampletown | Tel: 0000-111111
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient Name:
+Pallavi Bail
+UHID:
+HMS-00008
+Age / Sex:
+73 Y / Female
+Phone:
+7606474687
+Date:
+30-Jul-2025
+Referred by: Dr. Charan Chahal
+Sample collected: 30-Jul-2025 Report date: 30-Jul-2025
+Test
+Result
+Unit
+Reference Range
+Flag
+Serum Calcium
+7.8
+mg/dL
+8.6 - 10.2
+L
+Vitamin D (25-OH)
+14
+ng/mL
+30 - 100
+L
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

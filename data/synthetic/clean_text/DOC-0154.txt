@@ -1,0 +1,38 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient Name:
+Oni Shukla
+UHID:
+HMS-00026
+Age / Sex:
+34 Y / Female
+Date of Birth:
+14/02/1991
+Phone:
++91 8808313678
+Date:
+31/07/2025
+Department: Gynaecology
+Consulting Doctor: Dr. Udyati Balay
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+116/84
+70
+98.5
+94
+44.6
+Presenting complaints
+Patient complains of irregular periods, acne, weight gain.
+Diagnosis
+Polycystic Ovary Syndrome (ICD-10: E28.2)
+Advice
+- Weight reduction through diet and exercise
+- Track menstrual cycles
+Follow-up
+Review on 30/08/2025 or earlier if symptoms worsen.
+Dr. Udyati Balay (Reg. No. KMC-10851)

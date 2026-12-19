@@ -1,0 +1,25 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PATIENT REGISTRATION FORM
+UHID
+To be assigned
+Full name
+Ikbal Sawhney
+Date of birth
+23/01/1960
+Age / Sex
+65 Y / Male
+Mobile number
+6277997995
+Address
+H.No. 585, Rao Nagar, Jhansi-713900
+Blood group
+O+
+Known allergies
+Peanuts
+Emergency contact
+Vamakshi Sawhney (Spouse) - 7717744905
+Date of registration
+23/10/2025
+Patient signature: ______________________ Registered by: Front Office

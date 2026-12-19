@@ -1,0 +1,37 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient Name:
+Megha Setty
+Age / Sex:
+78 Y / Female
+Date of Birth:
+07/11/1946
+Phone:
++91 6724005045
+Date:
+24/10/2025
+Department: General Medicine
+Consulting Doctor: Dr. Laksh Konda
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+124/72
+76
+98.6
+96
+45.9
+Presenting complaints
+Patient complains of burning pain in upper abdomen.
+Diagnosis
+Gastritis (ICD-10: K29.70)
+Advice
+- Avoid spicy food
+- Small frequent meals
+- Avoid pain-killers on empty stomach
+Follow-up
+Review on 08/12/2025 or earlier if symptoms worsen.
+Dr. Laksh Konda (Reg. No. KMC-87397)

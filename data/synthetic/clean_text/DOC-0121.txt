@@ -1,0 +1,32 @@
+CITYPATH LABS
+Block C, Model Complex, Sampletown | Tel: 0000-333333
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient
+Name:
+SANYA GUPTA
+Age / Sex:
+61 Y / Female
+Date of
+Birth:
+05.10.1964
+Date:
+28.10.2025
+Referred by: Dr. Laksh Konda
+Sample collected: 28.10.2025 Report date: 28.10.2025
+Test
+Result
+Unit
+Reference Range
+Flag
+Hemoglobin
+10.9
+g/dL
+12 - 15.5
+L
+Ferritin
+83
+ng/mL
+20 - 250
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

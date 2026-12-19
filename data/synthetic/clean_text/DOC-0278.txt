@@ -1,0 +1,33 @@
+Apex Diagnostics Laboratory
+Unit 4, Sample Plaza, Sampletown | Tel: 0000-111111
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient Name:
+Ikshita Trivedi
+UHID:
+HMS-00045
+Age / Sex:
+78 Y / Female
+Phone:
++91 6537735158
+Date:
+29-Sep-2026
+Referred by: Dr. Jasmit Dewan
+Sample collected: 29-Sep-2026 Report date: 29-Sep-2026
+Test
+Result
+Unit
+Reference Range
+Flag
+WBC Count
+18,702
+/uL
+4000 - 11000
+H
+CRP
+87
+mg/L
+0 - 6
+H
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

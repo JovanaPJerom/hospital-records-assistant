@@ -1,0 +1,35 @@
+Lakeshore Clinic
+7 Demo Street, Sampletown | Tel: 0000-222222
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient Name:
+Jyoti Balay
+Age / Sex:
+66 Y / Female
+Date of Birth:
+30-Jan-1959
+Date:
+18-Dec-2025
+Department: General Medicine
+Consulting Doctor: Dr. Laksh Konda
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+126/74
+91
+98.4
+97
+53.8
+Presenting complaints
+Patient complains of loss of appetite, abdominal pain.
+Diagnosis
+Typhoid Fever (ICD-10: A01.00)
+Advice
+- Drink boiled water
+- Soft easily digestible diet
+- Rest
+Follow-up
+Review on 17-Jan-2026 or earlier if symptoms worsen.
+Dr. Laksh Konda (Reg. No. KMC-87397)

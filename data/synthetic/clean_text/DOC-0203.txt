@@ -1,0 +1,33 @@
+CITYPATH LABS
+Block C, Model Complex, Sampletown | Tel: 0000-333333
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient
+Name:
+Kai Oak
+UHID:
+HMS-00033
+Age / Sex:
+47 Y / Male
+Date of
+Birth:
+29.03.1978
+Phone:
++91 9429671756
+Date:
+01.09.2025
+Referred by: Dr. Jasmit Dewan
+Sample collected: 01.09.2025 Report date: 01.09.2025
+Test
+Result
+Unit
+Reference Range
+Flag
+Absolute Eosinophil
+Count
+873
+/uL
+40 - 440
+H
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

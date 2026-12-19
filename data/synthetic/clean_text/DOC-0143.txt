@@ -1,0 +1,34 @@
+CITYPATH LABS
+Block C, Model Complex, Sampletown | Tel: 0000-333333
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient
+Name:
+Darsh Shan
+Age / Sex:
+23 Y / Male
+Date:
+05.12.2025
+Referred by: Dr. Laksh Konda
+Sample collected: 05.12.2025 Report date: 05.12.2025
+Test
+Result
+Unit
+Reference Range
+Flag
+Platelet Count
+110,703
+/uL
+150000 -
+410000
+L
+Hematocrit
+50.5
+%
+40 - 52
+NS1 Antigen
+Positive
+Negative
+ABNORMAL
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

@@ -1,0 +1,1468 @@
+[
+  {
+    "id": "Q001",
+    "category": "patient_last_lab",
+    "question": "What was Mahika Sarraf's most recent Ferritin result?",
+    "expected_answer": "52 ng/mL on 04 May 2025",
+    "patient_id": "HMS-00025",
+    "answer_data": {
+      "test": "Ferritin",
+      "value": 52,
+      "unit": "ng/mL",
+      "date": "2025-05-04"
+    },
+    "evidence_doc_ids": [
+      "DOC-0148"
+    ]
+  },
+  {
+    "id": "Q002",
+    "category": "patient_last_lab",
+    "question": "What was Hredhaan Rattan's most recent Hemoglobin result?",
+    "expected_answer": "8.7 g/dL on 10 May 2026 (low)",
+    "patient_id": "HMS-00011",
+    "answer_data": {
+      "test": "Hemoglobin",
+      "value": 8.7,
+      "unit": "g/dL",
+      "date": "2026-05-10"
+    },
+    "evidence_doc_ids": [
+      "DOC-0062"
+    ]
+  },
+  {
+    "id": "Q003",
+    "category": "patient_last_lab",
+    "question": "What was Oni Shukla's most recent Total Testosterone (Female) result?",
+    "expected_answer": "47 ng/dL on 24 Jan 2026",
+    "patient_id": "HMS-00026",
+    "answer_data": {
+      "test": "Total Testosterone (Female)",
+      "value": 47,
+      "unit": "ng/dL",
+      "date": "2026-01-24"
+    },
+    "evidence_doc_ids": [
+      "DOC-0162"
+    ]
+  },
+  {
+    "id": "Q004",
+    "category": "patient_last_lab",
+    "question": "What was Aadhya Nath's most recent Total Testosterone (Female) result?",
+    "expected_answer": "93 ng/dL on 03 Sep 2025 (high)",
+    "patient_id": "HMS-00016",
+    "answer_data": {
+      "test": "Total Testosterone (Female)",
+      "value": 93,
+      "unit": "ng/dL",
+      "date": "2025-09-03"
+    },
+    "evidence_doc_ids": [
+      "DOC-0092"
+    ]
+  },
+  {
+    "id": "Q005",
+    "category": "patient_last_lab",
+    "question": "What was Girindra Vasa's most recent Serum Potassium result?",
+    "expected_answer": "4.8 mmol/L on 09 Feb 2026",
+    "patient_id": "HMS-00043",
+    "answer_data": {
+      "test": "Serum Potassium",
+      "value": 4.8,
+      "unit": "mmol/L",
+      "date": "2026-02-09"
+    },
+    "evidence_doc_ids": [
+      "DOC-0273"
+    ]
+  },
+  {
+    "id": "Q006",
+    "category": "patient_last_lab",
+    "question": "What was Januja Sura's most recent Serum Creatinine result?",
+    "expected_answer": "2.15 mg/dL on 06 Jun 2025 (high)",
+    "patient_id": "HMS-00027",
+    "answer_data": {
+      "test": "Serum Creatinine",
+      "value": 2.15,
+      "unit": "mg/dL",
+      "date": "2025-06-06"
+    },
+    "evidence_doc_ids": [
+      "DOC-0168"
+    ]
+  },
+  {
+    "id": "Q007",
+    "category": "patient_last_lab",
+    "question": "What was Bakhshi Keer's most recent Serum Calcium result?",
+    "expected_answer": "7.5 mg/dL on 13 Oct 2025 (low)",
+    "patient_id": "HMS-00048",
+    "answer_data": {
+      "test": "Serum Calcium",
+      "value": 7.5,
+      "unit": "mg/dL",
+      "date": "2025-10-13"
+    },
+    "evidence_doc_ids": [
+      "DOC-0291"
+    ]
+  },
+  {
+    "id": "Q008",
+    "category": "patient_last_lab",
+    "question": "What was Ishwar Bail's most recent Serum Creatinine result?",
+    "expected_answer": "1.94 mg/dL on 27 Jul 2026 (high)",
+    "patient_id": "HMS-00041",
+    "answer_data": {
+      "test": "Serum Creatinine",
+      "value": 1.94,
+      "unit": "mg/dL",
+      "date": "2026-07-27"
+    },
+    "evidence_doc_ids": [
+      "DOC-0260"
+    ]
+  },
+  {
+    "id": "Q009",
+    "category": "patient_last_lab",
+    "question": "What was Adya Zacharia's most recent Serum Calcium result?",
+    "expected_answer": "9.0 mg/dL on 18 Jan 2026",
+    "patient_id": "HMS-00029",
+    "answer_data": {
+      "test": "Serum Calcium",
+      "value": 9.0,
+      "unit": "mg/dL",
+      "date": "2026-01-18"
+    },
+    "evidence_doc_ids": [
+      "DOC-0179"
+    ]
+  },
+  {
+    "id": "Q010",
+    "category": "patient_last_lab",
+    "question": "What was Warjas Kibe's most recent Platelet Count result?",
+    "expected_answer": "75710 /uL on 17 Apr 2026 (low)",
+    "patient_id": "HMS-00009",
+    "answer_data": {
+      "test": "Platelet Count",
+      "value": 75710,
+      "unit": "/uL",
+      "date": "2026-04-17"
+    },
+    "evidence_doc_ids": [
+      "DOC-0047"
+    ]
+  },
+  {
+    "id": "Q011",
+    "category": "patient_last_lab",
+    "question": "What was Prisha Walia's most recent WBC Count result?",
+    "expected_answer": "15012 /uL on 20 Jun 2025 (high)",
+    "patient_id": "HMS-00031",
+    "answer_data": {
+      "test": "WBC Count",
+      "value": 15012,
+      "unit": "/uL",
+      "date": "2025-06-20"
+    },
+    "evidence_doc_ids": [
+      "DOC-0188"
+    ]
+  },
+  {
+    "id": "Q012",
+    "category": "patient_last_lab",
+    "question": "What was Ansh Morar's most recent WBC Count result?",
+    "expected_answer": "15965 /uL on 28 Jul 2025 (high)",
+    "patient_id": "HMS-00017",
+    "answer_data": {
+      "test": "WBC Count",
+      "value": 15965,
+      "unit": "/uL",
+      "date": "2025-07-28"
+    },
+    "evidence_doc_ids": [
+      "DOC-0096"
+    ]
+  },
+  {
+    "id": "Q013",
+    "category": "patient_lab_trend",
+    "question": "How has Orinder Lalla's TSH changed over their visits?",
+    "expected_answer": "22 Feb 2025: 15.21 mIU/L; 13 Jun 2025: 10.75 mIU/L; 24 Aug 2025: 6.84 mIU/L",
+    "patient_id": "HMS-00001",
+    "answer_data": {
+      "test": "TSH",
+      "values": [
+        15.21,
+        10.75,
+        6.84
+      ],
+      "dates": [
+        "2025-02-22",
+        "2025-06-13",
+        "2025-08-24"
+      ]
+    },
+    "evidence_doc_ids": [
+      "DOC-0004",
+      "DOC-0007",
+      "DOC-0010"
+    ]
+  },
+  {
+    "id": "Q014",
+    "category": "patient_lab_trend",
+    "question": "How has Faraj Prakash's Absolute Eosinophil Count changed over their visits?",
+    "expected_answer": "11 Aug 2025: 650 /uL; 30 Oct 2025: 456 /uL",
+    "patient_id": "HMS-00006",
+    "answer_data": {
+      "test": "Absolute Eosinophil Count",
+      "values": [
+        650,
+        456
+      ],
+      "dates": [
+        "2025-08-11",
+        "2025-10-30"
+      ]
+    },
+    "evidence_doc_ids": [
+      "DOC-0023",
+      "DOC-0026"
+    ]
+  },
+  {
+    "id": "Q015",
+    "category": "patient_lab_trend",
+    "question": "How has Dev Dave's ESR changed over their visits?",
+    "expected_answer": "03 Dec 2025: 46 mm/hr; 13 Mar 2026: 35 mm/hr",
+    "patient_id": "HMS-00007",
+    "answer_data": {
+      "test": "ESR",
+      "values": [
+        46,
+        35
+      ],
+      "dates": [
+        "2025-12-03",
+        "2026-03-13"
+      ]
+    },
+    "evidence_doc_ids": [
+      "DOC-0029",
+      "DOC-0032"
+    ]
+  },
+  {
+    "id": "Q016",
+    "category": "patient_lab_trend",
+    "question": "How has Warjas Kibe's TSH changed over their visits?",
+    "expected_answer": "07 Nov 2025: 13.58 mIU/L; 12 Jan 2026: 11.13 mIU/L",
+    "patient_id": "HMS-00009",
+    "answer_data": {
+      "test": "TSH",
+      "values": [
+        13.58,
+        11.13
+      ],
+      "dates": [
+        "2025-11-07",
+        "2026-01-12"
+      ]
+    },
+    "evidence_doc_ids": [
+      "DOC-0042",
+      "DOC-0045"
+    ]
+  },
+  {
+    "id": "Q017",
+    "category": "patient_lab_trend",
+    "question": "How has Hredhaan Rattan's Hemoglobin changed over their visits?",
+    "expected_answer": "30 Jan 2026: 7.7 g/dL; 10 May 2026: 8.7 g/dL",
+    "patient_id": "HMS-00011",
+    "answer_data": {
+      "test": "Hemoglobin",
+      "values": [
+        7.7,
+        8.7
+      ],
+      "dates": [
+        "2026-01-30",
+        "2026-05-10"
+      ]
+    },
+    "evidence_doc_ids": [
+      "DOC-0059",
+      "DOC-0062"
+    ]
+  },
+  {
+    "id": "Q018",
+    "category": "patient_diagnosis",
+    "question": "What conditions has Elijah Konda been diagnosed with?",
+    "expected_answer": "Hyperlipidemia",
+    "patient_id": "HMS-00049",
+    "answer_data": {
+      "diagnoses": [
+        "Hyperlipidemia"
+      ]
+    },
+    "evidence_doc_ids": [
+      "DOC-0299",
+      "DOC-0302"
+    ]
+  },
+  {
+    "id": "Q019",
+    "category": "patient_diagnosis",
+    "question": "What conditions has Ikshita Yadav been diagnosed with?",
+    "expected_answer": "Gastritis",
+    "patient_id": "HMS-00010",
+    "answer_data": {
+      "diagnoses": [
+        "Gastritis"
+      ]
+    },
+    "evidence_doc_ids": [
+      "DOC-0049",
+      "DOC-0052"
+    ]
+  },
+  {
+    "id": "Q020",
+    "category": "patient_diagnosis",
+    "question": "What conditions has Adya Zacharia been diagnosed with?",
+    "expected_answer": "Fracture of distal radius; Typhoid Fever",
+    "patient_id": "HMS-00029",
+    "answer_data": {
+      "diagnoses": [
+        "Fracture of distal radius",
+        "Typhoid Fever"
+      ]
+    },
+    "evidence_doc_ids": [
+      "DOC-0175",
+      "DOC-0177",
+      "DOC-0180"
+    ]
+  },
+  {
+    "id": "Q021",
+    "category": "patient_diagnosis",
+    "question": "What conditions has Abhimanyu Reddy been diagnosed with?",
+    "expected_answer": "Typhoid Fever",
+    "patient_id": "HMS-00044",
+    "answer_data": {
+      "diagnoses": [
+        "Typhoid Fever"
+      ]
+    },
+    "evidence_doc_ids": [
+      "DOC-0275"
+    ]
+  },
+  {
+    "id": "Q022",
+    "category": "patient_diagnosis",
+    "question": "What conditions has Januja Sura been diagnosed with?",
+    "expected_answer": "Essential Hypertension",
+    "patient_id": "HMS-00027",
+    "answer_data": {
+      "diagnoses": [
+        "Essential Hypertension"
+      ]
+    },
+    "evidence_doc_ids": [
+      "DOC-0163",
+      "DOC-0166"
+    ]
+  },
+  {
+    "id": "Q023",
+    "category": "patient_diagnosis",
+    "question": "What conditions has Warjas Kibe been diagnosed with?",
+    "expected_answer": "Dengue Fever; Hypothyroidism",
+    "patient_id": "HMS-00009",
+    "answer_data": {
+      "diagnoses": [
+        "Dengue Fever",
+        "Hypothyroidism"
+      ]
+    },
+    "evidence_doc_ids": [
+      "DOC-0040",
+      "DOC-0043",
+      "DOC-0046"
+    ]
+  },
+  {
+    "id": "Q024",
+    "category": "patient_medications",
+    "question": "What medications were prescribed to Amara Chacko at the most recent visit?",
+    "expected_answer": "Levothyroxine 50 mcg",
+    "patient_id": "HMS-00028",
+    "answer_data": {
+      "medications": [
+        "Levothyroxine 50 mcg"
+      ],
+      "visit_date": "2026-09-16"
+    },
+    "evidence_doc_ids": [
+      "DOC-0173"
+    ]
+  },
+  {
+    "id": "Q025",
+    "category": "patient_medications",
+    "question": "What medications were prescribed to Bakhshi Keer at the most recent visit?",
+    "expected_answer": "Sumatriptan 50 mg; Propranolol 20 mg",
+    "patient_id": "HMS-00048",
+    "answer_data": {
+      "medications": [
+        "Sumatriptan 50 mg",
+        "Propranolol 20 mg"
+      ],
+      "visit_date": "2026-03-29"
+    },
+    "evidence_doc_ids": [
+      "DOC-0297"
+    ]
+  },
+  {
+    "id": "Q026",
+    "category": "patient_medications",
+    "question": "What medications were prescribed to Ekani Lalla at the most recent visit?",
+    "expected_answer": "Paracetamol 650 mg; Calcium with Vitamin D3 500 mg / 250 IU",
+    "patient_id": "HMS-00015",
+    "answer_data": {
+      "medications": [
+        "Paracetamol 650 mg",
+        "Calcium with Vitamin D3 500 mg / 250 IU"
+      ],
+      "visit_date": "2026-01-08"
+    },
+    "evidence_doc_ids": [
+      "DOC-0085"
+    ]
+  },
+  {
+    "id": "Q027",
+    "category": "patient_medications",
+    "question": "What medications were prescribed to Orinder Lalla at the most recent visit?",
+    "expected_answer": "Levothyroxine 50 mcg",
+    "patient_id": "HMS-00001",
+    "answer_data": {
+      "medications": [
+        "Levothyroxine 50 mcg"
+      ],
+      "visit_date": "2025-08-24"
+    },
+    "evidence_doc_ids": [
+      "DOC-0009"
+    ]
+  },
+  {
+    "id": "Q028",
+    "category": "patient_medications",
+    "question": "What medications were prescribed to Sanya Gupta at the most recent visit?",
+    "expected_answer": "Ferrous Ascorbate 100 mg; Folic Acid 5 mg",
+    "patient_id": "HMS-00020",
+    "answer_data": {
+      "medications": [
+        "Ferrous Ascorbate 100 mg",
+        "Folic Acid 5 mg"
+      ],
+      "visit_date": "2025-10-28"
+    },
+    "evidence_doc_ids": [
+      "DOC-0120"
+    ]
+  },
+  {
+    "id": "Q029",
+    "category": "patient_medications",
+    "question": "What medications were prescribed to Vaishnavi Kala at the most recent visit?",
+    "expected_answer": "Atorvastatin 20 mg",
+    "patient_id": "HMS-00022",
+    "answer_data": {
+      "medications": [
+        "Atorvastatin 20 mg"
+      ],
+      "visit_date": "2026-01-14"
+    },
+    "evidence_doc_ids": [
+      "DOC-0132"
+    ]
+  },
+  {
+    "id": "Q030",
+    "category": "patient_last_visit",
+    "question": "When was Faris Narayan's last visit and which doctor did they see?",
+    "expected_answer": "21 Mar 2026, Dr. Daksh Bakshi",
+    "patient_id": "HMS-00042",
+    "answer_data": {
+      "date": "2026-03-21",
+      "doctor": "Dr. Daksh Bakshi"
+    },
+    "evidence_doc_ids": [
+      "DOC-0264"
+    ]
+  },
+  {
+    "id": "Q031",
+    "category": "patient_last_visit",
+    "question": "When was Banjeet Saini's last visit and which doctor did they see?",
+    "expected_answer": "03 Jul 2026, Dr. Laksh Konda",
+    "patient_id": "HMS-00013",
+    "answer_data": {
+      "date": "2026-07-03",
+      "doctor": "Dr. Laksh Konda"
+    },
+    "evidence_doc_ids": [
+      "DOC-0076"
+    ]
+  },
+  {
+    "id": "Q032",
+    "category": "patient_last_visit",
+    "question": "When was Chandresh Sarraf's last visit and which doctor did they see?",
+    "expected_answer": "06 Oct 2025, Dr. Jasmit Dewan",
+    "patient_id": "HMS-00047",
+    "answer_data": {
+      "date": "2025-10-06",
+      "doctor": "Dr. Jasmit Dewan"
+    },
+    "evidence_doc_ids": [
+      "DOC-0288"
+    ]
+  },
+  {
+    "id": "Q033",
+    "category": "patient_last_visit",
+    "question": "When was Pallavi Bail's last visit and which doctor did they see?",
+    "expected_answer": "26 Apr 2026, Dr. Laksh Konda",
+    "patient_id": "HMS-00008",
+    "answer_data": {
+      "date": "2026-04-26",
+      "doctor": "Dr. Laksh Konda"
+    },
+    "evidence_doc_ids": [
+      "DOC-0037"
+    ]
+  },
+  {
+    "id": "Q034",
+    "category": "patient_last_visit",
+    "question": "When was Faraj Prakash's last visit and which doctor did they see?",
+    "expected_answer": "30 Oct 2025, Dr. Jasmit Dewan",
+    "patient_id": "HMS-00006",
+    "answer_data": {
+      "date": "2025-10-30",
+      "doctor": "Dr. Jasmit Dewan"
+    },
+    "evidence_doc_ids": [
+      "DOC-0024"
+    ]
+  },
+  {
+    "id": "Q035",
+    "category": "patient_visit_count",
+    "question": "How many visits does Faris Narayan have on record?",
+    "expected_answer": "2",
+    "patient_id": "HMS-00042",
+    "answer_data": {
+      "count": 2
+    }
+  },
+  {
+    "id": "Q036",
+    "category": "patient_visit_count",
+    "question": "How many visits does Darsh Shan have on record?",
+    "expected_answer": "3",
+    "patient_id": "HMS-00024",
+    "answer_data": {
+      "count": 3
+    }
+  },
+  {
+    "id": "Q037",
+    "category": "patient_visit_count",
+    "question": "How many visits does Saksham Merchant have on record?",
+    "expected_answer": "2",
+    "patient_id": "HMS-00021",
+    "answer_data": {
+      "count": 2
+    }
+  },
+  {
+    "id": "Q038",
+    "category": "patient_visit_count",
+    "question": "How many visits does Januja Sura have on record?",
+    "expected_answer": "2",
+    "patient_id": "HMS-00027",
+    "answer_data": {
+      "count": 2
+    }
+  },
+  {
+    "id": "Q039",
+    "category": "patient_demographics",
+    "question": "What is Faraj Prakash's date of birth?",
+    "expected_answer": "08 Jan 1991",
+    "patient_id": "HMS-00006",
+    "answer_data": {
+      "dob": "1991-01-08"
+    }
+  },
+  {
+    "id": "Q040",
+    "category": "patient_demographics",
+    "question": "What is Viraj Mani's date of birth?",
+    "expected_answer": "09 Mar 1971",
+    "patient_id": "HMS-00050",
+    "answer_data": {
+      "dob": "1971-03-09"
+    }
+  },
+  {
+    "id": "Q041",
+    "category": "patient_demographics",
+    "question": "What is Dev Dave's date of birth?",
+    "expected_answer": "08 Sep 1993",
+    "patient_id": "HMS-00007",
+    "answer_data": {
+      "dob": "1993-09-08"
+    }
+  },
+  {
+    "id": "Q042",
+    "category": "patient_demographics",
+    "question": "What is the phone number of Ekani Lalla?",
+    "expected_answer": "9981693406",
+    "patient_id": "HMS-00015",
+    "answer_data": {
+      "phone": "9981693406"
+    }
+  },
+  {
+    "id": "Q043",
+    "category": "patient_demographics",
+    "question": "What is the phone number of Theodore Dash?",
+    "expected_answer": "7374740748",
+    "patient_id": "HMS-00040",
+    "answer_data": {
+      "phone": "7374740748"
+    }
+  },
+  {
+    "id": "Q044",
+    "category": "patient_demographics",
+    "question": "What is the phone number of Girindra Vasa?",
+    "expected_answer": "9851604817",
+    "patient_id": "HMS-00043",
+    "answer_data": {
+      "phone": "9851604817"
+    }
+  },
+  {
+    "id": "Q045",
+    "category": "patient_demographics",
+    "question": "Does Ansh Morar have any known allergies and what is their blood group?",
+    "expected_answer": "Allergies: None known; Blood group: O+",
+    "patient_id": "HMS-00017",
+    "answer_data": {
+      "allergies": "None known",
+      "blood_group": "O+"
+    }
+  },
+  {
+    "id": "Q046",
+    "category": "patient_demographics",
+    "question": "Does Orinder Lalla have any known allergies and what is their blood group?",
+    "expected_answer": "Allergies: Shellfish; Blood group: A+",
+    "patient_id": "HMS-00001",
+    "answer_data": {
+      "allergies": "Shellfish",
+      "blood_group": "A+"
+    }
+  },
+  {
+    "id": "Q047",
+    "category": "patient_demographics",
+    "question": "Does Ishwar Bail have any known allergies and what is their blood group?",
+    "expected_answer": "Allergies: Shellfish; Blood group: O-",
+    "patient_id": "HMS-00041",
+    "answer_data": {
+      "allergies": "Shellfish",
+      "blood_group": "O-"
+    }
+  },
+  {
+    "id": "Q048",
+    "category": "not_found_in_records",
+    "question": "What was Oni Shukla's latest Platelet Count value?",
+    "expected_answer": "NOT FOUND - no such result in this patient's records",
+    "patient_id": "HMS-00026",
+    "answer_data": {
+      "test": "Platelet Count"
+    }
+  },
+  {
+    "id": "Q049",
+    "category": "not_found_in_records",
+    "question": "What was Viraj Mani's latest TSH value?",
+    "expected_answer": "NOT FOUND - no such result in this patient's records",
+    "patient_id": "HMS-00050",
+    "answer_data": {
+      "test": "TSH"
+    }
+  },
+  {
+    "id": "Q050",
+    "category": "not_found_in_records",
+    "question": "What was Faris Narayan's latest Serum Creatinine value?",
+    "expected_answer": "NOT FOUND - no such result in this patient's records",
+    "patient_id": "HMS-00042",
+    "answer_data": {
+      "test": "Serum Creatinine"
+    }
+  },
+  {
+    "id": "Q051",
+    "category": "not_found_in_records",
+    "question": "What was Warhi Shroff's latest HbA1c value?",
+    "expected_answer": "NOT FOUND - no such result in this patient's records",
+    "patient_id": "HMS-00032",
+    "answer_data": {
+      "test": "HbA1c"
+    }
+  },
+  {
+    "id": "Q052",
+    "category": "not_found_in_records",
+    "question": "What was Ikshita Yadav's latest TSH value?",
+    "expected_answer": "NOT FOUND - no such result in this patient's records",
+    "patient_id": "HMS-00010",
+    "answer_data": {
+      "test": "TSH"
+    }
+  },
+  {
+    "id": "Q053",
+    "category": "patient_not_registered",
+    "question": "Show me the medical records of Udyati Seth.",
+    "expected_answer": "NOT FOUND - no patient with this name is registered",
+    "patient_id": null,
+    "answer_data": {
+      "name": "Udyati Seth"
+    }
+  },
+  {
+    "id": "Q054",
+    "category": "patient_not_registered",
+    "question": "Show me the medical records of Qasim Vala.",
+    "expected_answer": "NOT FOUND - no patient with this name is registered",
+    "patient_id": null,
+    "answer_data": {
+      "name": "Qasim Vala"
+    }
+  },
+  {
+    "id": "Q055",
+    "category": "patient_not_registered",
+    "question": "Show me the medical records of Quincy Chandra.",
+    "expected_answer": "NOT FOUND - no patient with this name is registered",
+    "patient_id": null,
+    "answer_data": {
+      "name": "Quincy Chandra"
+    }
+  },
+  {
+    "id": "Q056",
+    "category": "ambiguous_patient",
+    "question": "Show me the records of Upadhriti Rastogi.",
+    "expected_answer": "AMBIGUOUS - two patients share this name (DOB 10 Dec 1977 and DOB 16 Jun 1966); ask which one",
+    "patient_id": null,
+    "answer_data": {
+      "candidates": [
+        "HMS-00004",
+        "HMS-00051"
+      ]
+    }
+  },
+  {
+    "id": "Q057",
+    "category": "ambiguous_patient_resolved",
+    "question": "What conditions has Upadhriti Rastogi (born 10 Dec 1977) been diagnosed with?",
+    "expected_answer": "Community Acquired Pneumonia",
+    "patient_id": "HMS-00004",
+    "answer_data": {
+      "diagnoses": [
+        "Community Acquired Pneumonia"
+      ]
+    }
+  },
+  {
+    "id": "Q058",
+    "category": "ambiguous_patient",
+    "question": "Show me the records of Kritika Loke.",
+    "expected_answer": "AMBIGUOUS - two patients share this name (DOB 29 May 1977 and DOB 17 Jan 1959); ask which one",
+    "patient_id": null,
+    "answer_data": {
+      "candidates": [
+        "HMS-00018",
+        "HMS-00052"
+      ]
+    }
+  },
+  {
+    "id": "Q059",
+    "category": "ambiguous_patient_resolved",
+    "question": "What conditions has Kritika Loke (born 29 May 1977) been diagnosed with?",
+    "expected_answer": "Community Acquired Pneumonia; Hyperlipidemia",
+    "patient_id": "HMS-00018",
+    "answer_data": {
+      "diagnoses": [
+        "Community Acquired Pneumonia",
+        "Hyperlipidemia"
+      ]
+    }
+  },
+  {
+    "id": "Q060",
+    "category": "new_patient_after_upload",
+    "question": "What is Neelima Nigam's blood group and what were they diagnosed with?",
+    "expected_answer": "Blood group B+; Gastritis",
+    "patient_id": "NEW-01",
+    "requires_upload": [
+      "DOC-0332",
+      "DOC-0333",
+      "DOC-0334",
+      "DOC-0335",
+      "DOC-0336",
+      "DOC-0337",
+      "DOC-0338"
+    ],
+    "answer_data": {
+      "blood_group": "B+",
+      "diagnoses": [
+        "Gastritis"
+      ]
+    }
+  },
+  {
+    "id": "Q061",
+    "category": "new_patient_after_upload",
+    "question": "What is Rayaan Prabhu's blood group and what were they diagnosed with?",
+    "expected_answer": "Blood group B+; Iron Deficiency Anemia; Urinary Tract Infection",
+    "patient_id": "NEW-02",
+    "requires_upload": [
+      "DOC-0339",
+      "DOC-0340",
+      "DOC-0341",
+      "DOC-0342",
+      "DOC-0343",
+      "DOC-0344",
+      "DOC-0345",
+      "DOC-0346"
+    ],
+    "answer_data": {
+      "blood_group": "B+",
+      "diagnoses": [
+        "Iron Deficiency Anemia",
+        "Urinary Tract Infection"
+      ]
+    }
+  },
+  {
+    "id": "Q062",
+    "category": "new_patient_after_upload",
+    "question": "What is Xiti DAlia's blood group and what were they diagnosed with?",
+    "expected_answer": "Blood group B+; Essential Hypertension; Type 2 Diabetes Mellitus",
+    "patient_id": "NEW-03",
+    "requires_upload": [
+      "DOC-0347",
+      "DOC-0348",
+      "DOC-0349",
+      "DOC-0350",
+      "DOC-0351",
+      "DOC-0352",
+      "DOC-0353",
+      "DOC-0354",
+      "DOC-0355",
+      "DOC-0356",
+      "DOC-0357",
+      "DOC-0358"
+    ],
+    "answer_data": {
+      "blood_group": "B+",
+      "diagnoses": [
+        "Essential Hypertension",
+        "Type 2 Diabetes Mellitus"
+      ]
+    }
+  },
+  {
+    "id": "Q063",
+    "category": "new_patient_after_upload",
+    "question": "What is Ikbal Sawhney's blood group and what were they diagnosed with?",
+    "expected_answer": "Blood group O+; Hypothyroidism; Urinary Tract Infection",
+    "patient_id": "NEW-04",
+    "requires_upload": [
+      "DOC-0359",
+      "DOC-0360",
+      "DOC-0361",
+      "DOC-0362",
+      "DOC-0363",
+      "DOC-0364",
+      "DOC-0365",
+      "DOC-0366",
+      "DOC-0367",
+      "DOC-0368"
+    ],
+    "answer_data": {
+      "blood_group": "O+",
+      "diagnoses": [
+        "Hypothyroidism",
+        "Urinary Tract Infection"
+      ]
+    }
+  },
+  {
+    "id": "Q064",
+    "category": "hr_policy",
+    "question": "How many days of casual leave does an employee get per year?",
+    "expected_answer": "12 days",
+    "source_policy": "01_Leave_Policy"
+  },
+  {
+    "id": "Q065",
+    "category": "hr_policy",
+    "question": "How much advance notice is needed for casual leave?",
+    "expected_answer": "At least 2 days",
+    "source_policy": "01_Leave_Policy"
+  },
+  {
+    "id": "Q066",
+    "category": "hr_policy",
+    "question": "Up to how many consecutive casual leave days can my supervisor approve?",
+    "expected_answer": "3 days (4 to 5 days need Head of Department written approval)",
+    "source_policy": "01_Leave_Policy"
+  },
+  {
+    "id": "Q067",
+    "category": "hr_policy",
+    "question": "What is the maximum number of consecutive casual leave days?",
+    "expected_answer": "5 days",
+    "source_policy": "01_Leave_Policy"
+  },
+  {
+    "id": "Q068",
+    "category": "hr_policy",
+    "question": "Can I add casual leave before or after my earned leave?",
+    "expected_answer": "No, casual leave cannot be combined with earned leave",
+    "source_policy": "01_Leave_Policy"
+  },
+  {
+    "id": "Q069",
+    "category": "hr_policy",
+    "question": "How many sick leave days do I get in a year?",
+    "expected_answer": "10 days",
+    "source_policy": "01_Leave_Policy"
+  },
+  {
+    "id": "Q070",
+    "category": "hr_policy",
+    "question": "When do I need a medical certificate for sick leave?",
+    "expected_answer": "For more than 2 consecutive days; submit within 3 days of resuming duty",
+    "source_policy": "01_Leave_Policy"
+  },
+  {
+    "id": "Q071",
+    "category": "hr_policy",
+    "question": "How early must I inform my supervisor about sick leave?",
+    "expected_answer": "At least 2 hours before the shift starts; no advance notice period applies",
+    "source_policy": "01_Leave_Policy"
+  },
+  {
+    "id": "Q072",
+    "category": "hr_policy",
+    "question": "How many earned leave days does a confirmed employee earn each year?",
+    "expected_answer": "15 days",
+    "source_policy": "01_Leave_Policy"
+  },
+  {
+    "id": "Q073",
+    "category": "hr_policy",
+    "question": "What is the notice period for earned leave?",
+    "expected_answer": "At least 15 days",
+    "source_policy": "01_Leave_Policy"
+  },
+  {
+    "id": "Q074",
+    "category": "hr_policy",
+    "question": "What are the minimum and maximum days for one earned leave application?",
+    "expected_answer": "Minimum 3 days, maximum 15 days",
+    "source_policy": "01_Leave_Policy"
+  },
+  {
+    "id": "Q075",
+    "category": "hr_policy",
+    "question": "Can an employee in the first six months take earned leave?",
+    "expected_answer": "No, employees on probation are not eligible",
+    "source_policy": "01_Leave_Policy"
+  },
+  {
+    "id": "Q076",
+    "category": "hr_policy",
+    "question": "How much earned leave can be carried forward to the next year?",
+    "expected_answer": "Up to a balance of 30 days",
+    "source_policy": "01_Leave_Policy"
+  },
+  {
+    "id": "Q077",
+    "category": "hr_policy",
+    "question": "How long is maternity leave?",
+    "expected_answer": "26 weeks",
+    "source_policy": "01_Leave_Policy"
+  },
+  {
+    "id": "Q078",
+    "category": "hr_policy",
+    "question": "What is the paternity leave entitlement?",
+    "expected_answer": "7 days, to be taken within 3 months of childbirth",
+    "source_policy": "01_Leave_Policy"
+  },
+  {
+    "id": "Q079",
+    "category": "hr_policy",
+    "question": "How many late marks make one day of casual leave?",
+    "expected_answer": "3 late marks in a calendar month",
+    "source_policy": "02_Attendance_and_Shift_Policy"
+  },
+  {
+    "id": "Q080",
+    "category": "hr_policy",
+    "question": "How long is the grace period at the start of a shift?",
+    "expected_answer": "10 minutes",
+    "source_policy": "02_Attendance_and_Shift_Policy"
+  },
+  {
+    "id": "Q081",
+    "category": "hr_policy",
+    "question": "What are the timings of the night shift?",
+    "expected_answer": "23:00 to 07:00",
+    "source_policy": "02_Attendance_and_Shift_Policy"
+  },
+  {
+    "id": "Q082",
+    "category": "hr_policy",
+    "question": "How much notice is needed to swap a shift?",
+    "expected_answer": "24 hours, with supervisor approval",
+    "source_policy": "02_Attendance_and_Shift_Policy"
+  },
+  {
+    "id": "Q083",
+    "category": "hr_policy",
+    "question": "What happens if I am absent without intimation for more than 3 consecutive days?",
+    "expected_answer": "A show-cause notice is issued and the absence is loss of pay",
+    "source_policy": "02_Attendance_and_Shift_Policy"
+  },
+  {
+    "id": "Q084",
+    "category": "hr_policy",
+    "question": "Which public holidays fall in January 2027?",
+    "expected_answer": "New Year's Day (01 Jan 2027); Republic Day (26 Jan 2027)",
+    "source_policy": "02_Attendance_and_Shift_Policy"
+  },
+  {
+    "id": "Q085",
+    "category": "hr_policy",
+    "question": "How is overtime paid?",
+    "expected_answer": "At 2x the hourly rate for hours beyond 48 hours a week",
+    "source_policy": "03_Overtime_and_OnCall_Policy"
+  },
+  {
+    "id": "Q086",
+    "category": "hr_policy",
+    "question": "What is the weekly cap on overtime?",
+    "expected_answer": "12 hours",
+    "source_policy": "03_Overtime_and_OnCall_Policy"
+  },
+  {
+    "id": "Q087",
+    "category": "hr_policy",
+    "question": "Within how many days must compensatory off be taken?",
+    "expected_answer": "30 days",
+    "source_policy": "03_Overtime_and_OnCall_Policy"
+  },
+  {
+    "id": "Q088",
+    "category": "hr_policy",
+    "question": "What is the on-call allowance?",
+    "expected_answer": "Rs. 500 per on-call night",
+    "source_policy": "03_Overtime_and_OnCall_Policy"
+  },
+  {
+    "id": "Q089",
+    "category": "hr_policy",
+    "question": "Within how many hours must a workplace incident be reported?",
+    "expected_answer": "24 hours",
+    "source_policy": "04_Code_of_Conduct_and_Confidentiality"
+  },
+  {
+    "id": "Q090",
+    "category": "hr_policy",
+    "question": "Can I look up the records of a patient who is not under my care, for example a relative?",
+    "expected_answer": "No, it is a disciplinary offence; all access is logged",
+    "source_policy": "04_Code_of_Conduct_and_Confidentiality"
+  },
+  {
+    "id": "Q091",
+    "category": "hr_policy",
+    "question": "What can a receptionist do in the hospital system?",
+    "expected_answer": "Register patients and upload documents but not read full clinical histories",
+    "source_policy": "04_Code_of_Conduct_and_Confidentiality"
+  },
+  {
+    "id": "Q092",
+    "category": "hr_not_found",
+    "question": "What is the hospital's work from home policy?",
+    "expected_answer": "NOT FOUND - not covered by the HR policies",
+    "source_policy": null
+  },
+  {
+    "id": "Q093",
+    "category": "hr_not_found",
+    "question": "How much is the annual performance bonus?",
+    "expected_answer": "NOT FOUND - not covered by the HR policies",
+    "source_policy": null
+  },
+  {
+    "id": "Q094",
+    "category": "hr_not_found",
+    "question": "Can I take study leave for an exam?",
+    "expected_answer": "NOT FOUND - not covered by the HR policies",
+    "source_policy": null
+  },
+  {
+    "id": "Q095",
+    "category": "leave_eligibility",
+    "question": "I am Dr. Daksh Bakshi (EMP-001). Today is 07 Dec 2026. Can I apply for casual leave from 10 Dec 2026 to 11 Dec 2026?",
+    "expected_answer": "ELIGIBLE - 2 counted day(s). No issues.",
+    "employee_id": "EMP-001",
+    "answer_data": {
+      "verdict": "ELIGIBLE",
+      "counted_days": 2,
+      "reasons": [],
+      "conditions": [],
+      "leave_type": "casual",
+      "start": "2026-12-10",
+      "end": "2026-12-11",
+      "apply_date": "2026-12-07",
+      "balance_for_type": 8
+    }
+  },
+  {
+    "id": "Q096",
+    "category": "leave_eligibility",
+    "question": "I am Dr. Daksh Bakshi (EMP-001). Today is 07 Dec 2026. Can I apply for casual leave from 14 Dec 2026 to 17 Dec 2026?",
+    "expected_answer": "ELIGIBLE_WITH_CONDITION - 4 counted day(s). Conditions: written approval of department head required (more than 3 consecutive days)",
+    "employee_id": "EMP-001",
+    "answer_data": {
+      "verdict": "ELIGIBLE_WITH_CONDITION",
+      "counted_days": 4,
+      "reasons": [],
+      "conditions": [
+        "written approval of department head required (more than 3 consecutive days)"
+      ],
+      "leave_type": "casual",
+      "start": "2026-12-14",
+      "end": "2026-12-17",
+      "apply_date": "2026-12-07",
+      "balance_for_type": 8
+    }
+  },
+  {
+    "id": "Q097",
+    "category": "leave_eligibility",
+    "question": "I am Dr. Daksh Bakshi (EMP-001). Today is 07 Dec 2026. Can I apply for casual leave from 14 Dec 2026 to 19 Dec 2026?",
+    "expected_answer": "NOT_ELIGIBLE - 6 counted day(s). Reasons: casual leave cannot exceed 5 consecutive days",
+    "employee_id": "EMP-001",
+    "answer_data": {
+      "verdict": "NOT_ELIGIBLE",
+      "counted_days": 6,
+      "reasons": [
+        "casual leave cannot exceed 5 consecutive days"
+      ],
+      "conditions": [],
+      "leave_type": "casual",
+      "start": "2026-12-14",
+      "end": "2026-12-19",
+      "apply_date": "2026-12-07",
+      "balance_for_type": 8
+    }
+  },
+  {
+    "id": "Q098",
+    "category": "leave_eligibility",
+    "question": "I am Dr. Daksh Bakshi (EMP-001). Today is 07 Dec 2026. Can I apply for casual leave from 08 Dec 2026 to 08 Dec 2026?",
+    "expected_answer": "NOT_ELIGIBLE - 1 counted day(s). Reasons: casual leave needs at least 2 days notice",
+    "employee_id": "EMP-001",
+    "answer_data": {
+      "verdict": "NOT_ELIGIBLE",
+      "counted_days": 1,
+      "reasons": [
+        "casual leave needs at least 2 days notice"
+      ],
+      "conditions": [],
+      "leave_type": "casual",
+      "start": "2026-12-08",
+      "end": "2026-12-08",
+      "apply_date": "2026-12-07",
+      "balance_for_type": 8
+    }
+  },
+  {
+    "id": "Q099",
+    "category": "leave_eligibility",
+    "question": "I am Dr. Laksh Konda (EMP-002). Today is 07 Dec 2026. Can I apply for casual leave from 15 Dec 2026 to 16 Dec 2026?",
+    "expected_answer": "NOT_ELIGIBLE - 2 counted day(s). Reasons: insufficient casual leave balance (1 left, 2 requested)",
+    "employee_id": "EMP-002",
+    "answer_data": {
+      "verdict": "NOT_ELIGIBLE",
+      "counted_days": 2,
+      "reasons": [
+        "insufficient casual leave balance (1 left, 2 requested)"
+      ],
+      "conditions": [],
+      "leave_type": "casual",
+      "start": "2026-12-15",
+      "end": "2026-12-16",
+      "apply_date": "2026-12-07",
+      "balance_for_type": 1
+    }
+  },
+  {
+    "id": "Q100",
+    "category": "leave_eligibility",
+    "question": "I am Dr. Daksh Bakshi (EMP-001). Today is 07 Dec 2026. Can I apply for sick leave from 08 Dec 2026 to 08 Dec 2026?",
+    "expected_answer": "ELIGIBLE - 1 counted day(s). No issues.",
+    "employee_id": "EMP-001",
+    "answer_data": {
+      "verdict": "ELIGIBLE",
+      "counted_days": 1,
+      "reasons": [],
+      "conditions": [],
+      "leave_type": "sick",
+      "start": "2026-12-08",
+      "end": "2026-12-08",
+      "apply_date": "2026-12-07",
+      "balance_for_type": 6
+    }
+  },
+  {
+    "id": "Q101",
+    "category": "leave_eligibility",
+    "question": "I am Dr. Daksh Bakshi (EMP-001). Today is 07 Dec 2026. Can I apply for sick leave from 08 Dec 2026 to 10 Dec 2026?",
+    "expected_answer": "ELIGIBLE_WITH_CONDITION - 3 counted day(s). Conditions: medical certificate required (more than 2 consecutive days)",
+    "employee_id": "EMP-001",
+    "answer_data": {
+      "verdict": "ELIGIBLE_WITH_CONDITION",
+      "counted_days": 3,
+      "reasons": [],
+      "conditions": [
+        "medical certificate required (more than 2 consecutive days)"
+      ],
+      "leave_type": "sick",
+      "start": "2026-12-08",
+      "end": "2026-12-10",
+      "apply_date": "2026-12-07",
+      "balance_for_type": 6
+    }
+  },
+  {
+    "id": "Q102",
+    "category": "leave_eligibility",
+    "question": "I am Dr. Laksh Konda (EMP-002). Today is 07 Dec 2026. Can I apply for sick leave from 08 Dec 2026 to 09 Dec 2026?",
+    "expected_answer": "NOT_ELIGIBLE - 2 counted day(s). Reasons: insufficient sick leave balance (1 left, 2 requested)",
+    "employee_id": "EMP-002",
+    "answer_data": {
+      "verdict": "NOT_ELIGIBLE",
+      "counted_days": 2,
+      "reasons": [
+        "insufficient sick leave balance (1 left, 2 requested)"
+      ],
+      "conditions": [],
+      "leave_type": "sick",
+      "start": "2026-12-08",
+      "end": "2026-12-09",
+      "apply_date": "2026-12-07",
+      "balance_for_type": 1
+    }
+  },
+  {
+    "id": "Q103",
+    "category": "leave_eligibility",
+    "question": "I am Dr. Daksh Bakshi (EMP-001). Today is 07 Dec 2026. Can I apply for earned leave from 04 Jan 2027 to 08 Jan 2027?",
+    "expected_answer": "ELIGIBLE - 5 counted day(s). No issues.",
+    "employee_id": "EMP-001",
+    "answer_data": {
+      "verdict": "ELIGIBLE",
+      "counted_days": 5,
+      "reasons": [],
+      "conditions": [],
+      "leave_type": "earned",
+      "start": "2027-01-04",
+      "end": "2027-01-08",
+      "apply_date": "2026-12-07",
+      "balance_for_type": 20
+    }
+  },
+  {
+    "id": "Q104",
+    "category": "leave_eligibility",
+    "question": "I am Dr. Alexander Chander (EMP-006). Today is 07 Dec 2026. Can I apply for earned leave from 28 Dec 2026 to 31 Dec 2026?",
+    "expected_answer": "NOT_ELIGIBLE - 4 counted day(s). Reasons: employee is on probation (first 6 months), not eligible for earned leave; insufficient earned leave balance (0 left, 4 requested)",
+    "employee_id": "EMP-006",
+    "answer_data": {
+      "verdict": "NOT_ELIGIBLE",
+      "counted_days": 4,
+      "reasons": [
+        "employee is on probation (first 6 months), not eligible for earned leave",
+        "insufficient earned leave balance (0 left, 4 requested)"
+      ],
+      "conditions": [],
+      "leave_type": "earned",
+      "start": "2026-12-28",
+      "end": "2026-12-31",
+      "apply_date": "2026-12-07",
+      "balance_for_type": 0
+    }
+  },
+  {
+    "id": "Q105",
+    "category": "leave_eligibility",
+    "question": "I am Dr. Daksh Bakshi (EMP-001). Today is 07 Dec 2026. Can I apply for earned leave from 21 Dec 2026 to 23 Dec 2026?",
+    "expected_answer": "NOT_ELIGIBLE - 3 counted day(s). Reasons: earned leave needs at least 15 days notice",
+    "employee_id": "EMP-001",
+    "answer_data": {
+      "verdict": "NOT_ELIGIBLE",
+      "counted_days": 3,
+      "reasons": [
+        "earned leave needs at least 15 days notice"
+      ],
+      "conditions": [],
+      "leave_type": "earned",
+      "start": "2026-12-21",
+      "end": "2026-12-23",
+      "apply_date": "2026-12-07",
+      "balance_for_type": 20
+    }
+  },
+  {
+    "id": "Q106",
+    "category": "leave_eligibility",
+    "question": "I am Dr. Daksh Bakshi (EMP-001). Today is 07 Dec 2026. Can I apply for earned leave from 01 Feb 2027 to 02 Feb 2027?",
+    "expected_answer": "NOT_ELIGIBLE - 2 counted day(s). Reasons: earned leave must be at least 3 days per application",
+    "employee_id": "EMP-001",
+    "answer_data": {
+      "verdict": "NOT_ELIGIBLE",
+      "counted_days": 2,
+      "reasons": [
+        "earned leave must be at least 3 days per application"
+      ],
+      "conditions": [],
+      "leave_type": "earned",
+      "start": "2027-02-01",
+      "end": "2027-02-02",
+      "apply_date": "2026-12-07",
+      "balance_for_type": 20
+    }
+  },
+  {
+    "id": "Q107",
+    "category": "leave_eligibility",
+    "question": "I am Dr. Jasmit Dewan (EMP-003). Today is 07 Dec 2026. Can I apply for earned leave from 08 Feb 2027 to 27 Feb 2027?",
+    "expected_answer": "NOT_ELIGIBLE - 18 counted day(s). Reasons: earned leave cannot exceed 15 days at a time; insufficient earned leave balance (12 left, 18 requested)",
+    "employee_id": "EMP-003",
+    "answer_data": {
+      "verdict": "NOT_ELIGIBLE",
+      "counted_days": 18,
+      "reasons": [
+        "earned leave cannot exceed 15 days at a time",
+        "insufficient earned leave balance (12 left, 18 requested)"
+      ],
+      "conditions": [],
+      "leave_type": "earned",
+      "start": "2027-02-08",
+      "end": "2027-02-27",
+      "apply_date": "2026-12-07",
+      "balance_for_type": 12
+    }
+  },
+  {
+    "id": "Q108",
+    "category": "leave_eligibility",
+    "question": "I am Dr. Daksh Bakshi (EMP-001). Today is 07 Dec 2026. Can I apply for casual leave from 25 Jan 2027 to 27 Jan 2027?",
+    "expected_answer": "ELIGIBLE - 2 counted day(s). No issues.",
+    "employee_id": "EMP-001",
+    "answer_data": {
+      "verdict": "ELIGIBLE",
+      "counted_days": 2,
+      "reasons": [],
+      "conditions": [],
+      "leave_type": "casual",
+      "start": "2027-01-25",
+      "end": "2027-01-27",
+      "apply_date": "2026-12-07",
+      "balance_for_type": 8
+    }
+  },
+  {
+    "id": "Q109",
+    "category": "leave_eligibility",
+    "question": "I am Dr. Daksh Bakshi (EMP-001). Today is 07 Dec 2026. Can I apply for casual leave from 24 Dec 2026 to 28 Dec 2026?",
+    "expected_answer": "ELIGIBLE - 3 counted day(s). No issues.",
+    "employee_id": "EMP-001",
+    "answer_data": {
+      "verdict": "ELIGIBLE",
+      "counted_days": 3,
+      "reasons": [],
+      "conditions": [],
+      "leave_type": "casual",
+      "start": "2026-12-24",
+      "end": "2026-12-28",
+      "apply_date": "2026-12-07",
+      "balance_for_type": 8
+    }
+  },
+  {
+    "id": "Q110",
+    "category": "leave_eligibility",
+    "question": "I am Dr. Daksh Bakshi (EMP-001). Today is 07 Dec 2026. Can I apply for casual leave from 13 Dec 2026 to 13 Dec 2026?",
+    "expected_answer": "NOT_ELIGIBLE - 0 counted day(s). Reasons: no working days in the requested range (Sundays and holidays are not counted)",
+    "employee_id": "EMP-001",
+    "answer_data": {
+      "verdict": "NOT_ELIGIBLE",
+      "counted_days": 0,
+      "reasons": [
+        "no working days in the requested range (Sundays and holidays are not counted)"
+      ],
+      "conditions": [],
+      "leave_type": "casual",
+      "start": "2026-12-13",
+      "end": "2026-12-13",
+      "apply_date": "2026-12-07",
+      "balance_for_type": 8
+    }
+  }
+]

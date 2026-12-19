@@ -1,0 +1,32 @@
+Apex Diagnostics Laboratory
+Unit 4, Sample Plaza, Sampletown | Tel: 0000-111111
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient Name:
+Mr. Abhimanyu Reddy
+Age / Sex:
+58 Y / Male
+Date of Birth:
+20-Nov-1967
+Phone:
++91 9461200471
+Date:
+14-Jul-2026
+Referred by: Dr. Daksh Bakshi
+Sample collected: 14-Jul-2026 Report date: 14-Jul-2026
+Test
+Result
+Unit
+Reference Range
+Flag
+Widal Test
+Reactive (TO 1:320)
+Non-reactive
+ABNORMAL
+WBC Count
+18,947
+/uL
+4000 - 11000
+H
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

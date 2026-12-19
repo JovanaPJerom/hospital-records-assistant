@@ -1,0 +1,39 @@
+MERIDIAN CARE HOSPITAL - OPD ANNEX
+12 Example Road, Sampletown 000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient
+Name:
+Girindra Vasa
+UHID:
+HMS-00043
+Age / Sex:
+73 Y / Male
+Date of
+Birth:
+13.01.1953
+Date:
+09.02.2026
+Department: General Medicine
+Consulting Doctor: Dr. Laksh Konda
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+128/81
+87
+98.5
+94
+53.3
+Presenting complaints
+Patient complains of dizziness, headache.
+Diagnosis
+Essential Hypertension (ICD-10: I10)
+Advice
+- Reduce salt intake
+- Check blood pressure daily
+- Avoid smoking and alcohol
+Follow-up
+Review on 11.03.2026 or earlier if symptoms worsen.
+Dr. Laksh Konda (Reg. No. KMC-87397)

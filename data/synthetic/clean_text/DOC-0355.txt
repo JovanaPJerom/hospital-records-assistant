@@ -1,0 +1,34 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PRESCRIPTION
+Patient Name:
+Xiti DAlia
+Age / Sex:
+54 Y / Female
+Phone:
++91 6645352181
+Date:
+10/03/2026
+Diagnosis: Essential Hypertension
+No.
+Medicine
+Dose
+Frequency
+Duration
+1
+Amlodipine
+5 mg
+once daily in the morning
+30 days
+2
+Telmisartan
+40 mg
+once daily
+30 days
+Advice
+- Reduce salt intake
+- Check blood pressure daily
+- Avoid smoking and alcohol
+Next review: 09/04/2026
+Dr. Laksh Konda (Reg. No. KMC-87397)

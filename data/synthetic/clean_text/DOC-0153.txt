@@ -1,0 +1,36 @@
+Apex Diagnostics Laboratory
+Unit 4, Sample Plaza, Sampletown | Tel: 0000-111111
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient Name:
+Mahika Sarraf
+UHID:
+HMS-00025
+Age / Sex:
+57 Y / Female
+Date of Birth:
+21-Mar-1969
+Phone:
+9769453147
+Date:
+11-Sep-2026
+Referred by: Dr. Laksh Konda
+Sample collected: 11-Sep-2026 Report date: 11-Sep-2026
+Test
+Result
+Unit
+Reference Range
+Flag
+Platelet Count
+237,546
+/uL
+150000 - 410000
+Hematocrit
+43.3
+%
+36 - 46
+NS1 Antigen
+Negative
+Negative
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

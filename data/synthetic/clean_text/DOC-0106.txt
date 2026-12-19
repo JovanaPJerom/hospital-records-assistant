@@ -1,0 +1,37 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient Name:
+Maya Panchal
+Age / Sex:
+70 Y / Female
+Date of Birth:
+20/03/1955
+Phone:
+9277434873
+Date:
+24/05/2025
+Department: Orthopaedics
+Consulting Doctor: Dr. Charan Chahal
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+128/78
+82
+98.8
+97
+47.1
+Presenting complaints
+Patient complains of unable to move wrist, wrist pain and swelling after a fall.
+Diagnosis
+Fracture of distal radius (ICD-10: S52.50)
+Advice
+- Keep arm elevated
+- Cast care instructions given
+- Follow-up with X-ray in 2 weeks
+Follow-up
+Review on 08/07/2025 or earlier if symptoms worsen.
+Dr. Charan Chahal (Reg. No. KMC-81426)

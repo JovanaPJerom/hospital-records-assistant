@@ -1,0 +1,25 @@
+Lakeshore Clinic
+7 Demo Street, Sampletown | Tel: 0000-222222
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PATIENT REGISTRATION FORM
+UHID
+To be assigned
+Full name
+Neelima Nigam
+Date of birth
+22-Aug-2006
+Age / Sex
+18 Y / Female
+Mobile number
+9900343244
+Address
+368, Chana Path, Kanpur-817549
+Blood group
+B+
+Known allergies
+None known
+Emergency contact
+Dakshesh Nigam (Parent) - 9622683885
+Date of registration
+14-Feb-2025
+Patient signature: ______________________ Registered by: Front Office

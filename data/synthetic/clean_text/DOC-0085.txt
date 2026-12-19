@@ -1,0 +1,39 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+DISCHARGE SUMMARY
+Patient Name:
+Mrs. Ekani Lalla
+Age / Sex:
+63 Y / Female
+Date of Birth:
+16/07/1962
+Phone:
+9981693406
+Date:
+11/01/2026
+Date of admission
+Date of discharge
+Department
+Treating doctor
+08/01/2026
+11/01/2026
+Orthopaedics
+Dr. Charan Chahal
+Final diagnosis
+Fracture of distal radius (ICD-10: S52.50)
+Presentation
+Admitted with unable to move wrist, wrist pain and swelling after a fall. On admission BP 124/80 mmHg,
+temperature 98.6 F, SpO2 98%.
+Hospital course
+Closed reduction done under anaesthesia and below-elbow cast applied. Post-procedure X-ray showed
+satisfactory alignment.
+Medications on discharge
+1. Paracetamol 650 mg - three times daily for 5 days
+2. Calcium with Vitamin D3 500 mg / 250 IU - once daily for 30 days
+Advice and follow-up
+- Keep arm elevated
+- Cast care instructions given
+- Follow-up with X-ray in 2 weeks
+Review in OPD on 08/04/2026.
+Dr. Charan Chahal (Reg. No. KMC-81426)

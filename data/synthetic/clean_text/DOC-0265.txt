@@ -1,0 +1,33 @@
+MERIDIAN CARE HOSPITAL - OPD ANNEX
+12 Example Road, Sampletown 000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PRESCRIPTION
+Patient
+Name:
+Faris Narayan
+UHID:
+HMS-00042
+Age / Sex:
+36 Y / Male
+Date of
+Birth:
+05.05.1989
+Date:
+21.03.2026
+Diagnosis: Hypothyroidism
+No.
+Medicine
+Dose
+Frequency
+Duration
+1
+Levothyroxine
+75 mcg
+once daily on empty
+stomach
+30 days
+Advice
+- Take tablet 30 minutes before breakfast
+- Repeat thyroid profile in 6 weeks
+Next review: 05.05.2026
+Dr. Daksh Bakshi (Reg. No. KMC-39256)

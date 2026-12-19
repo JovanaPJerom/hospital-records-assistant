@@ -1,0 +1,34 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PRESCRIPTION
+Patient Name:
+Geetika Contractor
+Age / Sex:
+45 Y / Female
+Phone:
+8964990913
+Date:
+07/08/2025
+Diagnosis: Typhoid Fever
+No.
+Medicine
+Dose
+Frequency
+Duration
+1
+Azithromycin
+500 mg
+once daily
+7 days
+2
+Paracetamol
+650 mg
+every 6 hours if fever
+5 days
+Advice
+- Drink boiled water
+- Soft easily digestible diet
+- Rest
+Next review: 21/09/2025
+Dr. Laksh Konda (Reg. No. KMC-87397)

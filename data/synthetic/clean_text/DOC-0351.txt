@@ -1,0 +1,37 @@
+Lakeshore Clinic
+7 Demo Street, Sampletown | Tel: 0000-222222
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient Name:
+Xiti DAlia
+Age / Sex:
+54 Y / Female
+Date of Birth:
+30-May-1971
+Phone:
++91 6645352181
+Date:
+24-Jul-2025
+Department: General Medicine
+Consulting Doctor: Dr. Laksh Konda
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+122/82
+74
+98.1
+96
+70.3
+Presenting complaints
+Patient complains of blurring of vision.
+Diagnosis
+Type 2 Diabetes Mellitus (ICD-10: E11.9)
+Advice
+- Low sugar, high fibre diet
+- Walk 30 minutes daily
+- Monitor blood sugar at home
+Follow-up
+Review on 07-Aug-2025 or earlier if symptoms worsen.
+Dr. Laksh Konda (Reg. No. KMC-87397)

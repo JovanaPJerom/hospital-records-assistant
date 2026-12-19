@@ -1,0 +1,43 @@
+MERIDIAN CARE HOSPITAL - OPD ANNEX
+12 Example Road, Sampletown 000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PRESCRIPTION
+Patient
+Name:
+Kai Oak
+UHID:
+HMS-00033
+Age / Sex:
+47 Y / Male
+Phone:
+9429671756
+Date:
+05.11.2025
+Diagnosis: Bronchial Asthma
+No.
+Medicine
+Dose
+Frequency
+Duration
+1
+Budesonide-Formoterol
+inhaler
+320/9 mcg
+2 puffs twice daily
+30 days
+2
+Montelukast
+10 mg
+once daily at bedtime
+30 days
+3
+Salbutamol inhaler
+100 mcg
+2 puffs when required
+as needed
+Advice
+- Avoid dust and smoke
+- Rinse mouth after inhaler use
+- Carry rescue inhaler
+Next review: 03.02.2026
+Dr. Jasmit Dewan (Reg. No. KMC-40495)

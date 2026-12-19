@@ -1,0 +1,33 @@
+Apex Diagnostics Laboratory
+Unit 4, Sample Plaza, Sampletown | Tel: 0000-111111
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient Name:
+Ishwar Bail
+Age / Sex:
+32 Y / Male
+Date of Birth:
+03-Jun-1993
+Phone:
++91 8944064090
+Date:
+25-Apr-2026
+Referred by: Dr. Daksh Bakshi
+Sample collected: 25-Apr-2026 Report date: 25-Apr-2026
+Test
+Result
+Unit
+Reference Range
+Flag
+Serum Creatinine
+2.71
+mg/dL
+0.6 - 1.2
+H
+Serum Potassium
+5.5
+mmol/L
+3.5 - 5.1
+H
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

@@ -1,0 +1,39 @@
+Lakeshore Clinic
+7 Demo Street, Sampletown | Tel: 0000-222222
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient Name:
+Kritika Loke
+UHID:
+HMS-00018
+Age / Sex:
+49 Y / Female
+Date of Birth:
+29-May-1977
+Phone:
++91 7201632870
+Date:
+01-Jun-2026
+Department: General Medicine
+Consulting Doctor: Dr. Laksh Konda
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+119/71
+86
+98.6
+95
+62.2
+Presenting complaints
+Patient complains of no specific complaints.
+Diagnosis
+Hyperlipidemia (ICD-10: E78.5)
+Advice
+- Low fat diet
+- Regular exercise
+- Repeat lipid profile in 3 months
+Follow-up
+Review on 15-Jun-2026 or earlier if symptoms worsen.
+Dr. Laksh Konda (Reg. No. KMC-87397)

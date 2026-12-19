@@ -1,0 +1,28 @@
+Apex Diagnostics Laboratory
+Unit 4, Sample Plaza, Sampletown | Tel: 0000-111111
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient Name:
+Dev Dave
+Age / Sex:
+32 Y / Male
+Date of Birth:
+08-Sep-1993
+Phone:
++91 7872624731
+Date:
+03-Dec-2025
+Referred by: Dr. Ikbal Kaul
+Sample collected: 03-Dec-2025 Report date: 03-Dec-2025
+Test
+Result
+Unit
+Reference Range
+Flag
+ESR
+46
+mm/hr
+0 - 20
+H
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

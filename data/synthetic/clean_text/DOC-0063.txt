@@ -1,0 +1,38 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+DISCHARGE SUMMARY
+Patient Name:
+Naksh Bhandari
+UHID:
+HMS-00012
+Age / Sex:
+38 Y / Male
+Phone:
+8278680112
+Date:
+14/11/2025
+Date of admission
+Date of discharge
+Department
+Treating doctor
+09/11/2025
+14/11/2025
+General Medicine
+Dr. Daksh Bakshi
+Final diagnosis
+Dengue Fever (ICD-10: A90)
+Presentation
+Admitted with retro-orbital pain. On admission BP 113/84 mmHg, temperature 102.7 F, SpO2 98%.
+Hospital course
+Monitored with daily platelet counts. Managed with IV fluids and symptomatic care. Platelets recovered and fever
+free for 48 hours at discharge.
+Medications on discharge
+1. Paracetamol 650 mg - every 6 hours if fever for 5 days
+2. Oral Rehydration Salts 1 sachet - in 1 litre water, sip frequently for 5 days
+Advice and follow-up
+- Plenty of oral fluids
+- Avoid NSAIDs and aspirin
+- Return if bleeding or severe abdominal pain
+Review in OPD on 24/12/2025.
+Dr. Daksh Bakshi (Reg. No. KMC-39256)

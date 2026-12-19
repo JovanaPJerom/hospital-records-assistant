@@ -1,0 +1,35 @@
+Lakeshore Clinic
+7 Demo Street, Sampletown | Tel: 0000-222222
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PRESCRIPTION
+Patient Name:
+Mrs. Mahika Sarraf
+Age / Sex:
+55 Y / Female
+Date of Birth:
+21-Mar-1969
+Phone:
+9769453147
+Date:
+21-Feb-2025
+Diagnosis: Iron Deficiency Anemia
+No.
+Medicine
+Dose
+Frequency
+Duration
+1
+Ferrous Ascorbate
+100 mg
+once daily after lunch
+60 days
+2
+Folic Acid
+5 mg
+once daily
+60 days
+Advice
+- Iron-rich diet: leafy vegetables, jaggery, dates
+- Avoid tea with meals
+Next review: 22-May-2025
+Dr. Laksh Konda (Reg. No. KMC-87397)

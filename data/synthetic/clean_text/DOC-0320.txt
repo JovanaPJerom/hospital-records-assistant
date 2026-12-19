@@ -1,0 +1,36 @@
+CITYPATH LABS
+Block C, Model Complex, Sampletown | Tel: 0000-333333
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient
+Name:
+Upadhriti Rastogi
+Age / Sex:
+59 Y / Female
+Date of
+Birth:
+16.06.1966
+Phone:
++91 6940244550
+Date:
+30.12.2025
+Referred by: Dr. Daksh Bakshi
+Sample collected: 30.12.2025 Report date: 30.12.2025
+Test
+Result
+Unit
+Reference Range
+Flag
+HbA1c
+9.1
+%
+4 - 5.6
+H
+Fasting Blood
+Glucose
+224
+mg/dL
+70 - 99
+H
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

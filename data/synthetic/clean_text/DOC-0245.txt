@@ -1,0 +1,36 @@
+Lakeshore Clinic
+7 Demo Street, Sampletown | Tel: 0000-222222
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PRESCRIPTION
+Patient Name:
+Megha Setty
+Age / Sex:
+78 Y / Female
+Date of Birth:
+07-Nov-1946
+Phone:
++91 6724005045
+Date:
+24-Oct-2025
+Diagnosis: Gastritis
+No.
+Medicine
+Dose
+Frequency
+Duration
+1
+Pantoprazole
+40 mg
+once daily before breakfast
+14 days
+2
+Domperidone
+10 mg
+twice daily before meals
+7 days
+Advice
+- Avoid spicy food
+- Small frequent meals
+- Avoid pain-killers on empty stomach
+Next review: 08-Dec-2025
+Dr. Laksh Konda (Reg. No. KMC-87397)

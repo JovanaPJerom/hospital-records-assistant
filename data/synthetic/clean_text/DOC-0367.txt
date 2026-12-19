@@ -1,0 +1,30 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PRESCRIPTION
+Patient Name:
+Ikbal Sawhney
+Age / Sex:
+66 Y / Male
+Date of Birth:
+23/01/1960
+Phone:
+6277997995
+Date:
+12/02/2026
+Diagnosis: Hypothyroidism
+No.
+Medicine
+Dose
+Frequency
+Duration
+1
+Levothyroxine
+75 mcg
+once daily on empty stomach
+30 days
+Advice
+- Take tablet 30 minutes before breakfast
+- Repeat thyroid profile in 6 weeks
+Next review: 14/03/2026
+Dr. Laksh Konda (Reg. No. KMC-87397)

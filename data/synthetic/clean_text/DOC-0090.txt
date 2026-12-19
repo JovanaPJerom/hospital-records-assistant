@@ -1,0 +1,36 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient Name:
+Aadhya Nath
+Age / Sex:
+37 Y / Female
+Date of Birth:
+24/05/1988
+Phone:
+8823662994
+Date:
+03/09/2025
+Department: Gynaecology
+Consulting Doctor: Dr. Udyati Balay
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+122/77
+79
+98.1
+98
+68.2
+Presenting complaints
+Patient complains of weight gain.
+Diagnosis
+Polycystic Ovary Syndrome (ICD-10: E28.2)
+Advice
+- Weight reduction through diet and exercise
+- Track menstrual cycles
+Follow-up
+Review on 02/12/2025 or earlier if symptoms worsen.
+Dr. Udyati Balay (Reg. No. KMC-10851)

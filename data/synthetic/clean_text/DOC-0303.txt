@@ -1,0 +1,31 @@
+Lakeshore Clinic
+7 Demo Street, Sampletown | Tel: 0000-222222
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PRESCRIPTION
+Patient Name:
+Elijah Konda
+Age / Sex:
+45 Y / Male
+Date of Birth:
+01-May-1981
+Phone:
++91 7657661565
+Date:
+28-Jul-2026
+Diagnosis: Hyperlipidemia
+No.
+Medicine
+Dose
+Frequency
+Duration
+1
+Atorvastatin
+10 mg
+once daily at night
+30 days
+Advice
+- Low fat diet
+- Regular exercise
+- Repeat lipid profile in 3 months
+Next review: 11-Aug-2026
+Dr. Laksh Konda (Reg. No. KMC-87397)

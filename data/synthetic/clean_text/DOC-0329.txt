@@ -1,0 +1,41 @@
+MERIDIAN CARE HOSPITAL - OPD ANNEX
+12 Example Road, Sampletown 000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient
+Name:
+Mrs. Kritika Loke
+UHID:
+HMS-00052
+Age / Sex:
+66 Y / Female
+Date of
+Birth:
+17.01.1959
+Phone:
+6022901476
+Date:
+05.08.2025
+Department: General Medicine
+Consulting Doctor: Dr. Laksh Konda
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+123/71
+87
+98.3
+99
+53.2
+Presenting complaints
+Patient complains of fever for 4 days.
+Diagnosis
+Dengue Fever (ICD-10: A90)
+Advice
+- Plenty of oral fluids
+- Avoid NSAIDs and aspirin
+- Return if bleeding or severe abdominal pain
+Follow-up
+Review on 03.11.2025 or earlier if symptoms worsen.
+Dr. Laksh Konda (Reg. No. KMC-87397)

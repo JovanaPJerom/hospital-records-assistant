@@ -1,0 +1,39 @@
+Lakeshore Clinic
+7 Demo Street, Sampletown | Tel: 0000-222222
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient Name:
+Dev Dave
+UHID:
+HMS-00007
+Age / Sex:
+32 Y / Male
+Date of Birth:
+08-Sep-1993
+Phone:
+7872624731
+Date:
+13-Mar-2026
+Department: Neurology
+Consulting Doctor: Dr. Ikbal Kaul
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+112/76
+89
+98.7
+99
+63.2
+Presenting complaints
+Patient complains of nausea, sensitivity to light, one-sided throbbing headache.
+Diagnosis
+Migraine without aura (ICD-10: G43.009)
+Advice
+- Maintain regular sleep
+- Keep a headache diary
+- Avoid known triggers
+Follow-up
+Review on 27-Mar-2026 or earlier if symptoms worsen.
+Dr. Ikbal Kaul (Reg. No. KMC-22156)

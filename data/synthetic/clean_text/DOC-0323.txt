@@ -1,0 +1,46 @@
+CITYPATH LABS
+Block C, Model Complex, Sampletown | Tel: 0000-333333
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient
+Name:
+Upadhriti Rastogi
+Age / Sex:
+59 Y / Female
+Date of
+Birth:
+16.06.1966
+Phone:
+6940244550
+Date:
+24.02.2026
+Referred by: Dr. Alexander Chander
+Sample collected: 24.02.2026 Report date: 24.02.2026
+Test
+Result
+Unit
+Reference Range
+Flag
+Serum Creatinine
+2.49
+mg/dL
+0.6 - 1.2
+H
+eGFR
+59
+mL/min/1.7
+3m2
+90 - 120
+L
+Blood Urea
+81
+mg/dL
+15 - 40
+H
+Hemoglobin
+9.9
+g/dL
+12 - 15.5
+L
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

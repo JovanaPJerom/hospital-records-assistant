@@ -1,0 +1,38 @@
+Lakeshore Clinic
+7 Demo Street, Sampletown | Tel: 0000-222222
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PRESCRIPTION
+Patient Name:
+Mahika Sarraf
+UHID:
+HMS-00025
+Age / Sex:
+57 Y / Female
+Date of Birth:
+21-Mar-1969
+Phone:
++91 9769453147
+Date:
+11-Sep-2026
+Diagnosis: Dengue Fever
+No.
+Medicine
+Dose
+Frequency
+Duration
+1
+Paracetamol
+650 mg
+every 6 hours if fever
+5 days
+2
+Oral Rehydration Salts
+1 sachet
+in 1 litre water, sip frequently
+5 days
+Advice
+- Plenty of oral fluids
+- Avoid NSAIDs and aspirin
+- Return if bleeding or severe abdominal pain
+Next review: 10-Nov-2026
+Dr. Laksh Konda (Reg. No. KMC-87397)

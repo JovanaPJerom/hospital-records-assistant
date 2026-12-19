@@ -1,0 +1,37 @@
+MERIDIAN CARE HOSPITAL - OPD ANNEX
+12 Example Road, Sampletown 000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient
+Name:
+Mr. Yatan Chauhan
+Age / Sex:
+40 Y / Male
+Date of
+Birth:
+11.09.1984
+Date:
+01.09.2025
+Department: Nephrology
+Consulting Doctor: Dr. Alexander Chander
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+120/83
+83
+98.4
+94
+91.6
+Presenting complaints
+Patient complains of reduced urine output, swelling of feet, fatigue.
+Diagnosis
+Chronic Kidney Disease Stage 3 (ICD-10: N18.30)
+Advice
+- Restrict salt and protein intake
+- Avoid NSAID pain-killers
+- Monitor urine output
+Follow-up
+Review on 31.10.2025 or earlier if symptoms worsen.
+Dr. Alexander Chander (Reg. No. KMC-46421)

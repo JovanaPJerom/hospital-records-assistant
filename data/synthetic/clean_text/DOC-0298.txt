@@ -1,0 +1,27 @@
+CITYPATH LABS
+Block C, Model Complex, Sampletown | Tel: 0000-333333
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient
+Name:
+Bakhshi Keer
+Age / Sex:
+47 Y / Male
+Phone:
++91 9177115921
+Date:
+29.03.2026
+Referred by: Dr. Ikbal Kaul
+Sample collected: 29.03.2026 Report date: 29.03.2026
+Test
+Result
+Unit
+Reference Range
+Flag
+ESR
+22
+mm/hr
+0 - 20
+H
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

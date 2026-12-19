@@ -1,0 +1,41 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PRESCRIPTION
+Patient Name:
+SANYA GUPTA
+Age / Sex:
+60 Y / Female
+Date of Birth:
+05/10/1964
+Phone:
++91 7166587603
+Date:
+09/08/2025
+Diagnosis: Bronchial Asthma
+No.
+Medicine
+Dose
+Frequency
+Duration
+1
+Budesonide-Formoterol inhaler
+320/9 mcg
+2 puffs twice daily
+30 days
+2
+Montelukast
+10 mg
+once daily at bedtime
+30 days
+3
+Salbutamol inhaler
+100 mcg
+2 puffs when required
+as needed
+Advice
+- Avoid dust and smoke
+- Rinse mouth after inhaler use
+- Carry rescue inhaler
+Next review: 07/11/2025
+Dr. Jasmit Dewan (Reg. No. KMC-40495)

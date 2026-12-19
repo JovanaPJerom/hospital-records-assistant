@@ -1,0 +1,39 @@
+MERIDIAN CARE HOSPITAL - OPD ANNEX
+12 Example Road, Sampletown 000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient
+Name:
+SANYA GUPTA
+Age / Sex:
+60 Y / Female
+Date of
+Birth:
+05.10.1964
+Phone:
+7166587603
+Date:
+09.08.2025
+Department: Pulmonology
+Consulting Doctor: Dr. Jasmit Dewan
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+118/83
+91
+98.1
+94
+70.7
+Presenting complaints
+Patient complains of breathlessness on exertion, night-time cough.
+Diagnosis
+Bronchial Asthma (ICD-10: J45.909)
+Advice
+- Avoid dust and smoke
+- Rinse mouth after inhaler use
+- Carry rescue inhaler
+Follow-up
+Review on 07.11.2025 or earlier if symptoms worsen.
+Dr. Jasmit Dewan (Reg. No. KMC-40495)

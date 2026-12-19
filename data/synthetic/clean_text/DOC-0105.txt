@@ -1,0 +1,35 @@
+CITYPATH LABS
+Block C, Model Complex, Sampletown | Tel: 0000-333333
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient
+Name:
+Mrs. Maya Panchal
+Age / Sex:
+70 Y / Female
+Date of
+Birth:
+20.03.1955
+Phone:
+9277434873
+Date:
+03.05.2025
+Referred by: Dr. Charan Chahal
+Sample collected: 03.05.2025 Report date: 03.05.2025
+Test
+Result
+Unit
+Reference Range
+Flag
+Serum Calcium
+8.1
+mg/dL
+8.6 - 10.2
+L
+Vitamin D (25-OH)
+17
+ng/mL
+30 - 100
+L
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

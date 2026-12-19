@@ -1,0 +1,41 @@
+MERIDIAN CARE HOSPITAL - OPD ANNEX
+12 Example Road, Sampletown 000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PRESCRIPTION
+Patient
+Name:
+Girindra Vasa
+UHID:
+HMS-00043
+Age / Sex:
+73 Y / Male
+Date of
+Birth:
+13.01.1953
+Phone:
++91 9851604817
+Date:
+09.02.2026
+Diagnosis: Essential Hypertension
+No.
+Medicine
+Dose
+Frequency
+Duration
+1
+Amlodipine
+5 mg
+once daily in the
+morning
+30 days
+2
+Telmisartan
+40 mg
+once daily
+30 days
+Advice
+- Reduce salt intake
+- Check blood pressure daily
+- Avoid smoking and alcohol
+Next review: 11.03.2026
+Dr. Laksh Konda (Reg. No. KMC-87397)

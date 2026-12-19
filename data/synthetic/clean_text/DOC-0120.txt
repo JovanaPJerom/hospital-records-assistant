@@ -1,0 +1,37 @@
+Lakeshore Clinic
+7 Demo Street, Sampletown | Tel: 0000-222222
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PRESCRIPTION
+Patient Name:
+Ms. Sanya Gupta
+UHID:
+HMS-00020
+Age / Sex:
+61 Y / Female
+Date of Birth:
+05-Oct-1964
+Phone:
+7166587603
+Date:
+28-Oct-2025
+Diagnosis: Iron Deficiency Anemia
+No.
+Medicine
+Dose
+Frequency
+Duration
+1
+Ferrous Ascorbate
+100 mg
+once daily after lunch
+60 days
+2
+Folic Acid
+5 mg
+once daily
+60 days
+Advice
+- Iron-rich diet: leafy vegetables, jaggery, dates
+- Avoid tea with meals
+Next review: 27-Dec-2025
+Dr. Laksh Konda (Reg. No. KMC-87397)

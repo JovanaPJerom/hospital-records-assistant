@@ -1,0 +1,40 @@
+CITYPATH LABS
+Block C, Model Complex, Sampletown | Tel: 0000-333333
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient
+Name:
+Kritika Loke
+Age / Sex:
+66 Y / Female
+Date of
+Birth:
+17.01.1959
+Phone:
++91 6022901476
+Date:
+25.07.2025
+Referred by: Dr. Daksh Bakshi
+Sample collected: 25.07.2025 Report date: 25.07.2025
+Test
+Result
+Unit
+Reference Range
+Flag
+Platelet Count
+40,181
+/uL
+150000 -
+410000
+L
+Hematocrit
+56.4
+%
+36 - 46
+H
+NS1 Antigen
+Positive
+Negative
+ABNORMAL
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

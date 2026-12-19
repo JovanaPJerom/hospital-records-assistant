@@ -1,0 +1,32 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PRESCRIPTION
+Patient Name:
+Amara Chacko
+UHID:
+HMS-00028
+Age / Sex:
+79 Y / Female
+Date of Birth:
+06/11/1946
+Phone:
+7435240824
+Date:
+20/05/2026
+Diagnosis: Hypothyroidism
+No.
+Medicine
+Dose
+Frequency
+Duration
+1
+Levothyroxine
+50 mcg
+once daily on empty stomach
+30 days
+Advice
+- Take tablet 30 minutes before breakfast
+- Repeat thyroid profile in 6 weeks
+Next review: 18/08/2026
+Dr. Daksh Bakshi (Reg. No. KMC-39256)

@@ -1,0 +1,29 @@
+CITYPATH LABS
+Block C, Model Complex, Sampletown | Tel: 0000-333333
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient
+Name:
+Darsh Shan
+Age / Sex:
+23 Y / Male
+Date of
+Birth:
+22.12.2001
+Phone:
+8919058651
+Date:
+10.08.2025
+Referred by: Dr. Laksh Konda
+Sample collected: 10.08.2025 Report date: 10.08.2025
+Test
+Result
+Unit
+Reference Range
+Flag
+H. pylori Stool
+Antigen
+Negative
+Negative
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

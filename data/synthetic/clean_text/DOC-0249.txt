@@ -1,0 +1,35 @@
+Apex Diagnostics Laboratory
+Unit 4, Sample Plaza, Sampletown | Tel: 0000-111111
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient Name:
+Theodore Dash
+UHID:
+HMS-00040
+Age / Sex:
+48 Y / Male
+Date of Birth:
+24-Feb-1977
+Phone:
++91 7374740748
+Date:
+26-Dec-2025
+Referred by: Dr. Daksh Bakshi
+Sample collected: 26-Dec-2025 Report date: 26-Dec-2025
+Test
+Result
+Unit
+Reference Range
+Flag
+Hemoglobin
+7.4
+g/dL
+13.5 - 17.5
+L
+Ferritin
+5
+ng/mL
+20 - 250
+L
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

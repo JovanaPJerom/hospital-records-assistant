@@ -1,0 +1,37 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient Name:
+Chandresh Sarraf
+Age / Sex:
+38 Y / Male
+Date of Birth:
+18/08/1986
+Phone:
++91 8024026811
+Date:
+16/06/2025
+Department: Pulmonology
+Consulting Doctor: Dr. Jasmit Dewan
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+115/73
+76
+98.0
+97
+67.8
+Presenting complaints
+Patient complains of breathlessness on exertion.
+Diagnosis
+Bronchial Asthma (ICD-10: J45.909)
+Advice
+- Avoid dust and smoke
+- Rinse mouth after inhaler use
+- Carry rescue inhaler
+Follow-up
+Review on 30/06/2025 or earlier if symptoms worsen.
+Dr. Jasmit Dewan (Reg. No. KMC-40495)

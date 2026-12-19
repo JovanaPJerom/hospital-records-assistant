@@ -1,0 +1,39 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient Name:
+Kai Oak
+UHID:
+HMS-00033
+Age / Sex:
+47 Y / Male
+Date of Birth:
+29/03/1978
+Phone:
+9429671756
+Date:
+01/09/2025
+Department: Pulmonology
+Consulting Doctor: Dr. Jasmit Dewan
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+127/76
+88
+98.4
+97
+67.3
+Presenting complaints
+Patient complains of breathlessness on exertion.
+Diagnosis
+Bronchial Asthma (ICD-10: J45.909)
+Advice
+- Avoid dust and smoke
+- Rinse mouth after inhaler use
+- Carry rescue inhaler
+Follow-up
+Review on 16/10/2025 or earlier if symptoms worsen.
+Dr. Jasmit Dewan (Reg. No. KMC-40495)

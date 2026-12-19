@@ -1,0 +1,35 @@
+CITYPATH LABS
+Block C, Model Complex, Sampletown | Tel: 0000-333333
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient
+Name:
+Ikbal Sawhney
+Age / Sex:
+65 Y / Male
+Date of
+Birth:
+23.01.1960
+Phone:
+6277997995
+Date:
+23.10.2025
+Referred by: Dr. Daksh Bakshi
+Sample collected: 23.10.2025 Report date: 23.10.2025
+Test
+Result
+Unit
+Reference Range
+Flag
+TSH
+18.54
+mIU/L
+0.4 - 4
+H
+Free T4
+0.44
+ng/dL
+0.8 - 1.8
+L
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

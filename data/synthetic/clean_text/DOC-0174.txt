@@ -1,0 +1,34 @@
+CITYPATH LABS
+Block C, Model Complex, Sampletown | Tel: 0000-333333
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient
+Name:
+Amara Chacko
+Age / Sex:
+79 Y / Female
+Date of
+Birth:
+06.11.1946
+Phone:
++91 7435240824
+Date:
+16.09.2026
+Referred by: Dr. Laksh Konda
+Sample collected: 16.09.2026 Report date: 16.09.2026
+Test
+Result
+Unit
+Reference Range
+Flag
+TSH
+8.7
+mIU/L
+0.4 - 4
+H
+Free T4
+0.98
+ng/dL
+0.8 - 1.8
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

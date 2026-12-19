@@ -1,0 +1,32 @@
+Lakeshore Clinic
+7 Demo Street, Sampletown | Tel: 0000-222222
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PRESCRIPTION
+Patient Name:
+Xiti DAlia
+Age / Sex:
+55 Y / Female
+Date:
+15-Jun-2026
+Diagnosis: Essential Hypertension
+No.
+Medicine
+Dose
+Frequency
+Duration
+1
+Amlodipine
+10 mg
+once daily in the morning
+30 days
+2
+Telmisartan
+80 mg
+once daily
+30 days
+Advice
+- Reduce salt intake
+- Check blood pressure daily
+- Avoid smoking and alcohol
+Next review: 14-Aug-2026
+Dr. Daksh Bakshi (Reg. No. KMC-39256)

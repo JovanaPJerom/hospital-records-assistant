@@ -1,0 +1,36 @@
+CITYPATH LABS
+Block C, Model Complex, Sampletown | Tel: 0000-333333
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient
+Name:
+Banjeet Saini
+UHID:
+HMS-00013
+Age / Sex:
+40 Y / Male
+Date of
+Birth:
+06.03.1986
+Phone:
+9923226025
+Date:
+03.07.2026
+Referred by: Dr. Laksh Konda
+Sample collected: 03.07.2026 Report date: 03.07.2026
+Test
+Result
+Unit
+Reference Range
+Flag
+TSH
+10.72
+mIU/L
+0.4 - 4
+H
+Free T4
+0.84
+ng/dL
+0.8 - 1.8
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

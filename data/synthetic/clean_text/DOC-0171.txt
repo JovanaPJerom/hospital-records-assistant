@@ -1,0 +1,33 @@
+Apex Diagnostics Laboratory
+Unit 4, Sample Plaza, Sampletown | Tel: 0000-111111
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient Name:
+Amara Chacko
+Age / Sex:
+79 Y / Female
+Date of Birth:
+06-Nov-1946
+Phone:
+7435240824
+Date:
+20-May-2026
+Referred by: Dr. Daksh Bakshi
+Sample collected: 20-May-2026 Report date: 20-May-2026
+Test
+Result
+Unit
+Reference Range
+Flag
+TSH
+12.34
+mIU/L
+0.4 - 4
+H
+Free T4
+0.74
+ng/dL
+0.8 - 1.8
+L
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

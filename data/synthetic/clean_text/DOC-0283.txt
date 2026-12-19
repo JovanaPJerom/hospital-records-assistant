@@ -1,0 +1,37 @@
+Lakeshore Clinic
+7 Demo Street, Sampletown | Tel: 0000-222222
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient Name:
+Chandresh Sarraf
+Age / Sex:
+38 Y / Male
+Date of Birth:
+18-Aug-1986
+Phone:
+8024026811
+Date:
+16-Mar-2025
+Department: Pulmonology
+Consulting Doctor: Dr. Jasmit Dewan
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+124/82
+80
+98.7
+96
+62.4
+Presenting complaints
+Patient complains of night-time cough, breathlessness on exertion.
+Diagnosis
+Bronchial Asthma (ICD-10: J45.909)
+Advice
+- Avoid dust and smoke
+- Rinse mouth after inhaler use
+- Carry rescue inhaler
+Follow-up
+Review on 15-Apr-2025 or earlier if symptoms worsen.
+Dr. Jasmit Dewan (Reg. No. KMC-40495)

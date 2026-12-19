@@ -1,0 +1,28 @@
+Apex Diagnostics Laboratory
+Unit 4, Sample Plaza, Sampletown | Tel: 0000-111111
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient Name:
+Sanya Gupta
+UHID:
+HMS-00020
+Age / Sex:
+60 Y / Female
+Phone:
+7166587603
+Date:
+09-Aug-2025
+Referred by: Dr. Jasmit Dewan
+Sample collected: 09-Aug-2025 Report date: 09-Aug-2025
+Test
+Result
+Unit
+Reference Range
+Flag
+Absolute Eosinophil Count
+572
+/uL
+40 - 440
+H
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

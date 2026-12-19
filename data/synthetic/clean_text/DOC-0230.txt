@@ -1,0 +1,36 @@
+CITYPATH LABS
+Block C, Model Complex, Sampletown | Tel: 0000-333333
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient
+Name:
+Forum Dixit
+UHID:
+HMS-00037
+Age / Sex:
+72 Y / Female
+Date of
+Birth:
+20.09.1953
+Date:
+17.05.2026
+Referred by: Dr. Laksh Konda
+Sample collected: 17.05.2026 Report date: 17.05.2026
+Test
+Result
+Unit
+Reference Range
+Flag
+HbA1c
+9.2
+%
+4 - 5.6
+H
+Fasting Blood
+Glucose
+209
+mg/dL
+70 - 99
+H
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

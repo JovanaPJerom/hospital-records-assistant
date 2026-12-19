@@ -1,0 +1,36 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PRESCRIPTION
+Patient Name:
+Kritika Loke
+Age / Sex:
+66 Y / Female
+Date of Birth:
+17/01/1959
+Phone:
++91 6022901476
+Date:
+05/08/2025
+Diagnosis: Dengue Fever
+No.
+Medicine
+Dose
+Frequency
+Duration
+1
+Paracetamol
+650 mg
+every 6 hours if fever
+5 days
+2
+Oral Rehydration Salts
+1 sachet
+in 1 litre water, sip frequently
+5 days
+Advice
+- Plenty of oral fluids
+- Avoid NSAIDs and aspirin
+- Return if bleeding or severe abdominal pain
+Next review: 03/11/2025
+Dr. Laksh Konda (Reg. No. KMC-87397)

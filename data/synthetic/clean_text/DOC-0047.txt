@@ -1,0 +1,38 @@
+Apex Diagnostics Laboratory
+Unit 4, Sample Plaza, Sampletown | Tel: 0000-111111
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient Name:
+Mr. Warjas Kibe
+UHID:
+HMS-00009
+Age / Sex:
+21 Y / Male
+Date of Birth:
+27-Mar-2005
+Phone:
+6219136193
+Date:
+17-Apr-2026
+Referred by: Dr. Laksh Konda
+Sample collected: 17-Apr-2026 Report date: 17-Apr-2026
+Test
+Result
+Unit
+Reference Range
+Flag
+Platelet Count
+75,710
+/uL
+150000 - 410000
+L
+Hematocrit
+51.4
+%
+40 - 52
+NS1 Antigen
+Positive
+Negative
+ABNORMAL
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

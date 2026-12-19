@@ -1,0 +1,39 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient Name:
+Mr. Dev Dave
+UHID:
+HMS-00007
+Age / Sex:
+32 Y / Male
+Date of Birth:
+08/09/1993
+Phone:
++91 7872624731
+Date:
+03/12/2025
+Department: Neurology
+Consulting Doctor: Dr. Ikbal Kaul
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+125/73
+77
+98.6
+94
+51.8
+Presenting complaints
+Patient complains of sensitivity to light.
+Diagnosis
+Migraine without aura (ICD-10: G43.009)
+Advice
+- Maintain regular sleep
+- Keep a headache diary
+- Avoid known triggers
+Follow-up
+Review on 03/03/2026 or earlier if symptoms worsen.
+Dr. Ikbal Kaul (Reg. No. KMC-22156)

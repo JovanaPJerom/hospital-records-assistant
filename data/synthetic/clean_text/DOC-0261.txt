@@ -1,0 +1,38 @@
+Lakeshore Clinic
+7 Demo Street, Sampletown | Tel: 0000-222222
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+OUTPATIENT CONSULTATION NOTE
+Patient Name:
+Faris Narayan
+UHID:
+HMS-00042
+Age / Sex:
+36 Y / Male
+Date of Birth:
+05-May-1989
+Phone:
+6952145623
+Date:
+28-Nov-2025
+Department: General Medicine
+Consulting Doctor: Dr. Laksh Konda
+BP (mmHg)
+Pulse (/min)
+Temp (F)
+SpO2 (%)
+Weight (kg)
+115/78
+87
+98.5
+99
+50.4
+Presenting complaints
+Patient complains of constipation.
+Diagnosis
+Hypothyroidism (ICD-10: E03.9)
+Advice
+- Take tablet 30 minutes before breakfast
+- Repeat thyroid profile in 6 weeks
+Follow-up
+Review on 28-Dec-2025 or earlier if symptoms worsen.
+Dr. Laksh Konda (Reg. No. KMC-87397)

@@ -1,0 +1,45 @@
+CITYPATH LABS
+Block C, Model Complex, Sampletown | Tel: 0000-333333
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient
+Name:
+Yatan Chauhan
+UHID:
+HMS-00036
+Age / Sex:
+40 Y / Male
+Phone:
++91 7146584044
+Date:
+01.09.2025
+Referred by: Dr. Alexander Chander
+Sample collected: 01.09.2025 Report date: 01.09.2025
+Test
+Result
+Unit
+Reference Range
+Flag
+Serum Creatinine
+3.02
+mg/dL
+0.6 - 1.2
+H
+eGFR
+42
+mL/min/1.7
+3m2
+90 - 120
+L
+Blood Urea
+97
+mg/dL
+15 - 40
+H
+Hemoglobin
+8.3
+g/dL
+13.5 - 17.5
+L
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

@@ -1,0 +1,40 @@
+MERIDIAN CARE HOSPITAL - OPD ANNEX
+12 Example Road, Sampletown 000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PRESCRIPTION
+Patient
+Name:
+Jyoti Balay
+UHID:
+HMS-00003
+Age / Sex:
+66 Y / Female
+Date of
+Birth:
+30.01.1959
+Phone:
++91 8146270482
+Date:
+18.12.2025
+Diagnosis: Typhoid Fever
+No.
+Medicine
+Dose
+Frequency
+Duration
+1
+Azithromycin
+500 mg
+once daily
+7 days
+2
+Paracetamol
+650 mg
+every 6 hours if fever
+5 days
+Advice
+- Drink boiled water
+- Soft easily digestible diet
+- Rest
+Next review: 17.01.2026
+Dr. Laksh Konda (Reg. No. KMC-87397)

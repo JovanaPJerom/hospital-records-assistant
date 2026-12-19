@@ -1,0 +1,23 @@
+Apex Diagnostics Laboratory
+Unit 4, Sample Plaza, Sampletown | Tel: 0000-111111
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient Name:
+Ikshita Yadav
+Age / Sex:
+41 Y / Female
+Date:
+14-Feb-2025
+Referred by: Dr. Laksh Konda
+Sample collected: 14-Feb-2025 Report date: 14-Feb-2025
+Test
+Result
+Unit
+Reference Range
+Flag
+H. pylori Stool Antigen
+Positive
+Negative
+ABNORMAL
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

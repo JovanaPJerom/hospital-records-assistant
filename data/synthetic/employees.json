@@ -1,0 +1,257 @@
+[
+  {
+    "employee_id": "EMP-001",
+    "name": "Dr. Daksh Bakshi",
+    "role": "doctor",
+    "department": "General Medicine",
+    "gender": "Male",
+    "joining_date": "2025-07-23",
+    "on_probation": false,
+    "leave_balance": {
+      "casual": 8,
+      "sick": 6,
+      "earned": 20
+    },
+    "registration_no": "KMC-39256"
+  },
+  {
+    "employee_id": "EMP-002",
+    "name": "Dr. Laksh Konda",
+    "role": "doctor",
+    "department": "General Medicine",
+    "gender": "Male",
+    "joining_date": "2024-09-09",
+    "on_probation": false,
+    "leave_balance": {
+      "casual": 1,
+      "sick": 1,
+      "earned": 4
+    },
+    "registration_no": "KMC-87397"
+  },
+  {
+    "employee_id": "EMP-003",
+    "name": "Dr. Jasmit Dewan",
+    "role": "doctor",
+    "department": "Pulmonology",
+    "gender": "Female",
+    "joining_date": "2025-06-25",
+    "on_probation": false,
+    "leave_balance": {
+      "casual": 5,
+      "sick": 10,
+      "earned": 12
+    },
+    "registration_no": "KMC-40495"
+  },
+  {
+    "employee_id": "EMP-004",
+    "name": "Dr. Charan Chahal",
+    "role": "doctor",
+    "department": "Orthopaedics",
+    "gender": "Male",
+    "joining_date": "2019-07-19",
+    "on_probation": false,
+    "leave_balance": {
+      "casual": 3,
+      "sick": 10,
+      "earned": 25
+    },
+    "registration_no": "KMC-81426"
+  },
+  {
+    "employee_id": "EMP-005",
+    "name": "Dr. Udyati Balay",
+    "role": "doctor",
+    "department": "Gynaecology",
+    "gender": "Female",
+    "joining_date": "2023-05-15",
+    "on_probation": false,
+    "leave_balance": {
+      "casual": 7,
+      "sick": 9,
+      "earned": 11
+    },
+    "registration_no": "KMC-10851"
+  },
+  {
+    "employee_id": "EMP-006",
+    "name": "Dr. Alexander Chander",
+    "role": "doctor",
+    "department": "Nephrology",
+    "gender": "Male",
+    "joining_date": "2026-07-11",
+    "on_probation": true,
+    "leave_balance": {
+      "casual": 6,
+      "sick": 5,
+      "earned": 0
+    },
+    "registration_no": "KMC-46421"
+  },
+  {
+    "employee_id": "EMP-007",
+    "name": "Dr. Ikbal Kaul",
+    "role": "doctor",
+    "department": "Neurology",
+    "gender": "Male",
+    "joining_date": "2023-06-05",
+    "on_probation": false,
+    "leave_balance": {
+      "casual": 12,
+      "sick": 5,
+      "earned": 6
+    },
+    "registration_no": "KMC-22156"
+  },
+  {
+    "employee_id": "EMP-008",
+    "name": "Yashawini Bala",
+    "role": "nurse",
+    "department": "Nursing",
+    "gender": "Female",
+    "joining_date": "2024-10-02",
+    "on_probation": false,
+    "leave_balance": {
+      "casual": 5,
+      "sick": 5,
+      "earned": 22
+    },
+    "registration_no": null
+  },
+  {
+    "employee_id": "EMP-009",
+    "name": "Ira Saini",
+    "role": "nurse",
+    "department": "Nursing",
+    "gender": "Female",
+    "joining_date": "2025-05-09",
+    "on_probation": false,
+    "leave_balance": {
+      "casual": 11,
+      "sick": 7,
+      "earned": 20
+    },
+    "registration_no": null
+  },
+  {
+    "employee_id": "EMP-010",
+    "name": "Imaran Sen",
+    "role": "nurse",
+    "department": "Nursing",
+    "gender": "Male",
+    "joining_date": "2021-08-05",
+    "on_probation": false,
+    "leave_balance": {
+      "casual": 1,
+      "sick": 8,
+      "earned": 12
+    },
+    "registration_no": null
+  },
+  {
+    "employee_id": "EMP-011",
+    "name": "Maya Ahuja",
+    "role": "nurse",
+    "department": "Nursing",
+    "gender": "Female",
+    "joining_date": "2019-05-14",
+    "on_probation": false,
+    "leave_balance": {
+      "casual": 3,
+      "sick": 1,
+      "earned": 4
+    },
+    "registration_no": null
+  },
+  {
+    "employee_id": "EMP-012",
+    "name": "Fariq Sami",
+    "role": "lab_technician",
+    "department": "Laboratory",
+    "gender": "Male",
+    "joining_date": "2026-09-01",
+    "on_probation": true,
+    "leave_balance": {
+      "casual": 1,
+      "sick": 3,
+      "earned": 0
+    },
+    "registration_no": null
+  },
+  {
+    "employee_id": "EMP-013",
+    "name": "Onkar Mall",
+    "role": "lab_technician",
+    "department": "Laboratory",
+    "gender": "Male",
+    "joining_date": "2021-07-30",
+    "on_probation": false,
+    "leave_balance": {
+      "casual": 4,
+      "sick": 7,
+      "earned": 23
+    },
+    "registration_no": null
+  },
+  {
+    "employee_id": "EMP-014",
+    "name": "Garima Kale",
+    "role": "pharmacist",
+    "department": "Pharmacy",
+    "gender": "Female",
+    "joining_date": "2024-01-06",
+    "on_probation": false,
+    "leave_balance": {
+      "casual": 5,
+      "sick": 5,
+      "earned": 9
+    },
+    "registration_no": null
+  },
+  {
+    "employee_id": "EMP-015",
+    "name": "Pahal Chaudry",
+    "role": "receptionist",
+    "department": "Front Office",
+    "gender": "Female",
+    "joining_date": "2017-12-20",
+    "on_probation": false,
+    "leave_balance": {
+      "casual": 10,
+      "sick": 10,
+      "earned": 5
+    },
+    "registration_no": null
+  },
+  {
+    "employee_id": "EMP-016",
+    "name": "Chakradhar Rai",
+    "role": "hr_manager",
+    "department": "Human Resources",
+    "gender": "Male",
+    "joining_date": "2019-11-07",
+    "on_probation": false,
+    "leave_balance": {
+      "casual": 11,
+      "sick": 3,
+      "earned": 8
+    },
+    "registration_no": null
+  },
+  {
+    "employee_id": "EMP-017",
+    "name": "Chasmum Parmer",
+    "role": "hr_executive",
+    "department": "Human Resources",
+    "gender": "Female",
+    "joining_date": "2021-08-01",
+    "on_probation": false,
+    "leave_balance": {
+      "casual": 4,
+      "sick": 10,
+      "earned": 25
+    },
+    "registration_no": null
+  }
+]

@@ -1,0 +1,32 @@
+Apex Diagnostics Laboratory
+Unit 4, Sample Plaza, Sampletown | Tel: 0000-111111
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient Name:
+Warjas Kibe
+Age / Sex:
+20 Y / Male
+Date of Birth:
+27-Mar-2005
+Phone:
+6219136193
+Date:
+12-Jan-2026
+Referred by: Dr. Laksh Konda
+Sample collected: 12-Jan-2026 Report date: 12-Jan-2026
+Test
+Result
+Unit
+Reference Range
+Flag
+TSH
+11.13
+mIU/L
+0.4 - 4
+H
+Free T4
+0.85
+ng/dL
+0.8 - 1.8
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

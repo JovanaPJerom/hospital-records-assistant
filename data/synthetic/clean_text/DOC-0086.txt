@@ -1,0 +1,33 @@
+Apex Diagnostics Laboratory
+Unit 4, Sample Plaza, Sampletown | Tel: 0000-111111
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient Name:
+Mrs. Ekani Lalla
+Age / Sex:
+63 Y / Female
+Date of Birth:
+16-Jul-1962
+Phone:
+9981693406
+Date:
+08-Jan-2026
+Referred by: Dr. Charan Chahal
+Sample collected: 08-Jan-2026 Report date: 08-Jan-2026
+Test
+Result
+Unit
+Reference Range
+Flag
+Serum Calcium
+7.8
+mg/dL
+8.6 - 10.2
+L
+Vitamin D (25-OH)
+14
+ng/mL
+30 - 100
+L
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

@@ -1,0 +1,46 @@
+CITYPATH LABS
+Block C, Model Complex, Sampletown | Tel: 0000-333333
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient
+Name:
+Viraj Mani
+Age / Sex:
+54 Y / Male
+Date of
+Birth:
+09.03.1971
+Phone:
++91 8165604945
+Date:
+04.02.2026
+Referred by: Dr. Alexander Chander
+Sample collected: 04.02.2026 Report date: 04.02.2026
+Test
+Result
+Unit
+Reference Range
+Flag
+Serum Creatinine
+1.73
+mg/dL
+0.6 - 1.2
+H
+eGFR
+81
+mL/min/1.7
+3m2
+90 - 120
+L
+Blood Urea
+56
+mg/dL
+15 - 40
+H
+Hemoglobin
+12.1
+g/dL
+13.5 - 17.5
+L
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)

@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hospital Records Assistant</title><link rel="stylesheet" href="/static/style.css"></head><body>
+<section id="login" class="hidden">
+  <h1>Hospital Records Assistant</h1><p>Internal use only. Everything runs on this computer.</p>
+  <form id="lf"><input id="u" type="text" placeholder="Username" autocomplete="username" required>
+  <input id="p" type="password" placeholder="Password" autocomplete="current-password" required>
+  <div class="err" id="lerr"></div><button class="btn" style="width:100%">Sign in</button></form>
+</section>
+<div id="app" class="hidden">
+  <header><b>🏥 Records Assistant</b><nav id="nav"></nav>
+    <span class="who" id="health"></span><span class="who" id="who"></span><button class="btn ghost sm" id="out">Sign out</button></header>
+  <main id="view"></main>
+</div>
+<dialog id="dlg"><div class="bar"><b id="dt"></b><button class="btn sm ghost" onclick="dlg.close()">Close</button></div><div id="db"></div></dialog>
+<script src="/static/app.js"></script></body></html>

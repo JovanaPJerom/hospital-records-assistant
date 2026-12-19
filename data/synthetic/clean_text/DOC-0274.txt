@@ -1,0 +1,25 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PATIENT REGISTRATION FORM
+UHID
+HMS-00044
+Full name
+Mr. Abhimanyu Reddy
+Date of birth
+20/11/1967
+Age / Sex
+58 Y / Male
+Mobile number
+9461200471
+Address
+12, Manne Chowk, Vijayanagaram-737826
+Blood group
+A+
+Known allergies
+None known
+Emergency contact
+Charita Reddy (Spouse) - 9758692617
+Date of registration
+14/07/2026
+Patient signature: ______________________ Registered by: Front Office

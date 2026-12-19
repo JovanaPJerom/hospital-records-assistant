@@ -1,0 +1,43 @@
+MERIDIAN CARE HOSPITAL - OPD ANNEX
+12 Example Road, Sampletown 000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+DISCHARGE SUMMARY
+Patient
+Name:
+Prisha Walia
+UHID:
+HMS-00031
+Age / Sex:
+34 Y / Female
+Date of
+Birth:
+30.11.1990
+Phone:
+7447134936
+Date:
+24.06.2025
+Date of admission
+Date of discharge
+Department
+Treating doctor
+20.06.2025
+24.06.2025
+Pulmonology
+Dr. Jasmit Dewan
+Final diagnosis
+Community Acquired Pneumonia (ICD-10: J18.9)
+Presentation
+Admitted with fever, chest pain on breathing. On admission BP 127/80 mmHg,
+temperature 102.5 F, SpO2 92%.
+Hospital course
+Treated with IV antibiotics and oxygen support for 2 days. Chest X-ray showed right
+lower zone consolidation. Improved clinically.
+Medications on discharge
+1. Amoxicillin-Clavulanate 625 mg - twice daily after food for 7 days
+2. Paracetamol 650 mg - every 6 hours if fever for 5 days
+Advice and follow-up
+- Steam inhalation
+- Complete the antibiotic course
+- Repeat chest X-ray after 6 weeks
+Review in OPD on 04.08.2025.
+Dr. Jasmit Dewan (Reg. No. KMC-40495)

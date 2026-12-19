@@ -1,0 +1,39 @@
+MERIDIAN CARE HOSPITAL - OPD ANNEX
+12 Example Road, Sampletown 000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PRESCRIPTION
+Patient
+Name:
+Mr. Dev Dave
+UHID:
+HMS-00007
+Age / Sex:
+32 Y / Male
+Date of
+Birth:
+08.09.1993
+Date:
+13.03.2026
+Diagnosis: Migraine without aura
+No.
+Medicine
+Dose
+Frequency
+Duration
+1
+Sumatriptan
+50 mg
+at onset of headache,
+may repeat once
+as needed
+2
+Propranolol
+40 mg
+twice daily
+30 days
+Advice
+- Maintain regular sleep
+- Keep a headache diary
+- Avoid known triggers
+Next review: 27.03.2026
+Dr. Ikbal Kaul (Reg. No. KMC-22156)

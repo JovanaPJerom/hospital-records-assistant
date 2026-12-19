@@ -1,0 +1,32 @@
+Meridian Care Hospital
+12 Example Road, Sampletown 000000 | Tel: 0000-000000
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+PRESCRIPTION
+Patient Name:
+Januja Sura
+Age / Sex:
+47 Y / Female
+Date:
+06/06/2025
+Diagnosis: Essential Hypertension
+No.
+Medicine
+Dose
+Frequency
+Duration
+1
+Amlodipine
+10 mg
+once daily in the morning
+30 days
+2
+Telmisartan
+80 mg
+once daily
+30 days
+Advice
+- Reduce salt intake
+- Check blood pressure daily
+- Avoid smoking and alcohol
+Next review: 04/09/2025
+Dr. Daksh Bakshi (Reg. No. KMC-39256)

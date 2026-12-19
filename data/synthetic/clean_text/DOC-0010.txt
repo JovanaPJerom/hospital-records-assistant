@@ -1,0 +1,32 @@
+CITYPATH LABS
+Block C, Model Complex, Sampletown | Tel: 0000-333333
+SYNTHETIC SAMPLE DOCUMENT - fictitious patient and hospital, not a real medical record
+LABORATORY REPORT
+Patient
+Name:
+Orinder Lalla
+Age / Sex:
+60 Y / Male
+Date of
+Birth:
+09.07.1965
+Date:
+24.08.2025
+Referred by: Dr. Daksh Bakshi
+Sample collected: 24.08.2025 Report date: 24.08.2025
+Test
+Result
+Unit
+Reference Range
+Flag
+TSH
+6.84
+mIU/L
+0.4 - 4
+H
+Free T4
+1.02
+ng/dL
+0.8 - 1.8
+H = above reference range, L = below reference range. Results to be correlated clinically.
+Verified by: Laboratory Technologist (fictional)
